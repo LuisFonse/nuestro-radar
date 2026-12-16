@@ -190,7 +190,7 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
         <path d="M180 101c-1.8-2.9-6-2.2-6 .7 0 2.6 6 5.9 6 5.9s6-3.3 6-5.9c0-2.9-4.2-3.6-6-.7z" fill="#f48aa0"/>
       </svg>
     </div>
-    <div class="eyebrow">Edición N°50 · martes 15 de diciembre de 2026</div>
+    <div class="eyebrow">Edición N°51 · miércoles 16 de diciembre de 2026</div>
     <h1>Nuestro Radar</h1>
     <p>Para El Fonseca y La Sonrisita · Región de Valparaíso</p>
   </div>
@@ -199,11 +199,11 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
 <nav class="tabs" aria-label="Secciones">
   <div class="wrap"><div class="tablist" role="tablist">
     <button class="tab" role="tab" id="t-portada" aria-controls="portada" style="--c:var(--harbor)">Portada</button>
-    <button class="tab" role="tab" id="t-sonrisita" aria-controls="sonrisita" style="--c:var(--sonrisita)"><span class="dot"></span>La Sonrisita <span class="n">5</span></button>
+    <button class="tab" role="tab" id="t-sonrisita" aria-controls="sonrisita" style="--c:var(--sonrisita)"><span class="dot"></span>La Sonrisita <span class="n">4</span></button>
     <button class="tab" role="tab" id="t-fonseca" aria-controls="fonseca" style="--c:var(--fonseca)"><span class="dot"></span>El Fonseca <span class="n">5</span></button>
-    <button class="tab" role="tab" id="t-panoramas" aria-controls="panoramas" style="--c:var(--panoramas)"><span class="dot"></span>Panoramas <span class="n">117</span></button>
+    <button class="tab" role="tab" id="t-panoramas" aria-controls="panoramas" style="--c:var(--panoramas)"><span class="dot"></span>Panoramas <span class="n">119</span></button>
     <button class="tab" role="tab" id="t-casas" aria-controls="casas" style="--c:var(--casas)"><span class="dot"></span>Casas <span class="n">80</span></button>
-    <button class="tab" role="tab" id="t-region" aria-controls="region" style="--c:var(--region)"><span class="dot"></span>Región <span class="n">2</span></button>
+    <button class="tab" role="tab" id="t-region" aria-controls="region" style="--c:var(--region)"><span class="dot"></span>Región <span class="n">3</span></button>
     <button class="tab" role="tab" id="t-muro" aria-controls="muro" style="--c:#b8566e"><span class="dot"></span>💬 Muro</button>
   </div></div>
 </nav>
@@ -212,63 +212,56 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
 
 <!-- PORTADA -->
 <section id="portada" role="tabpanel" aria-labelledby="t-portada" style="--c:var(--harbor);max-width:none">
-  <p class="lede">¡Buenos días, par! Martes de celebración porteña: <b>Everton le ganó 3-1 a la UC con diez</b> y vuelve a la Copa Libertadores (el jueves sortean su rival, para el de 7). Fonseca: <b>hoy sale el parche de Oracle de diciembre</b>, con una falla 9,9 en Database Server que se puede explotar sin autenticación; además, entraron a PostHog por su servidor MCP y se llevaron 329 claves de IA, y npm cierra en febrero los tokens que se saltan el 2FA. Sonrisita: <b>la luz del día ayuda a dormir mejor</b> (buen dato para los turnos), un remedio de la diabetes que baja la inflamación del corazón en dos semanas y <b>2 avisos TENS nuevos</b> en el Hospital IST de Viña; hoy cierra la toma de muestras de Clínica Ciudad del Mar. En Panoramas, Chinoy toca este sábado en Concón y vuelve Redolés en enero. En arriendos tampoco hubo casas nuevas hoy: siguen las 80.</p>
+  <p class="lede">¡Buenos días, par! Miércoles de planes para el fin de semana: <b>C-Funk, el de Los Tetas, pone el funk en una fiesta frente al mar en Concón este viernes</b>, y el mismo viernes Bruno Borlone suma a <b>Juan Sativo (Tiro de Gracia) y a Solo di Medina (La Pozze Latina)</b> en el Teatro Mauri. Fonseca: <b>ya salió el detalle del parche de Oracle</b>: la falla que se explota sin clave está en XML DB (9,8, por HTTPS), así que revisen si tienen ese puerto abierto. Además, Google lanzó Lyria 4, una IA que compone canciones completas. Sonrisita: <b>una ecografía de cinco minutos encuentra placas que el escáner de calcio no ve</b>, el pescado y el ánimo, y el Minsal recibió el nuevo Hospital del Salvador; ojo, que la residencia de Cerro Alegre cierra mañana. En arriendos no aparecieron casas nuevas: siguen las 80.</p>
   <div class="news-grid">
-    <button class="card" data-go="sonrisita" style="--c:var(--sonrisita)"><span class="k">La Sonrisita</span><span class="t">Más luz de día, mejor sueño de noche: un dato de oro para los turnos</span><span class="s">Empagliflozina que baja la inflamación del corazón · Stanford y la fiebre de la proteína · un foro solo para TENS · 2 avisos TENS nuevos en el IST de Viña · hoy cierra Clínica Ciudad del Mar</span></button>
-    <button class="card" data-go="fonseca" style="--c:var(--fonseca)"><span class="k">El Fonseca</span><span class="t">Hoy sale el parche de Oracle: una falla 9,9 en Database Server, explotable sin autenticación</span><span class="s">PostHog atacado por su servidor MCP: 329 claves de IA robadas · npm cierra los tokens que se saltan el 2FA · DeepSeek V4.1 Flash abierto · FortiWeb con exploit público</span></button>
-    <button class="card" data-go="panoramas" style="--c:var(--panoramas)"><span class="k">Panoramas</span><span class="t">¡Everton a la Libertadores! Y Chinoy toca este sábado en Concón</span><span class="s">Concierto navideño para niños en el Museo de Historia Natural · Redolés con Los Alegres de Tocornal · surf rock en la playa de Concón · Ismael Serrano en Viña</span></button>
-    <button class="card" data-go="casas" style="--c:var(--casas)"><span class="k">Casas</span><span class="t">Otro día sin casas nuevas cerca del Congreso: siguen 80 bajo el tope</span><span class="s">UF de hoy: $41.550 · la UF cerraría 2026 en ≈$41.678 (+4,9%): ojo con los arriendos en UF</span></button>
-    <button class="card" data-go="region" style="--c:var(--region)"><span class="k">Región</span><span class="t">Hoy martes sin agua en Reñaca, Reñaca Alto y Concón</span><span class="s">Corte de Esval de 9:00 a 24:00 · recordatorio: fuegos de Año Nuevo</span></button>
+    <button class="card" data-go="sonrisita" style="--c:var(--sonrisita)"><span class="k">La Sonrisita</span><span class="t">Una ecografía de cinco minutos que encuentra las placas que el escáner de calcio no ve</span><span class="s">Pescado y 17% menos riesgo de depresión · el Minsal recibe el nuevo Hospital del Salvador y la Geriatría · ⏰ mañana cierra la residencia de Cerro Alegre y el sábado, Parto Integral del Fricke</span></button>
+    <button class="card" data-go="fonseca" style="--c:var(--fonseca)"><span class="k">El Fonseca</span><span class="t">Parche Oracle: la falla que se explota sin clave está en XML DB (9,8) y la 9,9 pide usuario</span><span class="s">Google lanza Lyria 4 · IA para reclutar extranjeros para la guerra · Anthropic y la productividad · Gemini Decision 2</span></button>
+    <button class="card" data-go="panoramas" style="--c:var(--panoramas)"><span class="k">Panoramas</span><span class="t">C-Funk de Los Tetas en Concón y Tiro de Gracia con Bruno Borlone: viernes de black music</span><span class="s">Ruta de los Pesebres gratis · teatro gratis en la Ex Cárcel · «Carmina Burana» por los 152 años de Viña · Lucho Miranda, Iván Arenas y Luis Slimming</span></button>
+    <button class="card" data-go="casas" style="--c:var(--casas)"><span class="k">Casas</span><span class="t">Sin casas nuevas cerca del Congreso: siguen 80 bajo el tope</span><span class="s">UF de hoy: $41.558 · el tope del subsidio DS52 en la región equivale a ≈$457.000</span></button>
+    <button class="card" data-go="region" style="--c:var(--region)"><span class="k">Región</span><span class="t">Av. Borgoño debía reabrir anoche, y Quintero se prepara para los incendios</span><span class="s">Más de 50 km de cortafuegos · recordatorio: fuegos de Año Nuevo</span></button>
     <button class="card" data-go="muro" style="--c:#b8566e"><span class="k">💬 Muro</span><span class="t">Déjense un mensaje</span><span class="s">Escriban aquí mismo, eligiendo el tema</span></button>
   </div>
   <div class="sobremesa">
     <span class="eyebrow">Para la sobremesa</span>
-    Un estudio de la Universidad de Manchester encontró que quienes reciben más luz intensa de día duermen más temprano y con más sueño profundo. Pregunta para la mesa: ¿quién de los siete duerme mejor después de un día entero de playa y SUP… y quién sigue despierto mirando el celular a la una de la mañana? <a href="https://www.sciencedaily.com/releases/2026/12/261211205623.htm">ScienceDaily →</a>
+    Google lanzó Lyria 4, una IA que arma una canción completa (estrofas, coro y final) antes de generar el sonido. Pregunta para la mesa: si le pidieran a una IA una cumbia sobre la familia, ¿de qué se trataría el coro, y quién de los siete la bailaría primero? <a href="https://aienews.org/digest/2026-12-16/">AI eNews →</a>
   </div>
 
 </section>
 
 <!-- SONRISITA -->
 <section id="sonrisita" role="tabpanel" aria-labelledby="t-sonrisita" style="--c:var(--sonrisita)" hidden>
-  <div class="sec-head"><h2>La Sonrisita</h2><p>Salud, enfermería y lo que se mueve en el mundo TENS · martes con ciencia útil para los turnos: la luz del día ayuda a dormir mejor, un remedio para la diabetes que baja la inflamación del corazón en dos semanas, lo que Stanford dice de la fiebre por la proteína y un foro hecho solo para TENS</p></div>
+  <div class="sec-head"><h2>La Sonrisita</h2><p>Salud, enfermería y lo que se mueve en el mundo TENS · miércoles con un examen de cinco minutos que encuentra placas que el escáner de calcio no ve, lo que el pescado tendría que ver con el ánimo y el nuevo Hospital del Salvador, que ya pasó a manos del Minsal</p></div>
 <article class="item">
-    <h3>☀️ Más luz de día, mejor sueño de noche (dato de oro para los turnos)</h3>
-    <div class="meta">14/12/2026 · ScienceDaily / University of Manchester, en <i>npj Biological Timing and Sleep</i> · 🆕 nuevo</div>
-    <p>Un equipo de la Universidad de Manchester siguió a <b>89 adultos</b> durante más de <b>500 días</b> en total, con sensores de luz, relojes que miden el sueño y diarios. Quienes recibieron <b>más luz intensa durante el día</b> se durmieron y despertaron más temprano. Los que tuvieron una exposición <b>más pareja a lo largo de la semana</b> tuvieron horarios más sanos, y los que pasaron <b>menos veces de lugares muy iluminados a muy oscuros</b> tuvieron más sueño profundo al comienzo de la noche. Es un estudio observacional: muestra asociaciones, no prueba causa y efecto, y no estudió a trabajadores de turno.</p>
-    <div class="why"><b>Por qué importa:</b> después de un turno de noche cuesta dormir de día. Salir a la luz natural en los días libres (un mate al sol, una caminata por la costanera) y mantener horarios de luz parecidos durante la semana es un consejo barato que también sirve para recomendar a pacientes con insomnio.</div>
-    <div class="links"><a href="https://www.sciencedaily.com/releases/2026/12/261211205623.htm">Fuente →</a></div>
+    <h3>🫀 Una ecografía de cinco minutos, en el cuello y las piernas, delata placas que el escáner de calcio no ve</h3>
+    <div class="meta">15/12/2026 · ScienceDaily / Centro Nacional de Investigaciones Cardiovasculares (CNIC, Madrid), en <i>JACC: Cardiovascular Imaging</i> · 🆕 nuevo</div>
+    <p>El equipo de <b>Valentín Fuster</b> revisó a adultos de mediana edad <b>sin síntomas ni enfermedad cardiovascular</b> del estudio PESA. Cerca del <b>12%</b> tenía placas coronarias <b>no calcificadas</b>, las «blandas», que el puntaje de calcio no detecta porque todavía no se calcifican. Con una <b>ecografía 3D de las dos carótidas y las dos femorales</b> (unos cinco minutos, con análisis apoyado por IA), <b>más del 90%</b> de esas personas también tenía placas en esas arterias. En promedio, ecografiando a unas <b>8 personas</b> se encontraba 1 con placa coronaria no calcificada. Ojo: son asociaciones, y todavía no hay datos de que este tamizaje mejore la prevención.</p>
+    <div class="why"><b>Por qué importa:</b> es un examen barato, sin radiación ni contraste, que podría llegar a la atención primaria. Y sirve para la sala: un paciente joven con «calcio cero» no necesariamente está libre de placa, así que los controles de presión, colesterol y tabaco siguen valiendo igual.</div>
+    <div class="links"><a href="https://www.sciencedaily.com/releases/2026/12/261213004656.htm">Fuente →</a></div>
   </article>
   <article class="item">
-    <h3>❤️ La empagliflozina bajó la inflamación que daña el corazón en solo dos semanas</h3>
-    <div class="meta">14/12/2026 · ScienceDaily / Vanderbilt University Medical Center, en <i>Circulation</i> · 🆕 nuevo</div>
-    <p>Un estudio piloto con <b>16 mujeres con obesidad y prediabetes</b> les dio <b>empagliflozina</b> (de la familia de los iSGLT2, que en Chile se usa harto para diabetes e insuficiencia cardiaca) durante tres meses. A las <b>dos semanas</b> ya habían bajado los agregados de monocitos y plaquetas, unos «grumos» de la sangre que inflaman los vasos, y siguieron bajando a las 12 semanas. En otro grupo que solo hizo dieta baja en calorías no bajaron, lo que sugiere un efecto que va más allá de bajar de peso. Ojo: es un estudio <b>muy chico, solo con mujeres y sin placebo</b>; ya se está reclutando un ensayo con 74 personas.</p>
-    <div class="why"><b>Por qué importa:</b> ayuda a entender por qué estos remedios protegen el corazón y no solo bajan el azúcar. En sala, recuerden lo práctico: con iSGLT2 hay que vigilar la hidratación y las infecciones urinarias o genitales.</div>
-    <div class="links"><a href="https://www.sciencedaily.com/releases/2026/12/261214013832.htm">Fuente →</a></div>
+    <h3>🐟 Pescado y ánimo: comer más pescado se asocia a un 17% menos de riesgo de depresión</h3>
+    <div class="meta">15/12/2026 · ScienceDaily / George Mason University (la autora principal es de su Escuela de Enfermería) · 🆕 nuevo</div>
+    <p>Una revisión de <b>22 estudios</b> comparó pescado, pollo y carne roja con la salud mental. El <b>pescado</b> fue el que más consistentemente se asoció a mejor ánimo: en uno de los análisis, quienes comían más pescado tenían un <b>17% menos de riesgo de depresión</b>. El <b>pollo</b> salió neutro o favorable, y la <b>carne roja y procesada</b>, con resultados mixtos. Los mismos autores advierten que muchos estudios son de un solo momento (no dicen qué fue primero), que la dieta se reportó de memoria y que el ingreso o el ejercicio pueden enredar los resultados: <b>no alcanza para dar recomendaciones</b>.</p>
+    <div class="why"><b>Por qué importa:</b> en Valparaíso la caleta queda a la mano, y una merluza o un jurel a la semana es un buen cambio para toda la familia. Eso sí, es un complemento: no reemplaza el tratamiento de la depresión.</div>
+    <div class="links"><a href="https://www.sciencedaily.com/releases/2026/12/261215010427.htm">Fuente →</a></div>
   </article>
   <article class="item">
-    <h3>🥩 Stanford: cinco cosas que entendemos mal sobre la proteína</h3>
-    <div class="meta">14/12/2026 · ScienceDaily / Stanford Medicine · 🆕 nuevo (es opinión de expertos, no un estudio nuevo)</div>
-    <p>Expertos de Stanford dicen que la moda de la proteína va más allá de la evidencia. En EE.UU. las guías subieron de <b>0,8 a 1,2-1,6 g por kilo</b> al día, y el nutricionista <b>Christopher Gardner</b> dice que no hay evidencia nueva que lo justifique; sí reconocen que los <b>mayores de 40</b> y quienes usan <b>remedios para bajar de peso</b> pueden necesitar más. Recuerdan que el 0,8 g/kg ya cubría al 98% de los adultos, que el verdadero déficit es la <b>fibra</b> (solo el 5% de los estadounidenses llega a lo recomendado) y que la proteína vegetal no es «incompleta» si la dieta es variada.</p>
-    <div class="why"><b>Por qué importa:</b> sirve para conversar con pacientes que gastan en batidos de proteína y comen poca legumbre. Y le sirve a la hija que estudia kinesiología para la próxima discusión en el gimnasio.</div>
-    <div class="links"><a href="https://www.sciencedaily.com/releases/2026/12/261214013840.htm">Fuente →</a></div>
-  </article>
-  <article class="item">
-    <h3>🩺 Un foro solo para TENS: la idea del Hospital de Rengo</h3>
-    <div class="meta">3/12/2026 · El Tipógrafo (Rancagua) · 🆕 nuevo en el boletín (no es de hoy, pero no lo habíamos contado)</div>
-    <p>El Hospital Ricardo Valenzuela Sáez de Rengo hizo su <b>primer Foro Avanzado TENS</b>, en tres jornadas entre el hospital e INACAP Rancagua. Los temas: paciente crítico, reanimación, registros clínicos, farmacovigilancia, autocuidado, <b>accesos vasculares guiados por ecografía</b> y GRD. Una TENS lo resumió así: «Estamos frente al paciente 24/7».</p>
-    <div class="why"><b>Por qué importa:</b> es una capacitación que suma para la carrera y que se podría pedir en la región. Si en su lugar de trabajo hay una unidad de capacitación, este programa es un buen modelo para proponer.</div>
-    <div class="links"><a href="https://eltipografo.cl/2026/12/hospital-de-rengo-realizo-el-i-foro-avanzado-tens-para-fortalecer-el-rol-de-los-tecnicos-en-enfermeria">El Tipógrafo →</a></div>
+    <h3>🏥 El Minsal recibió el nuevo Hospital del Salvador y el Instituto Nacional de Geriatría: 641 camas</h3>
+    <div class="meta">15/12/2026 · Ministerio de Salud · 🆕 nuevo</div>
+    <p>El MOP entregó ayer las llaves de los dos edificios, con una inversión cercana a <b>US$400 millones</b>, que atenderán a más de <b>700 mil personas</b> de 8 comunas de Santiago. El Salvador tendrá, entre otras, <b>71 camas críticas (UPC)</b> y 24 de psiquiatría, y se inauguraría en el primer trimestre o a comienzos del segundo de 2027. La <b>Geriatría pasa de unas 40 a unas 120 camas</b> y solo le falta la autorización sanitaria de la Seremi para trasladar pacientes.</p>
+    <div class="why"><b>Por qué importa:</b> es en Santiago, pero muestra hacia dónde va la red: más camas para personas mayores. El domingo la ministra Chomali dijo que la falta de cupos en <b>ELEAM</b> es uno de los grandes cuellos de botella (encontró mil pacientes sociosanitarios hospitalizados al asumir). Para una TENS con experiencia en geriatría, es un área donde va a haber pega.</div>
+    <div class="links"><a href="https://www.minsal.cl/ministerio-de-salud-recibe-del-mop-las-nuevas-instalaciones-del-hospital-del-salvador-y-el-instituto-nacional-de-geriatria/">Minsal →</a> <a href="https://www.24horas.cl/actualidad/politica/ministra-de-salud-proyecta-hospitales-sin-deuda-en-enero">Entrevista a la ministra (24 Horas, 13/12) →</a></div>
   </article>
   <article class="item">
     <h3>📋 Concursos y ofertas TENS</h3>
-    <div class="meta">Revisado el martes 15/12 · <b>2 avisos nuevos</b> (🆕: dos de reemplazos en el Hospital IST de Viña, en Hospitalización y en Esterilización) · ya no aparecen el paramédico conductor de la Mutual en San Felipe ni la de 40 h en Viña, que cerraron ayer · ⏰ <b>HOY martes 15/12 es el último día</b> de la toma de muestras de Clínica Ciudad del Mar; el jueves 18/12 cierra la residencia de Cerro Alegre</div>
+    <div class="meta">Revisado el miércoles 16/12 · <b>sin avisos nuevos confirmados hoy</b> · saqué la toma de muestras de Clínica Ciudad del Mar, que cerró ayer · ⏰ <b>cierran en 3 días o menos:</b> la residencia de Cerro Alegre (<b>mañana jueves 18/12</b>) y Parto Integral del Fricke (<b>sábado 19/12</b>)</div>
     <p><b>Públicos</b></p>
 <div class="tbl"><table>
 <thead><tr><th>Institución</th><th>Cargo / servicio</th><th>Comuna</th><th>Renta</th><th>Cierre</th><th>Enlace</th></tr></thead>
 <tbody>
 <tr><td><b>Hospital Santo Tomás de Limache</b> (SS Viña del Mar–Quillota–Petorca)</td><td>Técnico en Enfermería, Unidad de Urgencias; suplencia o reemplazo, 1 plaza · publicado ≈11/12 (jornada no confirmada)</td><td>Limache</td><td>$602.343 (referencial)</td><td class="num">22/12</td><td><a href="https://trabajopublico.cl/tecnico-en-enfermeria-unidad-de-urgencias-145551">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
-<tr><td><b>Hospital Dr. Gustavo Fricke</b> (SS Viña del Mar–Quillota–Petorca)</td><td>Técnico(a) en Enfermería, Unidad de Parto Integral; contrata, 1 plaza · publicado ≈10/12 (jornada no confirmada)</td><td>Viña del Mar</td><td>$730.333 (referencial)</td><td class="num">19/12</td><td><a href="https://trabajopublico.cl/tecnicoa-en-enfermeria-unidad-de-parto-integral-145516">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
-<tr><td><b>Servicio Nacional de Protección Especializada a la Niñez y Adolescencia</b> (Dirección Regional Valparaíso)</td><td>TENS para la Residencia Familiar Cerro Alegre; contrata, 1 plaza · publicado el 4/12 (no es un servicio de salud: es una residencia de niños, niñas y adolescentes)</td><td>Valparaíso</td><td>$779.154 brutos (referencial)</td><td class="num">18/12</td><td><a href="https://trabajopublico.cl/tens-residencia-familiar-cerro-alegre-region-de-valparaiso-145426">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
+<tr><td><b>Hospital Dr. Gustavo Fricke</b> (SS Viña del Mar–Quillota–Petorca)</td><td>Técnico(a) en Enfermería, Unidad de Parto Integral; contrata, 1 plaza · publicado ≈10/12 (jornada no confirmada)</td><td>Viña del Mar</td><td>$730.333 (referencial)</td><td class="num">⏰ 19/12 (sábado)</td><td><a href="https://trabajopublico.cl/tecnicoa-en-enfermeria-unidad-de-parto-integral-145516">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
+<tr><td><b>Servicio Nacional de Protección Especializada a la Niñez y Adolescencia</b> (Dirección Regional Valparaíso)</td><td>TENS para la Residencia Familiar Cerro Alegre; contrata, 1 plaza · publicado el 4/12 (no es un servicio de salud: es una residencia de niños, niñas y adolescentes)</td><td>Valparaíso</td><td>$779.154 brutos (referencial)</td><td class="num">⏰ 18/12 (mañana)</td><td><a href="https://trabajopublico.cl/tens-residencia-familiar-cerro-alegre-region-de-valparaiso-145426">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
 <tr><td><b>Hospital Dr. Eduardo Pereira</b></td><td>Pool de reemplazos TENS Pabellón; jornada completa (piden registro en la Superintendencia y Hepatitis B)</td><td>Valparaíso</td><td>No informada</td><td class="num">6/02/2027</td><td><a href="https://www.chiletrabajos.cl/trabajo/pool-reemplazos-tens-pabellon-3387630">Postular</a> <span class="tag who">Sigue abierto</span></td></tr>
 <tr><td><b>Hospital Dr. Eduardo Pereira</b></td><td>Pool de reemplazos TENS Anestesia; jornada completa (deseable experiencia en pabellón e IAAS)</td><td>Valparaíso</td><td>No informada</td><td class="num">7/02/2027</td><td><a href="https://www.chiletrabajos.cl/trabajo/pool-reemplazos-tens-anestesia-3938092">Postular</a> <span class="tag who">Sigue abierto</span></td></tr>
 <tr><td><b>Hospital Dr. Eduardo Pereira</b></td><td>Pool de reemplazos TENS Arsenalera/o; jornada completa (exige experiencia comprobable en arsenalería)</td><td>Valparaíso</td><td>No informada</td><td class="num">7/02/2027</td><td><a href="https://www.chiletrabajos.cl/trabajo/pool-reemplazos-tens-arsenalera-o-3783693">Postular</a> <span class="tag who">Sigue abierto</span></td></tr>
@@ -283,8 +276,8 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
 <div class="tbl"><table>
 <thead><tr><th>Institución</th><th>Cargo / servicio</th><th>Comuna</th><th>Renta</th><th>Cierre</th><th>Enlace</th></tr></thead>
 <tbody>
-<tr><td><b>IST</b> (Organismo de Seguridad y Salud del Trabajo) · Hospital IST de Viña</td><td>Paramédicos de Hospitalización, reemplazos; jornada completa (confirmen si exigen título TENS)</td><td>Viña del Mar</td><td>No informada</td><td class="num">12/02/2027</td><td><a href="https://ist.trabajando.cl/trabajo/6161477-paramedicos-hospitalizacion-reemplazos-hospital-vina">Ver aviso</a> <span class="tag who">🆕 Nuevo</span></td></tr>
-<tr><td><b>IST</b> (Organismo de Seguridad y Salud del Trabajo) · Hospital IST de Viña</td><td>Paramédicos de Esterilización, reemplazos; jornada completa (confirmen si exigen título TENS)</td><td>Viña del Mar</td><td>No informada</td><td class="num">12/02/2027</td><td><a href="https://ist.trabajando.cl/trabajo/6161461-paramedicos-esterilizacion-reemplazos-hospital-vina">Ver aviso</a> <span class="tag who">🆕 Nuevo</span></td></tr>
+<tr><td><b>IST</b> (Organismo de Seguridad y Salud del Trabajo) · Hospital IST de Viña</td><td>Paramédicos de Hospitalización, reemplazos; jornada completa (confirmen si exigen título TENS)</td><td>Viña del Mar</td><td>No informada</td><td class="num">12/02/2027</td><td><a href="https://ist.trabajando.cl/trabajo/6161477-paramedicos-hospitalizacion-reemplazos-hospital-vina">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
+<tr><td><b>IST</b> (Organismo de Seguridad y Salud del Trabajo) · Hospital IST de Viña</td><td>Paramédicos de Esterilización, reemplazos; jornada completa (confirmen si exigen título TENS)</td><td>Viña del Mar</td><td>No informada</td><td class="num">12/02/2027</td><td><a href="https://ist.trabajando.cl/trabajo/6161461-paramedicos-esterilizacion-reemplazos-hospital-vina">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
 <tr><td><b>Selección Mundo Clínico</b> (institución de salud no nombrada)</td><td>TENS Gestión de Camas: coordina asignación de camas, traslados y la plataforma UGCC; jornada completa, 4° turno modificado de 8 a 20 h. Piden experiencia similar en clínica y conocer la Ley de Urgencia · publicado ≈11/12</td><td>Región de Valparaíso (comuna no confirmada)</td><td>$680.000</td><td class="num">Cierre no informado</td><td><a href="https://cl.jooble.org/jdp/-8992076487517423229">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
 <tr><td><b>Xinerlink</b> (atención domiciliaria)</td><td>TENS con experiencia en atención domiciliaria; tercer turno rotativo, a honorarios (posible contrato según desempeño). Exige registro en la Superintendencia, 1 año de experiencia con dispositivos invasivos (TQT, GTT, SNG) y Hepatitis B con 3 dosis · publicado ≈9/12</td><td>La Ligua</td><td>$35.000 brutos por turno</td><td class="num">Cierre no informado</td><td><a href="https://cl.jooble.org/jdp/2899624740827081923">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
 <tr><td><b>Universidad de Viña del Mar</b></td><td>Técnico en Enfermería de Nivel Superior (TENS), jornada completa (no pude abrir el aviso para ver la unidad ni los requisitos; fecha de publicación no confirmada)</td><td>Viña del Mar</td><td>No informada</td><td class="num">1/01/2027</td><td><a href="https://uvm.trabajando.cl/trabajo/6157408-tecnico-en-enfermeria-de-nivel-superior-tens">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
@@ -313,7 +306,6 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
 <tr><td><b>Centro Médico Viña del Mar</b></td><td>«Buscamos TENS con experiencia»: es para <b>toma de muestras</b> en la sucursal de Viña; part time, plazo fijo (publicado el 16/11)</td><td>Viña del Mar</td><td>No informada</td><td class="num">30/01/2027</td><td><a href="https://www.chiletrabajos.cl/trabajo/3932798">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
 <tr><td><b>Empleador no nombrado</b></td><td>TENS Salud Ocupacional (publicado el 17/11)</td><td>La Calera</td><td>No informada</td><td class="num">Verificar en el aviso</td><td><a href="https://www.chiletrabajos.cl/trabajo/3926522">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
 <tr><td><b>Empleador no nombrado</b></td><td>TENS (dos avisos, del 17 y 20/11); el del 20/11 es 4° turno a honorarios</td><td>Puchuncaví</td><td>$37.500 líquidos por turno (aviso del 20/11)</td><td class="num">3/02/2027 (aviso 1); aviso 2: verificar</td><td><a href="https://www.chiletrabajos.cl/trabajo/3936356">Aviso 1</a> · <a href="https://www.chiletrabajos.cl/trabajo/3934091">Aviso 2</a> <span class="tag who">Sigue abierto</span></td></tr>
-<tr><td><b>Clínica Ciudad del Mar</b></td><td>Toma de muestras (reemplazo)</td><td>Viña del Mar</td><td>$535.535</td><td class="num">⏰ HOY 15/12</td><td><a href="https://www.chiletrabajos.cl/trabajo/tens-toma-muestra-reemplazo-3907843">Postular</a> <span class="tag who">Sigue abierto</span></td></tr>
 <tr><td><b>ELEAM Nostri Nonni</b></td><td>TENS administrativo; plazo fijo</td><td>Valparaíso</td><td>No informada</td><td class="num">26/12</td><td><a href="https://www.chiletrabajos.cl/trabajo/3912810">Postular</a> <span class="tag who">Sigue abierto</span></td></tr>
 <tr><td><b>Empresa del área de la salud</b></td><td>Toma de muestras, 34 horas; coberturas en Olmué</td><td>Quillota</td><td>No informada</td><td class="num">28/12</td><td><a href="https://www.chiletrabajos.cl/trabajo/tens-toma-de-muestras-34-hrs-quillota-3913892">Postular</a> <span class="tag who">Sigue abierto</span></td></tr>
 <tr><td><b>Clínica Ciudad del Mar</b></td><td>Técnicos en Enfermería para cobertura; con casino</td><td>Valparaíso (según el aviso)</td><td>No informada</td><td class="num">28/12</td><td><a href="https://www.chiletrabajos.cl/trabajo/3913780">Postular</a> <span class="tag who">Sigue abierto</span></td></tr>
@@ -331,121 +323,154 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
 <tr><td><b>ELEAM (empleador no nombrado)</b></td><td>TENS / cuidadora, turnos de 12 h</td><td>Viña del Mar (Chorrillos)</td><td>No informada</td><td class="num">30/01/2027</td><td><a href="https://www.chiletrabajos.cl/trabajo/tens-cuidadora-para-eleam-3738053">Postular</a> <span class="tag who">Sigue abierto</span></td></tr>
 </tbody>
 </table></div>
-    <p class="note">⏰ <b>Hoy martes 15/12 cierra</b> la toma de muestras (reemplazo) de Clínica Ciudad del Mar. Después vienen la residencia de Cerro Alegre (jue 18/12), Parto Integral del Fricke (sáb 19/12) y Urgencias de Limache (mar 22/12). Saqué el paramédico conductor de la Mutual en San Felipe y la de 40 h en Viña, que cerraron ayer. Los dos avisos nuevos son del IST: los encontré en empleosconproposito.cl, que confirma su cierre al 12/02; dicen «paramédicos», así que confirmen si piden título TENS. El «Técnico Unidad Médico Quirúrgico» de Limache sigue abierto y sigue sin decir si es para TENS (<a href="https://trabajopublico.cl/tecnico-unidad-medico-quirurgico-145544">véanlo aquí</a>), y el <b>concurso de ingreso a la planta de técnicos</b> del Servicio de Salud Valparaíso–San Antonio cierra el 31/12; no pude confirmar si incluye cargos TENS: <a href="https://www.empleospublicos.cl/pub/convocatorias/convpostularingplanta.aspx?i=3554&amp;c=4042&amp;j=0&amp;tipo=convpostularingplanta">revísenlo en empleospublicos.cl</a>. <b>Qué revisé hoy:</b> empleosconproposito.cl (confirma los cierres de los públicos, la UVM y el IST) y búsquedas web de avisos TENS en Valparaíso y Viña. <b>No pude revisar:</b> trabajopublico.cl, el buscador de chiletrabajos, Jooble (solo había una copia antigua), Computrabajo (no respondió), Laborum, trabajando.com, bne.cl ni los sitios de los servicios de salud y las clínicas. Los demás avisos los dejé como seguían ayer, sin volver a confirmarlos uno por uno.</p>
+    <p class="note">⏰ <b>Mañana jueves 18/12 cierra</b> la TENS de la Residencia Familiar Cerro Alegre (Mejor Niñez), y el <b>sábado 19/12</b>, la de Parto Integral del Fricke. Después vienen Urgencias de Limache (mar 22/12) y los reemplazos de vacaciones del IST en Llay Llay (25/12) y Viña (28/12). Saqué la toma de muestras (reemplazo) de Clínica Ciudad del Mar, que cerró ayer. El «Técnico Unidad Médico Quirúrgico» de Limache sigue sin decir si es para TENS (<a href="https://trabajopublico.cl/tecnico-unidad-medico-quirurgico-145544">véanlo aquí</a>), y el <b>concurso de ingreso a la planta de técnicos</b> del Servicio de Salud Valparaíso–San Antonio cierra el 31/12; no pude confirmar si incluye cargos TENS: <a href="https://www.empleospublicos.cl/pub/convocatorias/convpostularingplanta.aspx?i=3554&amp;c=4042&amp;j=0&amp;tipo=convpostularingplanta">revísenlo en empleospublicos.cl</a>. <b>Qué revisé hoy:</b> búsquedas web de avisos TENS en Valparaíso, Viña y Quilpué, y los listados de Jooble (solo devolvieron copias de octubre y noviembre, sin avisos nuevos). <b>No pude revisar:</b> trabajopublico.cl, el buscador de chiletrabajos, Computrabajo (no respondió), Laborum, trabajando.com, bne.cl ni los sitios de los servicios de salud y las clínicas. Los demás avisos los dejé como seguían ayer, sin volver a confirmarlos uno por uno: antes de postular, revisen que sigan abiertos.</p>
   </article>
 
 </section>
 
 <!-- FONSECA -->
 <section id="fonseca" role="tabpanel" aria-labelledby="t-fonseca" style="--c:var(--fonseca)" hidden>
-  <div class="sec-head"><h2>El Fonseca</h2><p>Software, IA y seguridad · martes de parche Oracle (hoy sale el de diciembre, con una falla 9,9 en Database Server), un ataque a PostHog que se llevó 329 claves de IA usando su servidor MCP, npm que cierra los tokens que se saltan el 2FA y un DeepSeek abierto que ya usa el computador</p></div>
+  <div class="sec-head"><h2>El Fonseca</h2><p>Software, IA y seguridad · miércoles con el detalle final del parche Oracle (la falla que se explota sin clave está en XML DB), Google que lanza una IA que compone canciones completas, una empresa rusa que usó IA para reclutar extranjeros y lo que dice Anthropic sobre IA y productividad</p></div>
 <article class="item">
-    <h3>🗄️ Hoy sale el parche de seguridad de Oracle de diciembre: Database Server con una falla 9,9</h3>
-    <div class="meta">Publicación: martes 15/12/2026 (aviso previo del 10/12) · Oracle Security Alerts · 🆕 nuevo</div>
-    <p>Oracle publica hoy su <b>Critical Security Patch Update de diciembre</b>, con <b>300 parches</b> en todo su catálogo (el máximo, un CVSS 10.0, está en Oracle Communications). Para <b>Oracle Database Server</b> trae <b>3 parches</b>: <b>uno se puede explotar en forma remota sin autenticación</b>, el puntaje más alto es <b>CVSS 9.9</b> y <b>ninguno aplica a instalaciones solo de cliente</b>. Versiones afectadas: <b>19.3 a 19.33, 21.3 a 21.24 y 23.4.0 a 23.26.4</b>. El aviso previo puede cambiar; el detalle de cada CVE se conoce hoy.</p>
-    <div class="why"><b>Qué hacer:</b> hoy en la tarde revisen el boletín final y miren qué componente toca la 9,9 (si es uno que no usan, baja la urgencia). Prioricen las bases con listener expuesto fuera de la red de administración, apliquen primero en un ambiente de prueba (RU o parche combinado) y agenden la ventana. Mientras tanto, restrinjan el acceso al listener a las IPs que de verdad lo necesitan.</div>
+    <h3>🗄️ Salió el parche de Oracle: la falla que se explota sin clave está en XML DB (9,8), y la 9,9 pide un usuario</h3>
+    <div class="meta">Publicado el martes 15/12/2026 · Oracle Critical Security Patch Update, diciembre 2026 (Rev 1) · 🔄 actualización de lo que anticipamos ayer</div>
+    <p>El boletín final trae <b>305 parches</b> en todo el catálogo. Para <b>Oracle Database Server</b> son tres:</p>
+    <ul class="short">
+      <li><b>CVE-2026-127507 · XML Database · CVSS 9,8:</b> es la que se explota <b>en forma remota y sin autenticación</b>, por <b>HTTPS</b>. Versiones 19.3 a 19.32, 21.3 a 21.24 y 23.4.0 a 23.26.3.</li>
+      <li><b>CVE-2026-127506 · Oracle Text · CVSS 9,9:</b> la más alta, pero necesita un usuario con <b>CREATE SESSION</b> por Oracle Net. Versiones 19.3 a 19.33, 21.3 a 21.24 y 23.4.0 a 23.26.4.</li>
+      <li><b>CVE-2026-127508 · XML Database · CVSS 7,1:</b> solo en 23ai (23.4.0 a 23.26.4), también con CREATE SESSION.</li>
+    </ul>
+    <p>Ninguna aplica a instalaciones solo de cliente.</p>
+    <div class="why"><b>Qué hacer:</b> primero, las bases donde XML DB escucha por HTTP o HTTPS: <code>SELECT DBMS_XDB_CONFIG.GETHTTPSPORT(), DBMS_XDB_CONFIG.GETHTTPPORT() FROM dual;</code> (si da 0, no está escuchando). Si no lo usan, apáguenlo con <code>SETHTTPSPORT(0)</code> y <code>SETHTTPPORT(0)</code> mientras llega la ventana. Después revisen quién tiene CREATE SESSION en bases con Oracle Text (esquema CTXSYS) y apliquen el RU primero en un ambiente de prueba.</div>
     <div class="links"><a href="https://www.oracle.com/security-alerts/cspudec2026.html">Oracle →</a></div>
   </article>
 
   <article class="item">
-    <h3>🔑 Entraron a PostHog por su servidor MCP y se llevaron 329 claves de IA de clientes</h3>
-    <div class="meta">Ataque del 6 al 8/12, informado el 11/12/2026 · PostHog (vía AI/TLDR) · 🆕 nuevo</div>
-    <p>Un atacante usó una falla del <b>servidor MCP de PostHog</b> para hacer peticiones a servicios internos. Llegó a un endpoint antiguo con <b>inyección SQL</b>, subió sus permisos y revisó 14 días de logs y <b>trazas de IA</b>. Así sacó <b>329 claves de proveedores de IA</b> (250 de Google, 26 de OpenAI, 25 de Anthropic y otras) y vio nombres y correos de 321 clientes. Las claves estaban en texto plano porque los clientes las habían pegado en asistentes de configuración, en consultas SQL o dentro de las trazas de sus LLM. Lo detectó una herramienta de investigación de logs con IA, y PostHog dice que coordinó con los proveedores para revocar las claves.</p>
-    <div class="why"><b>Por qué importa:</b> los servidores MCP son una puerta nueva hacia sistemas internos, y las trazas de los LLM terminan guardando secretos sin que nadie se dé cuenta. Si usan PostHog, cambien las claves guardadas ahí. En cualquier caso, no pongan secretos en prompts ni en logs, y revisen qué guardan sus herramientas de observabilidad.</div>
-    <div class="links"><a href="https://posthog.com/blog/posthog-attack-dec-2026">PostHog →</a> <a href="https://ai-tldr.dev/releases/posthog-attack-ai-provider-keys-dec-2026/">Resumen AI/TLDR →</a></div>
+    <h3>🎵 Google lanza Lyria 4: una IA que arma la canción completa antes de generar el audio</h3>
+    <div class="meta">15/12/2026 · SiliconANGLE (vía el resumen diario AI eNews) · 🆕 nuevo</div>
+    <p>Google presentó <b>Lyria 4</b>, su nuevo modelo de música. La novedad es que <b>planifica la canción entera</b> (partes, estructura y transiciones) antes de producir el sonido, para que un error en un pedazo no obligue a regenerar toda la pista, que era el problema de las versiones anteriores. No pude abrir la nota completa, así que dónde se puede usar y cuánto cuesta queda por confirmar.</p>
+    <div class="why"><b>Por qué importa:</b> la música hecha con IA ya compite en serio con Suno. Sirve para fondos de videos y presentaciones; si la publican, revisen las condiciones de uso y los derechos.</div>
+    <div class="links"><a href="https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/">SiliconANGLE →</a> <a href="https://aienews.org/digest/2026-12-16/">Resumen →</a></div>
   </article>
 
   <article class="item">
-    <h3>📦 npm: los tokens que se saltan el 2FA dejan de publicar el 28 de febrero</h3>
-    <div class="meta">14/12/2026 · GitHub Changelog (vía AI/TLDR) · 🆕 nuevo</div>
-    <p>GitHub anunció que npm dejará de aceptar publicaciones directas con <b>tokens granulares que se saltan la autenticación de dos factores</b>. La fecha objetivo es el <b>28 de febrero de 2027</b>, y ese día npm hará expirar automáticamente todos esos tokens que tengan permiso de publicar. Las alternativas son <b>trusted publishing</b> (el CI publica sin token) o <b>staged publishing</b> (el CI sube la versión y un mantenedor la aprueba con 2FA). Publicar a mano con 2FA sigue permitido.</p>
-    <div class="why"><b>Qué hacer:</b> si mantienen paquetes npm, busquen en sus pipelines y scripts de release los tokens con «bypass 2FA» y migren antes de febrero, para que no se les caiga un release en pleno verano.</div>
-    <div class="links"><a href="https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/">GitHub Changelog →</a> <a href="https://ai-tldr.dev/releases/github-npm-ending-bypass-2fa-direct-publishing/">Resumen →</a></div>
+    <h3>🎣 Anthropic, OpenAI y Meta: una empresa rusa usó IA para reclutar extranjeros para la guerra</h3>
+    <div class="meta">16/12/2026 · The Hindu (vía AI eNews) · 🆕 nuevo</div>
+    <p>Las tres empresas informaron que una firma rusa usó sus modelos para armar campañas dirigidas a <b>hombres de otros países</b>, para atraerlos a pelear en Ucrania. Según OpenAI, la operación tuvo éxito limitado: unos <b>70 reclutas</b> declarados desde 2025.</p>
+    <div class="why"><b>Por qué importa:</b> con IA, una oferta de trabajo en el extranjero «demasiado buena» llega escrita en perfecto español chileno. Es un buen ejemplo para conversar en la casa y en la pega: desconfíen de ofertas de sueldo alto que piden viajar rápido o entregar el pasaporte.</div>
+    <div class="links"><a href="https://www.thehindu.com/sci-tech/technology/anthropic-openai-and-meta-say-russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine/article71820806.ece">The Hindu →</a> <a href="https://aienews.org/digest/2026-12-16/">Resumen →</a></div>
   </article>
 
   <article class="item">
-    <h3>🐋 DeepSeek V4.1 Flash 1214: modelo abierto (MIT) con 1M de contexto que ya maneja el computador</h3>
-    <div class="meta">14/12/2026 · DeepSeek (Hugging Face) · 🆕 nuevo</div>
-    <p>DeepSeek publicó un nuevo checkpoint de su modelo Flash, con <b>pesos abiertos bajo licencia MIT</b>, <b>1 millón de tokens de contexto</b> y el mismo nombre y precio en la API (<code>deepseek-flash</code>), así que quien ya lo usa recibe la mejora sin tocar código. Según DeepSeek, sube de 39,2% a <b>61,1% en Terminal-Bench 4.1</b> y llega a <b>83,3% en OSWorld</b>, y el uso del computador funciona dentro de Claude Code, Codex y OpenCode. Son cifras de la propia empresa, y en sus tablas sigue detrás de los mejores modelos cerrados.</p>
-    <div class="why"><b>Por qué importa:</b> es una opción para correr agentes en infraestructura propia sin mandar datos afuera, algo útil cuando se trabaja con bases de clientes. Igual hay que medirlo con sus propias tareas antes de confiar en él.</div>
-    <div class="links"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">Hugging Face →</a> <a href="https://ai-tldr.dev/releases/deepseek-v4-1-flash-1214/">Resumen →</a></div>
+    <h3>📈 Anthropic: la IA ya suma productividad en EE.UU., sin un quiebre visible en sueldos ni en desempleo</h3>
+    <div class="meta">16/12/2026 · Unite.AI (vía AI eNews) · 🆕 nuevo (es una estimación de una empresa de IA, no una cifra oficial)</div>
+    <p>Anthropic estima que la IA ha sumado entre <b>0,3 y 1 punto porcentual al año</b> al crecimiento de la productividad laboral de EE.UU. desde 2025, y que <b>no se ve un quiebre claro</b> en las tendencias de desempleo relativo ni de sueldos.</p>
+    <div class="why"><b>Por qué importa:</b> es un dato para la discusión de si la IA «quita pegas». Por ahora, según este análisis, cambia cómo se trabaja más que cuántos trabajan. Igual conviene leerlo con cuidado, porque viene de una empresa que vende IA.</div>
+    <div class="links"><a href="https://www.unite.ai/anthropic-links-ai-to-productivity-growth-not-pay-or-unemployment/">Unite.AI →</a> <a href="https://aienews.org/digest/2026-12-16/">Resumen →</a></div>
   </article>
 
   <article class="item">
     <h3>En corto</h3>
     <ul class="short">
-      <li><b>FortiWeb:</b> la CVE-2026-142383 (CVSS 9.8, path traversal en la interfaz web que permite actuar como admin sin login) tiene código de ataque público desde el 13/12. Fortinet dice que no hay explotación conocida y no ofrece workaround: hay que subir a 8.0.6, 7.6.10, 7.4.14 o 7.2.13 (ojo, la 7.4.13 también está afectada) y limitar el acceso a la GUI (14 dic). <a href="https://www.rescana.com/post/fortinet-fortiweb-cve-2026-142383-flaw-can-let-attackers-act-as-admin-without-a-login-upgrade-now">Fuente →</a></li>
-      <li><b>Gemini 4:</b> desde el 12 de enero de 2027, escribir en la caché de prompts costará 1,25 veces el precio normal. Si tienen flujos que cachean mucho, revisen la cuenta (11 dic). <a href="https://ai-tldr.dev/releases/google-gemini-4-caching-pricing-change/">Fuente →</a></li>
-      <li><b>GitHub package firewall</b> ahora también revisa paquetes de Python desde PyPI, además de npm (14 dic). <a href="https://ai-tldr.dev/releases/github-package-firewall-pypi/">Fuente →</a></li>
-      <li><b>OpenAI</b> publicó «Preserving human understanding», donde dice que no buscará la auto-mejora recursiva completa de sus modelos. Es una declaración de principios, no un cambio de producto (14 dic). <a href="https://ai-tldr.dev/releases/openai-preserving-human-understanding/">Fuente →</a></li>
+      <li><b>Gemini Decision 2:</b> un modelo de Google que recibe texto, imágenes, audio, video o PDF y devuelve probabilidades para cientos de preguntas predefinidas en una sola llamada, en unos 120 ms. Sirve para clasificar y moderar a escala (16 dic). <a href="https://analyticsindiamag.com/ai-news/google-launches-gemini-decision-2-with-just-120ms-latency">Fuente →</a></li>
+      <li><b>Nvidia</b> habría suspendido los envíos a China de cuatro chips que sí cumplen las reglas de exportación de EE.UU., entre ellos el L20 y los RTX Pro 5000 y 6000D, según fuentes citadas por The Hindu (16 dic). <a href="https://www.thehindu.com/sci-tech/technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/article71820813.ece">Fuente →</a></li>
+      <li><b>Apple Intelligence</b> se lanzó en China con el modelo Qwen de Alibaba, según 36Kr; por ahora solo está el titular (16 dic). <a href="https://aienews.org/digest/2026-12-16/">Resumen →</a></li>
     </ul>
   </article>
 </section>
 
 <!-- PANORAMAS -->
 <section id="panoramas" role="tabpanel" aria-labelledby="t-panoramas" style="--c:var(--panoramas)" hidden>
-  <div class="sec-head"><h2>Panoramas</h2><p>Región de Valparaíso · todo es a futuro · revisado el martes 15/12. Primero 5 novedades (🆕): Chinoy en Concón este sábado, un concierto navideño para niños en el Museo de Historia Natural, Redolés con Los Alegres de Tocornal, un festival de surf rock en la playa de Concón e Ismael Serrano en Viña. Luego los cambios (¡Everton jugará la Libertadores 2027!). Después lo de hoy martes (marcado «ES HOY») y todo lo que sigue en pie. Confirmen precio y hora en la boletería.</p></div>
+  <div class="sec-head"><h2>Panoramas</h2><p>Región de Valparaíso · todo es a futuro · revisado el miércoles 16/12. Primero 6 novedades (🆕): C-Funk de Los Tetas en una fiesta funk frente al mar en Concón, la Ruta de los Pesebres, teatro gratis en la Ex Cárcel, la Orquesta Marga Marga en Viña, el aniversario de Viña con <i>Carmina Burana</i> y tres shows de humor para el verano. Luego los cambios (Bruno Borlone confirmó a Juan Sativo, de Tiro de Gracia, y a Solo di Medina, de La Pozze Latina). Después lo de hoy miércoles (marcado «ES HOY») y todo lo que sigue en pie. Confirmen precio y hora en la boletería.</p></div>
 <article class="item">
-  <div><span class="tag paid">Pagado (precio en Portaltickets)</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Música · Cantautor chileno</span> <span class="tag who">🆕 Nuevo</span></div>
+  <div><span class="tag paid">Pagado ($12.000 a $18.000 en preventa, en Evently)</span><span class="tag who">Pareja · Adultos (para mayores de 30)</span><span class="tag who">🎵 Música · Funk, old school y DJ</span> <span class="tag who">🆕 Nuevo</span></div>
+  <h3>🕺 «Sonidos del Mar»: C-Funk (Los Tetas) + DJ Strada y DJ Mooho en Concón</h3>
+  <div class="meta">Vie 18 de diciembre, 22:00 a 4:00 · Open Plaza, Barros 792, Concón · JaranaX</div>
+  <p>La fiesta con la que lanzan el verano en Concón: <b>C-Funk</b>, el de Los Tetas, más dos DJ, con tres ambientes de <b>funk, old school, pop, 80 y 90</b> y una terraza chill out. Es para mayores de 30, así que es la salida de pareja de esta semana: black music de la buena para El Fonseca y pista para bailar para La Sonrisita. Los cupos son limitados y el precio sube por tramos.</p>
+  <div class="links"><a href="https://www.jaranax.com/evento/valparaiso/sonidos-del-mar-lanzamiento-verano2027-14946">JaranaX →</a></div>
+</article>
+<article class="item">
+  <div><span class="tag free">Gratis</span><span class="tag who">Familia (los 7)</span><span class="tag who">🎄 Navidad · Patrimonio</span> <span class="tag who">🆕 Nuevo</span></div>
+  <h3>🌟 Ruta de los Pesebres: tres iglesias porteñas en una mañana</h3>
+  <div class="meta">Sáb 19 de diciembre · 10:00 Iglesia San Luis Gonzaga · 11:00 Iglesia Perpetuo Socorro · 12:00 a 13:30 Iglesia San Vicente de Paul · Valparaíso · El Mostrador (9/12)</div>
+  <p>La tercera Ruta de los Pesebres de la Cámara de Comercio y el Decanato de Valparaíso, con apoyo de la PUCV y la municipalidad: pesebres, vitrales, órganos y esculturas en un recorrido guiado y gratis, pensado para familias. Es una mañana tranquila antes del Ñami Ñami en la Plaza de los Poetas (desde las 12:00). La nota no dice si hay que inscribirse ni cómo se mueven entre paradas.</p>
+  <div class="links"><a href="https://www.elmostrador.cl/revista-jengibre/panoramas/2026/12/09/ruta-de-los-pesebres-el-panorama-navideno-que-invita-a-descubrir-el-patrimonio-de-valparaiso/">El Mostrador →</a></div>
+</article>
+<article class="item">
+  <div><span class="tag free">Gratis (por orden de llegada)</span><span class="tag who">Pareja · Jóvenes 19</span><span class="tag who">🎭 Teatro</span> <span class="tag who">🆕 Nuevo</span></div>
+  <h3>🎭 Cierre de la Muestra Nacional de Dramaturgia en la Ex Cárcel: dos obras gratis</h3>
+  <div class="meta">Jue 17 de diciembre, 19:00 («MaR») y sáb 19 de diciembre, 19:00 («Cuerpos apilados en la oscuridad») · Teatro Principal, Parque Cultural de Valparaíso · G5 Noticias (15/12)</div>
+  <p>Dos estrenos de dramaturgia chilena nueva, sin inscripción ni entrada: se llena por orden de llegada, así que lleguen antes. Es teatro contemporáneo, más para la pareja o las de 19 que para los chicos. El sábado, de 17:00 a 19:00, también hay un taller de archivo comunitario abierto a todo público.</p>
+  <div class="links"><a href="https://g5noticias.cl/2026/12/15/22a-muestra-nacional-de-dramaturgia-culmina-en-el-parque-cultural-de-valparaiso-con-funciones-y-actividades-gratuitas/">G5 Noticias →</a></div>
+</article>
+<article class="item">
+  <div><span class="tag free">Precio no informado (confirmen)</span><span class="tag who">Familia · Pareja</span><span class="tag who">🎵 Música · Orquesta</span> <span class="tag who">🆕 Nuevo</span></div>
+  <h3>🎻 La Orquesta Marga Marga en Viña · ES HOY</h3>
+  <div class="meta">Hoy mié 16 de diciembre, 19:00 a 20:00 · Estadio Español · y jue 17 de diciembre, 16:00 a 17:30 · Palacio Vergara · Viña del Mar · agenda municipal Visita Viña</div>
+  <p>La orquesta regional da dos conciertos cortos en Viña: hoy después de la pega y mañana de tarde en el Palacio Vergara, que se puede juntar con las exposiciones del palacio y una vuelta por la Quinta Vergara con los chicos. La agenda no dice qué programa tocan ni si se cobra entrada.</p>
+  <div class="links"><a href="https://visitavina.munivina.cl/actividades/">Visita Viña →</a></div>
+</article>
+<article class="item">
+  <div><span class="tag paid">Entradas desde el dom 20/12 (precio no informado)</span><span class="tag who">Pareja · Familia</span><span class="tag who">🎵 Música · Coro</span> <span class="tag who">🆕 Nuevo</span></div>
+  <h3>🎂 152 años de Viña del Mar con «Carmina Burana»</h3>
+  <div class="meta">Dom 27 de diciembre, 19:00 · Teatro Municipal de Viña del Mar · teatrovina.cl · entradas desde el domingo 20/12</div>
+  <p>La ceremonia de aniversario de Viña, con el nombramiento de hijas e hijos ilustres, termina con <i>Carmina Burana</i> de Carl Orff a cargo del Coro Comunitario de Valparaíso, dirigido por Bernardo Vargas. El «O Fortuna» lo reconocen hasta los de 7 y 10 por las películas. Ojo el domingo 20 para conseguir entradas.</p>
+  <div class="links"><a href="https://teatrovina.cl/evento/152-o-aniversario-de-vina-del-mar/">Teatro Viña →</a></div>
+</article>
+<article class="item">
+  <div><span class="tag paid">Pagado</span><span class="tag who">Pareja · Adultos</span><span class="tag who">😂 Humor · Stand up</span> <span class="tag who">🆕 Nuevo</span></div>
+  <h3>😂 Humor de verano: Lucho Miranda, Iván Arenas y Luis Slimming</h3>
+  <div class="meta">Sáb 2 de enero de 2027, 21:00 (Lucho Miranda, Teatro Municipal de Viña) · vie 8 de enero de 2027 (Iván Arenas, Terra Viva, Olmué) · vie 29 de enero de 2027, 21:00 (Luis Slimming, Enjoy Viña) · Visita Viña y Ticketplus · aviso con anticipación</div>
+  <p>Tres comediantes que pasaron por la Quinta Vergara: <b>Lucho Miranda</b>, con su humor negro sobre la parálisis cerebral, en el Teatro Municipal; <b>Iván Arenas</b> (el «Che Copete») en Olmué, y <b>Luis Slimming</b>, el del chiste corto, en Enjoy. Ninguna ficha dice edad mínima: piénsenlos como salidas de pareja. Confirmen precio y hora en cada boletería.</p>
+  <div class="links"><a href="https://visitavina.munivina.cl/actividades/">Lucho Miranda (Visita Viña) →</a> <a href="https://ticketplus.cl/states/region-de-valparaiso">Iván Arenas y Luis Slimming (Ticketplus) →</a></div>
+</article>
+<article class="item"><div><span class="tag who">🔄 Actualizaciones de lo ya publicado</span></div><h3>🔄 Cambios en panoramas que ya teníamos</h3><div class="meta">Revisado el miércoles 16/12 en Pindoor, Songkick, Portaltickets, Ticketplus, JaranaX, Salsavida, Teatro Viña y Visita Viña</div><ul class="short">
+  <li><b>🎤 Bruno Borlone (vie 18/12, Teatro Mauri):</b> confirmó como invitados a <b>Juan Sativo (Tiro de Gracia)</b>, <b>Solo di Medina (La Pozze Latina)</b> y Lalo Ibeas (Chancho en Piedra), y dice que habrá más sorpresas. Pasa a ser el plan hip hop del fin de semana para El Fonseca.</li>
+  <li><b>⚽ Everton:</b> mañana jueves 17/12 se sortea su rival de la Fase 2 de la Libertadores 2027.</li>
+  <li><b>🎄 Hoy miércoles:</b> «Navidad con swing» en el Teatro Municipal de Viña (19:00) y el Coro de Cámara PUCV en Destino Valparaíso (lleguen a las 18:00), además de la Orquesta Marga Marga en el Estadio Español.</li>
+  <li><b>📍 Trotamundos:</b> revisé Songkick (sigue con DJ Raff 7/1, Biohazard 12/2 y Overkill 11/3) y el listado de Pindoor. No hay fechas nuevas; lo más próximo es el tributo a King Gizzard (jue 17/12), Kuervos del Sur y Ariel Núñez con fiesta (vie 18/12) y el <b>Festival de Cumbia</b> (sáb 19/12).</li>
+  <li><b>Sacamos</b> lo que ya pasó: la fiesta «Sugar» en Ipanema, la charla de neurociencia en el Museo de Historia Natural y el Concierto de Navidad PUCV.</li>
+  <li><b>No encontré</b> conciertos nuevos de salsa, reggae ni batallas de freestyle en la región (las clasificatorias de Red Bull Batalla 2026-27 ya pasaron). Lo de cumbia, salsa, hip hop y rap sigue más abajo: Festival de Cumbia, Ariel Núñez, Jonas Sanche en San Antonio (sáb 19/12), los socials de salsa, One Shot Tour, Matiah Chinaski y Ana Tijoux. <b>No se pudo abrir hoy:</b> la cartelera de Trotamundos en Passline, Puntoticket, Barbones y Bandsintown.</li>
+</ul></article>
+<article class="item">
+  <div><span class="tag paid">Pagado (precio en Portaltickets)</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Música · Cantautor chileno</span> <span class="tag who">Ya publicado</span></div>
   <h3>🎸 Chinoy en vivo en Concón</h3>
   <div class="meta">Sáb 19 de diciembre, 18:00 · La Ladera, Concón · Portaltickets</div>
   <p>El cantautor porteño Chinoy toca a la hora del atardecer en Concón. Es una salida de pareja distinta, cerca del mar y sin trasnochar, que calza antes de cualquier fiesta del sábado. No pude abrir la ficha, así que revisen el precio y si hay restricción de edad en Portaltickets.</p>
   <div class="links"><a href="https://www.portaldisc.com/evento/chinoyenconcon">Portaltickets →</a></div>
 </article>
 <article class="item">
-  <div><span class="tag free">Precio no informado (el museo es público; confirmen)</span><span class="tag who">Familia · Niños 7-13</span><span class="tag who">🎵 Música · 🎄 Navidad</span> <span class="tag who">🆕 Nuevo</span></div>
+  <div><span class="tag free">Precio no informado (el museo es público; confirmen)</span><span class="tag who">Familia · Niños 7-13</span><span class="tag who">🎵 Música · 🎄 Navidad</span> <span class="tag who">Ya publicado</span></div>
   <h3>🎄 Concierto de Navidad en el Museo de Historia Natural</h3>
   <div class="meta">Jue 17 de diciembre, 16:00 · Museo de Historia Natural de Valparaíso, Condell 1546 · Pindoor</div>
   <p>Un concierto navideño de tarde, en un museo al que los de 7, 10 y 13 pueden ir antes o después a ver las muestras de ciencia (que son gratis hasta el 31/12). Pindoor no dice quién toca ni si se cobra entrada.</p>
   <div class="links"><a href="https://pindoor.cl/panoramas">Pindoor (listado, 17/12) →</a></div>
 </article>
 <article class="item">
-  <div><span class="tag paid">Pagado (precio en Portaltickets)</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Música · 😂 Humor</span> <span class="tag who">🆕 Nuevo</span></div>
+  <div><span class="tag paid">Pagado (precio en Portaltickets)</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Música · 😂 Humor</span> <span class="tag who">Ya publicado</span></div>
   <h3>🎙️ Mauricio Redolés + Los Alegres de Tocornal en el Teatro Montealegre</h3>
   <div class="meta">Vie 8 de enero de 2027, 16:00 según el listado (confirmen la hora) · Teatro Montealegre, Cerro Alegre, Valparaíso · Portaltickets · aviso con anticipación</div>
   <p>Rock, poesía y humor del autor de «¿Quién mató a Gaete?», que siempre llena en el puerto. Tiene humor y tiene música, así que sirve para los dos. El listado dice 16:00, una hora rara para un show así: revisen la ficha antes de comprar.</p>
   <div class="links"><a href="https://www.portaldisc.com/evento/redolesenvalparaiso">Portaltickets →</a></div>
 </article>
 <article class="item">
-  <div><span class="tag paid">Precio no informado</span><span class="tag who">Familia · Jóvenes 19 · Pareja</span><span class="tag who">🎵 Música · 🌊 Playa</span> <span class="tag who">🆕 Nuevo</span></div>
+  <div><span class="tag paid">Precio no informado</span><span class="tag who">Familia · Jóvenes 19 · Pareja</span><span class="tag who">🎵 Música · 🌊 Playa</span> <span class="tag who">Ya publicado</span></div>
   <h3>🏄 Surfin Tsunami Concón 2027: música en la playa</h3>
   <div class="meta">Sáb 16 de enero de 2027, desde las 14:00 · KaySurf, Concón · Portaltickets · aviso con anticipación</div>
   <p>Un evento de tarde en una escuela de surf de Concón, en plenas vacaciones. Por el nombre parece música surf en la playa, un plan de mar para los siete o para las de 19. No pude abrir la ficha: confirmen el cartel, el precio y si es apto para niños.</p>
   <div class="links"><a href="https://www.portaldisc.com/evento/surfintdunami27">Portaltickets →</a></div>
 </article>
 <article class="item">
-  <div><span class="tag paid">Pagado (precio en Puntoticket)</span><span class="tag who">Pareja</span><span class="tag who">🎵 Cantautor español</span> <span class="tag who">🆕 Nuevo</span></div>
+  <div><span class="tag paid">Pagado (precio en Puntoticket)</span><span class="tag who">Pareja</span><span class="tag who">🎵 Cantautor español</span> <span class="tag who">Ya publicado</span></div>
   <h3>🎤 Ismael Serrano en el Teatro Municipal de Viña</h3>
   <div class="meta">Dom 18 de abril de 2027 · Teatro Municipal de Viña del Mar · Puntoticket · aviso con mucha anticipación</div>
   <p>El cantautor de «Papá, cuéntame otra vez» viene a Viña en otoño. Es plan de pareja tranquilo, de esos que hay que comprar con tiempo porque el teatro es chico. Lo dejamos anotado para que no se les pase.</p>
   <div class="links"><a href="https://www.puntoticket.com/ismael-serrano-2027">Puntoticket →</a></div>
 </article>
-<article class="item"><div><span class="tag who">🔄 Actualizaciones de lo ya publicado</span></div><h3>🔄 Cambios en panoramas que ya teníamos</h3><div class="meta">Revisado el martes 15/12 en Pindoor, Songkick, Portaltickets, Puntoticket, Visita Viña, Emol y Al Aire Libre</div><ul class="short">
-  <li><b>⚽ ¡Everton vuelve a la Copa Libertadores!</b> Le ganó <b>3-1 a la UC</b> anoche en el Claro Arena, con diez jugadores desde el minuto 64 (goles de Nicolás Montiel y dos de Lucas Soto). Se queda con el cupo Chile 4 y entra en la <b>Fase 2 de la Libertadores 2027</b>; su rival se sortea el <b>jueves 17/12</b>. Para el de 7 hay tema hasta marzo. Sacamos la tarjeta del partido.</li>
-  <li><b>🎄 Hoy martes:</b> el Concierto de Navidad PUCV en el Teatro Municipal de Viña sigue siendo solo con invitación. <b>Mañana miércoles 16/12</b> están «Navidad con swing» en el Teatro Municipal de Viña (19:00) y el Coro de Cámara PUCV en Destino Valparaíso (Pindoor lo da a las 18:00).</li>
-  <li><b>🎬 «Los Fantasmas de Scrooge» en el Duoc:</b> Pindoor muestra otra función el <b>vie 18/12 a las 17:00</b> en el Edificio Cousiño, por si no alcanzaron a ir ayer.</li>
-  <li><b>📍 Trotamundos:</b> revisé su cartelera en Songkick (DJ Raff 7/1, Biohazard 12/2 y Overkill 11/3) y en el listado de Pindoor. No hay fechas nuevas que no estén ya en esta lista; lo que viene más pronto es el tributo a King Gizzard (jue 17/12), Ariel Núñez con fiesta (vie 18/12) y el Festival de Cumbia (sáb 19/12).</li>
-  <li><b>Sacamos</b> lo que ya pasó: Everton vs UC y la función del lunes de «Los Fantasmas de Scrooge».</li>
-  <li><b>No encontré</b> conciertos nuevos de cumbia, salsa, hip hop, rap ni batallas de freestyle en la región: lo que hay de esos estilos ya está más abajo (Festival de Cumbia, Ariel Núñez, Jonas Sanche en San Antonio, socials de salsa, One Shot Tour, Matiah Chinaski, Ana Tijoux). <b>No se pudo abrir hoy:</b> la cartelera de Trotamundos en Passline, Ticketplus, Barbones, JaranaX, Salsavida y las fichas individuales de Portaltickets (usé su listado regional).</li>
-</ul></article>
-<article class="item">
-  <div><span class="tag paid">Pagado (en JaranaX; el precio final está en la boletería de Evently)</span><span class="tag who">Jóvenes 19 · +18</span><span class="tag who">🎵 DJ · Guaracha y perreo</span> <span class="tag who">Ya publicado</span> <span class="tag who">ES HOY</span></div>
-  <h3>🍹 «Sugar»: sunset de guaracha y perreo en Ipanema Club · ES HOY</h3>
-  <div class="meta">Mar 15 de diciembre, desde las 18:00 · Ipanema Club, Viña del Mar · JaranaX (entradas en Evently)</div>
-  <p>Una fiesta con DJ que parte de tarde, con el sol bajando, para que las de 19 celebren el fin de semestre. Es guaracha y perreo, más de ellas que de ustedes. Es un club, así que es para mayores de 18. Que revisen el valor en Evently antes de ir.</p>
-  <div class="links"><a href="https://www.jaranax.com/evento/valparaiso/sugar-sunset-de-guaracha-y-perreo-ipanema-club-14942">JaranaX →</a></div>
-</article>
-<article class="item">
-  <div><span class="tag free">Precio no informado (el museo es público; confirmen)</span><span class="tag who">Jóvenes 19 · Familia</span><span class="tag who">🧠 Ciencia · Salud</span> <span class="tag who">Ya publicado</span> <span class="tag who">ES HOY</span></div>
-  <h3>🧠 Charla: «¿Cómo se comunican las neuronas y qué pasa cuando sus conexiones se alteran?» · ES HOY</h3>
-  <div class="meta">Mar 15 de diciembre, 16:00 · Museo de Historia Natural de Valparaíso, Condell 1546 · Pindoor</div>
-  <p>Una conferencia de neurociencia, justo para la hija que estudia kinesiología. Va bien con la muestra «Sinapsis», que está en el mismo museo hasta el 24/12. La de 13 también puede ir si le gusta la ciencia. Pindoor no publica el expositor ni el precio.</p>
-  <div class="links"><a href="https://pindoor.cl/panoramas/como-se-comunican-las-neuronas-y-que-ocurre-cuando-sus-conexiones-se-alteran-1253">Pindoor →</a></div>
-</article>
 <article class="item">
   <div><span class="tag paid">Pagado (la temporada pasada costaba $4.000 a $7.000 por persona en Puntoticket; precio 2026-27 por confirmar)</span><span class="tag who">Familia · Niños 7-13 · Pareja</span> <span class="tag who">Ya publicado</span></div>
   <h3>🎡 Vuelve la Gran Rueda a Viña del Mar</h3>
-  <div class="meta">Abre esta semana o la próxima (la municipalidad dijo «la próxima semana» el 11/12; al 15/12 la fecha exacta sigue sin publicarse) · Av. Perú, Viña del Mar · G5 Noticias</div>
+  <div class="meta">Abre esta semana o la próxima (la municipalidad dijo «la próxima semana» el 11/12; al 16/12 la fecha exacta sigue sin publicarse) · Av. Perú, Viña del Mar · G5 Noticias</div>
   <p>La rueda gigante vuelve al borde costero de Viña por el verano. Es plan para los siete: arriba se ve toda la bahía, y al atardecer es salida romántica para Jocelyn y Luis. La temporada pasada las entradas se vendían por hora en Puntoticket. Los niños de menos de 1,30 m pagaban tarifa rebajada, y el primer fin de semana se agotaron. Compren apenas abra la venta.</p>
   <div class="links"><a href="https://g5noticias.cl/2026/12/11/vina-del-mar-se-prepara-para-el-verano-con-la-gran-rueda-y-otras-atracciones-para-seguir-posicionandose-como-el-mejor-destino-turistico/">G5 Noticias →</a></div>
 </article>
@@ -787,13 +812,6 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
   <div class="links"><a href="https://pindoor.cl/panoramas/el-museo-del-prado-en-valparaiso-1182">Pindoor →</a></div>
 </article>
 <article class="item">
-  <div><span class="tag paid">Solo con invitación</span><span class="tag who">Familia</span><span class="tag who">🎄 Navidad · Música</span> <span class="tag who">Ya publicado</span> <span class="tag who">ES HOY</span></div>
-  <h3>🎄 Concierto de Navidad PUCV en el Teatro Municipal de Viña · ES HOY</h3>
-  <div class="meta">Hoy mar 15 de diciembre, 19:00 · Teatro Municipal de Viña del Mar · Teatro Viña (entradas disponibles desde el mar 8/12)</div>
-  <p>Un concierto navideño de la Católica de Valparaíso, en horario para ir en familia un día de semana. <b>Ojo:</b> según la PUCV es solo con invitación, así que vayan únicamente si consiguen una. No es el del Coro de Cámara PUCV del 16/12 en Destino Valparaíso, que ya teníamos.</p>
-  <div class="links"><a href="https://teatrovina.cl/evento/concierto-de-navidad-pucv/">Teatro Viña →</a></div>
-</article>
-<article class="item">
   <div><span class="tag paid">Pagado (entradas «pronto»)</span><span class="tag who">Pareja · Hijas 19 · +18</span><span class="tag who">😂 Humor</span> <span class="tag who">Ya publicado</span></div>
   <h3>😂 Verano en Barbones: Mauricio González (7/1) y «Not Panel en vivo» (15/1)</h3>
   <div class="meta">Jue 7 de enero, 20:00 (Mauricio González) y vie 15 de enero, 21:00 («Not Panel» en vivo) · Barbones Comedy, Viña del Mar · cartelera de Barbones y Showpass · aviso con anticipación</div>
@@ -823,7 +841,7 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
   </article>
 <article class="item">
     <div><span class="tag paid">Precio no informado</span><span class="tag who">Familia · Niños 7-13</span><span class="tag who">🎵 Música</span></div>
-    <h3>🎄 Navidad en el Teatro Municipal de Viña: «Navidad con swing» y «Navidad en el Teatro»</h3>
+    <h3>🎄 Navidad en el Teatro Municipal de Viña: «Navidad con swing» y «Navidad en el Teatro» · ES HOY</h3>
     <div class="meta">Mié 16 de diciembre, 19:00 a 21:00 («Navidad con swing») y sáb 19 de diciembre, 20:30, al aire libre y gratis («Navidad en el Teatro») · Teatro Municipal de Viña del Mar · agenda Visita Viña</div>
     <p>Dos funciones navideñas en el teatro de Viña, en horario para ir con los de 7, 10 y 13. Las entradas de «Navidad con swing» se liberan el miércoles 9/12.</p>
     <div class="links"><a href="https://visitavina.munivina.cl/actividades/">Visita Viña →</a></div>
@@ -893,7 +911,7 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
   </article>
 <article class="item">
     <div><span class="tag free">Gratis</span><span class="tag who">Familia</span><span class="tag who">🎵 Música</span> <span class="tag who">Ya publicado</span></div>
-    <h3>🎄 Concierto de Navidad del Coro de Cámara PUCV</h3>
+    <h3>🎄 Concierto de Navidad del Coro de Cámara PUCV · ES HOY</h3>
     <div class="meta">Mié 16 de diciembre, 18:00 o 19:00 (la PUCV dice 19:00; lleguen a las 18:00) · Plaza Central de Destino Valparaíso, Barrio Puerto · G5 Noticias</div>
     <p>Concierto coral navideño al aire libre, a la salida del trabajo y del colegio. Corto y familiar, para entrar en ambiente. La PUCV confirma entrada liberada y sin inscripción.</p>
     <div class="links"><a href="https://g5noticias.cl/2026/11/30/la-magia-de-la-navidad-y-una-inedita-experiencia-de-realidad-virtual-encabezan-la-programacion-de-diciembre-en-destino-valparaiso/">G5 Noticias →</a></div>
@@ -1005,10 +1023,10 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
   </article>
 <article class="item">
     <div><span class="tag paid">Pagado (precio por confirmar)</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Música</span> <span class="tag who">Ya publicado</span></div>
-    <h3>Bruno Borlone &amp; La Funky Fantástica Orquesta</h3>
+    <h3>🎤 Bruno Borlone &amp; La Funky Fantástica Orquesta, con Juan Sativo y Solo di Medina</h3>
     <div class="meta">Vie 18 de diciembre, 20:00 · Teatro Mauri SCD, Valparaíso · Portaltickets · aviso con anticipación</div>
-    <p>Funk y black music con orquesta en vivo: para El Fonseca.</p>
-    <div class="links"><a href="https://www.portaldisc.com/tickets/R05">Portaltickets →</a></div>
+    <p>Funk y black music con orquesta en vivo: Bruno Borlone lleva sus remixes a formato banda. <b>🔄 Actualizado (14/12):</b> los invitados confirmados son <b>Juan Sativo (Tiro de Gracia)</b>, <b>Solo di Medina (La Pozze Latina)</b> y Lalo Ibeas (Chancho en Piedra), y anuncian más sorpresas. El plan hip hop del fin de semana para El Fonseca.</p>
+    <div class="links"><a href="https://www.portaldisc.com/evento/brunoborloneylafunkyfantasticaorquestaenvalpo">Portaltickets →</a> <a href="https://g5noticias.cl/2026/12/14/bruno-borlone-lleva-sus-remixes-a-formato-banda-en-vivo-en-teatro-mauri-scd-con-invitados-de-chancho-en-piedra-tiro-de-gracia-y-la-pozze-latina/">G5 Noticias →</a></div>
   </article>
 <article class="item">
     <div><span class="tag free">Gratis</span><span class="tag who">Familia · Jóvenes 19</span><span class="tag who">🎵 Música</span> <span class="tag who">Ya publicado</span></div>
@@ -1211,7 +1229,7 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
 
 <!-- CASAS -->
 <section id="casas" role="tabpanel" aria-labelledby="t-casas" style="--c:var(--casas);max-width:none" hidden>
-  <div class="sec-head"><h2>Casas en arriendo</h2><p>Casas para arrendar en Valparaíso, ordenadas de la más cercana a la más lejana del Congreso · tope $700.000 al mes · distancias estimadas · revisado el martes 15/12 · sin casas nuevas hoy (en Trovit y Mitula todo lo nuevo eran departamentos o casas en Curauma, Placilla y Villa Cardenal Samoré) · 80 siguen · sin cambios de precio</p></div>
+  <div class="sec-head"><h2>Casas en arriendo</h2><p>Casas para arrendar en Valparaíso, ordenadas de la más cercana a la más lejana del Congreso · tope $700.000 al mes · distancias estimadas · revisado el miércoles 16/12 · sin casas nuevas hoy (lo nuevo eran piezas, departamentos o casas en Curauma y Placilla) · 80 siguen · sin cambios de precio</p></div>
   <div class="tbl"><table>
     <thead><tr><th>Foto</th><th>Ubicación</th><th>Distancia al Congreso</th><th>Arriendo mensual</th><th>Gastos comunes / garantía</th><th>Dorm · Baños</th><th>m²</th><th>Extras</th><th>Aviso</th></tr></thead>
     <tbody>
@@ -1297,14 +1315,14 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
       <tr><td class="foto"><img src="https://img2.rentola.com/zVFdPF9QeC-iTdsa61JLp3zJXQE=/filters:format(webp)/http%3A%2F%2Fimgcf.ecn.cl%2F600%2Fec%2Fec193499edd32c59c35bd18ba19beeaf4decc215.bin.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></td><td><b>Av. Rodelillo, paradero 20</b><br>Casa</td><td>≈4,5 km estimado · en micro por Av. Argentina</td><td class="num">$300.000</td><td>No informado</td><td>2 · No informado</td><td>68</td><td>No informado</td><td><a href="https://casasparati.cl/listings/arriendo-casa-en-av-rodelillo-paradero-20-pd4747d">casasparati · hace 17 días</a> <span class="tag who">ya vista (sigue vigente)</span></td></tr>
     </tbody>
   </table></div>
-  <p class="note"><b>Fuentes fijas hoy:</b> revisé <b>Trovit</b> (primera página de casas y departamentos en arriendo en Valparaíso, 30 avisos) y <b>Mitula</b> (casas en arriendo en Valparaíso). No apareció ninguna casa nueva dentro del tope y la zona: lo nuevo eran departamentos, lofts o casas en Curauma (una de $1.600.000), Placilla y Villa Cardenal Samoré. Sí siguen publicadas, entre otras, la de Vicuña Mackenna en el Cerro Bellavista, Cincel, La Planchada, Av. Rodelillo y las de Cerro Mariposa. No saqué ninguna fila. <b>Hoy no pude revisar:</b> Portal Inmobiliario (el sitio dio error), Mercado Libre, casasparati ni micasaPo (no hubo permiso para abrirlos y la búsqueda web no devolvió avisos de esos sitios); tampoco Yapo, que dio error. Si tienen un rato, denle una mirada a mano a esos cuatro: es donde más se mueven las casas del plan.</p>
+  <p class="note"><b>Fuentes fijas hoy:</b> revisé <b>casasparati</b> (casas en arriendo en Valparaíso, 23 avisos: casi todo eran piezas en Av. Pedro Montt o casas en Curauma y Placilla; las del plan y los cerros, como Santa Julia 656 en el Cerro Cordillera y Av. Pacífico 1001 a $360.000, ya estaban en la tabla), <b>Portal Inmobiliario</b> (46 casas en arriendo en Valparaíso, pero la página no mostró precios ni enlaces: hay una en el <b>Cerro Barón, calle Lautaro</b>, de 2 dormitorios, 2 baños y 80 m², que no pude comparar con el tope; búsquenla a mano) y <b>micasaPo</b> (solo mostró dos casas, de $980.000 y $1.200.000, sobre el tope). También revisé <b>Trovit</b> (casas en el Cerro Barón y en el centro) y <b>Mitula</b>: todo lo que estaba dentro del tope y la zona ya está en la tabla. No saqué ninguna fila. <b>Hoy no pude revisar:</b> Mercado Libre (el sitio rechazó la conexión) ni Yapo.</p>
   <article class="item" style="margin-top:18px;background:var(--tint);border-radius:8px;padding:14px 16px;border-top:none">
     <h3>💡 Datos para arrendar</h3>
     <ul class="short">
-      <li><b>UF de hoy (15/12): $41.550,02.</b> El tope de arriendo del subsidio DS52 en esta región, 11 UF, equivale a ≈$457.050, y el aporte máximo de 4,2 UF, a ≈$174.510 al mes. Según Emol (7/12), la UF terminaría 2026 cerca de <b>$41.678</b> (+4,9% en el año) y llegaría a ≈$41.751 el 9 de enero: si les ofrecen una casa con el arriendo en UF, calculen cuánto subirá cada mes. <a href="https://calculadora-uf.cl/?fecha=2026-12-15">Calculadora UF →</a> <a href="https://www.emol.com/noticias/Economia/2026/12/07/1219274/uf-42-mil.html">Emol →</a></li>
+      <li><b>UF de hoy (16/12): $41.558,04.</b> El tope de arriendo del subsidio DS52 en esta región, 11 UF, equivale a ≈$457.140, y el aporte máximo de 4,2 UF, a ≈$174.540 al mes. Según Emol (7/12), la UF terminaría 2026 cerca de <b>$41.678</b> (+4,9% en el año) y llegaría a ≈$41.751 el 9 de enero: si les ofrecen una casa con el arriendo en UF, calculen cuánto subirá cada mes. <a href="https://calculadora-uf.cl/?fecha=2026-12-16">Calculadora UF →</a> <a href="https://www.emol.com/noticias/Economia/2026/12/07/1219274/uf-42-mil.html">Emol →</a></li>
       <li><b>Subsidio de arriendo DS52 (sigue vigente, sin llamado abierto):</b> el llamado 2026 fue del 7/7 al 7/8. Pide Registro Social de Hogares en el 70%, 4 UF de ahorro e ingresos familiares de 7 a 25 UF; aporta hasta 170 UF en total. El próximo llamado se postula en arriendoenlinea.minvu.cl. <a href="https://www.elmostrador.cl/datos-utiles/2026/08/02/podrias-recibir-hasta-200-mil-al-mes-para-tu-arriendo-como-postular-al-beneficio-2026">El Mostrador →</a></li>
       <li><b>Qué les pueden pedir los dueños (dato de julio, sigue vigente):</b> desde abril de 2026 el arrendador puede pedir el <b>informe REDEC de la CMF</b> (gratis) en vez de DICOM, y desde diciembre rige la <b>Ley 21.719 de datos personales</b>: solo pueden pedir los documentos necesarios, con su consentimiento, y deben borrarlos si no les arriendan. <a href="https://www.contratoslab.cl/blog/evaluar-arrendatario-2026-redec-dicom">ContratosLab →</a></li>
-      <li><b>Nuevo (10/12): «Ley del 5%».</b> Desde enero de 2027, quienes arriendan su tercera vivienda DFL2 pagarán un impuesto único del 5% sobre ese arriendo. Busca atraer inversionistas al arriendo; según Pauta, con buena ocupación y menos oferta nueva, los precios podrían subir en 2027: si encuentran una casa que les sirva, conviene fijar el reajuste por escrito en el contrato. <a href="https://www.pauta.cl/actualidad/2026/12/10/ley-del-5-por-que-vuelven-los-inversionistas-a-la-renta-residencial.html">Pauta →</a></li>
+      <li><b>«Ley del 5%» (10/12, sigue vigente).</b> Desde enero de 2027, quienes arriendan su tercera vivienda DFL2 pagarán un impuesto único del 5% sobre ese arriendo. Busca atraer inversionistas al arriendo; según Pauta, con buena ocupación y menos oferta nueva, los precios podrían subir en 2027: si encuentran una casa que les sirva, conviene fijar el reajuste por escrito en el contrato. <a href="https://www.pauta.cl/actualidad/2026/12/10/ley-del-5-por-que-vuelven-los-inversionistas-a-la-renta-residencial.html">Pauta →</a></li>
     </ul>
   </article>
 
@@ -1313,13 +1331,20 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
 
 <!-- REGION -->
 <section id="region" role="tabpanel" aria-labelledby="t-region" style="--c:var(--region)" hidden>
-<div class="sec-head"><h2>Región</h2><p>Lo que cambia en el día a día · hoy martes sin agua en Reñaca, Reñaca Alto y Concón, y el recordatorio de los fuegos de Año Nuevo · hoy no encontré otras novedades confirmadas en la región</p></div>
+<div class="sec-head"><h2>Región</h2><p>Lo que cambia en el día a día · Av. Borgoño debía reabrir anoche, la temporada de incendios ya se prepara en Quintero y el recordatorio de los fuegos de Año Nuevo</p></div>
   <article class="item">
-    <h3>🚱 Hoy martes sin agua en Reñaca, Reñaca Alto, Montemar y Concón</h3>
-    <div class="meta">Publicado el viernes 11 de diciembre de 2026 · G5 Noticias (Esval) · ya publicado (recordatorio) · el corte es <b>hoy martes 15/12, de 9:00 a 24:00</b></div>
-    <p>Esval cortará el agua para modificar 164 metros de cañerías y dejar avanzar la pavimentación de la conexión <b>Blanca Estela–Camino Internacional</b>. Afecta a sectores de <b>Reñaca Alto, Reñaca y Montemar</b> (Lomas, Bosques, Pinares, Los Almendros, Los Pinos, El Encanto) y de <b>Concón</b>, con calles como Edmundo Eluchans, Borgoño, Blanca Estela y Camino Internacional. Habrá 23 estanques y seis camiones aljibe; el mapa está en esval.cl.</p>
-    <div class="why"><b>Por qué importa:</b> no toca Valparaíso, pero sí a familiares, amigos o pegas en Reñaca y Concón, y a dos clínicas del sector (coordinadas con Esval). Si van hoy a la playa en Reñaca o Concón, cuenten con baños y locales sin agua. Dudas: 600 600 60 60.</div>
-    <div class="links"><a href="https://g5noticias.cl/2026/12/11/corte-programado-esval-adaptara-sus-redes-de-agua-potable-para-permitir-avance-de-la-conexion-vial-blanca-estela-camino-internacional/">G5 Noticias →</a></div>
+    <h3>🚗 Av. Borgoño, en Reñaca, debía volver a sus dos pistas anoche</h3>
+    <div class="meta">Publicado el 7 de diciembre de 2026 · G5 Noticias (Esval) · 🆕 nuevo en el boletín · reapertura prevista para la noche del martes 15/12, sin confirmación oficial todavía</div>
+    <p>Esval cerró unos 200 metros de Av. Borgoño en sentido norte-sur, entre el número 12425 y Playa Las Salinas, por obras preventivas. El tránsito iba en ambos sentidos por la calzada del lado del cerro. Si no hubo atrasos, desde anoche ya se circula normal.</p>
+    <div class="why"><b>Por qué importa:</b> es la ruta para ir a Reñaca y Concón por la costa (a la playa, al SUP o a la fiesta del viernes en Concón). Si hoy pasan y sigue el desvío, es esa obra que se alargó.</div>
+    <div class="links"><a href="https://g5noticias.cl/2026/12/07/renaca-esval-informa-obras-preventivas-que-requeriran-corte-de-transito-de-norte-a-sur-en-tramo-de-avenida-borgono/">G5 Noticias →</a></div>
+  </article>
+  <article class="item">
+    <h3>🔥 Temporada de incendios: Quintero ya lleva más de 50 km de cortafuegos</h3>
+    <div class="meta">Martes 15 de diciembre de 2026 · G5 Noticias (Municipalidad de Quintero) · 🆕 nuevo</div>
+    <p>Quintero abrió más de <b>50 kilómetros de cortafuegos</b> de 5 metros de ancho en Valle Alegre, Ritoque, Los Boldos y San Ramón, y está dejando lista la pista de la FACh como base de abastecimiento para los aviones de Conaf. El alcalde dijo estar preocupado por el verano y pidió a quienes viven cerca de quebradas y bosques limpiar el pasto seco alrededor de sus casas.</p>
+    <div class="why"><b>Por qué importa:</b> en los cerros de Valparaíso vale el mismo consejo: retiren pasto seco y basura del patio y de la quebrada cercana, y tengan a mano una mochila de emergencia. Si buscan casa en arriendo, fíjense también en eso.</div>
+    <div class="links"><a href="https://g5noticias.cl/2026/12/15/quintero-ejecutan-mas-de-50-kilometros-de-cortafuegos-ante-la-llegada-de-las-altas-temperaturas/">G5 Noticias →</a></div>
   </article>
   <article class="item">
     <h3>🎆 Fuegos de Año Nuevo: 18,5 minutos, coordinados con Viña y con menos ruido</h3>
