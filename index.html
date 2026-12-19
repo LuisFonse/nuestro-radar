@@ -190,7 +190,7 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
         <path d="M180 101c-1.8-2.9-6-2.2-6 .7 0 2.6 6 5.9 6 5.9s6-3.3 6-5.9c0-2.9-4.2-3.6-6-.7z" fill="#f48aa0"/>
       </svg>
     </div>
-    <div class="eyebrow">Edición N°53 · viernes 18 de diciembre de 2026</div>
+    <div class="eyebrow">Edición N°54 · sábado 19 de diciembre de 2026</div>
     <h1>Nuestro Radar</h1>
     <p>Para El Fonseca y La Sonrisita · Región de Valparaíso</p>
   </div>
@@ -201,7 +201,7 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
     <button class="tab" role="tab" id="t-portada" aria-controls="portada" style="--c:var(--harbor)">Portada</button>
     <button class="tab" role="tab" id="t-sonrisita" aria-controls="sonrisita" style="--c:var(--sonrisita)"><span class="dot"></span>La Sonrisita <span class="n">4</span></button>
     <button class="tab" role="tab" id="t-fonseca" aria-controls="fonseca" style="--c:var(--fonseca)"><span class="dot"></span>El Fonseca <span class="n">5</span></button>
-    <button class="tab" role="tab" id="t-panoramas" aria-controls="panoramas" style="--c:var(--panoramas)"><span class="dot"></span>Panoramas <span class="n">119</span></button>
+    <button class="tab" role="tab" id="t-panoramas" aria-controls="panoramas" style="--c:var(--panoramas)"><span class="dot"></span>Panoramas <span class="n">110</span></button>
     <button class="tab" role="tab" id="t-casas" aria-controls="casas" style="--c:var(--casas)"><span class="dot"></span>Casas <span class="n">81</span></button>
     <button class="tab" role="tab" id="t-region" aria-controls="region" style="--c:var(--region)"><span class="dot"></span>Región <span class="n">3</span></button>
     <button class="tab" role="tab" id="t-muro" aria-controls="muro" style="--c:#b8566e"><span class="dot"></span>💬 Muro</button>
@@ -212,56 +212,55 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
 
 <!-- PORTADA -->
 <section id="portada" role="tabpanel" aria-labelledby="t-portada" style="--c:var(--harbor);max-width:none">
-  <p class="lede">¡Buenos días, par! Viernes con noticia futbolera: <b>Everton ya tiene rival en la Libertadores y es el Santos de Neymar</b>, con la ida en Viña entre el 16 y el 18 de febrero (al de 7 le va a explotar la cabeza). Fonseca: <b>parche urgente para Node.js 26</b> (una falla 9,8 en <code>JSON.parse</code>) y un Drupal que ya están atacando. Sonrisita: <b>la presión que sube y baja se asoció a más riesgo de muerte aunque el promedio esté bien</b>, y el CORE aprobó $609 millones para ambulancias y equipos del Servicio de Salud Valparaíso–San Antonio. ⏰ <b>Hoy cierra la TENS de la residencia de Cerro Alegre.</b> Para el finde: Navidad gratis en Quilpué y Villa Alemana, y la Gran Rueda ya gira en Viña. En arriendos no aparecieron casas nuevas: siguen las 81.</p>
+  <p class="lede">¡Buenos días, par! Sábado con aviso urgente para El Fonseca: <b>Jonas Sanche toca HOY en San Antonio</b> (19:00), y en Trotamundos es noche de <b>Festival de Cumbia</b> para La Sonrisita. Y ya celebramos: <b>las Leonas de Quilpué son campeonas</b> (89-87 en alargue); los hombres juegan la final en casa mañana y el lunes. Fonseca: <b>Cisco ASA/FTD con una falla 10/10 que ya explotan</b> y el vCenter de VMware en la lista de CISA. Sonrisita: <b>Perú en emergencia por dengue</b> y qué mirar en la consulta este verano. ⏰ <b>Hoy cierra la TENS de Parto Integral del Fricke.</b> En arriendos, sin casas nuevas: siguen las 81.</p>
   <div class="news-grid">
-    <button class="card" data-go="sonrisita" style="--c:var(--sonrisita)"><span class="k">La Sonrisita</span><span class="t">La presión que sube y baja: más riesgo aunque el promedio esté bien</span><span class="s">Vitamina B3 para una enfermedad genética rarísima · $609 millones para ambulancias y un ecógrafo del Eduardo Pereira · ⏰ hoy cierra Cerro Alegre y mañana, Parto Integral del Fricke</span></button>
-    <button class="card" data-go="fonseca" style="--c:var(--fonseca)"><span class="k">El Fonseca</span><span class="t">Node.js 26: falla 9,8 en JSON.parse, actualicen a 26.15.1</span><span class="s">Drupal JSON:API bajo ataque · Google exige MCP para Gmail y Drive desde febrero · Oracle crece 38% · SDK de Rust para Claude</span></button>
-    <button class="card" data-go="panoramas" style="--c:var(--panoramas)"><span class="k">Panoramas</span><span class="t">Everton recibe al Santos de Neymar, y Navidad gratis en Quilpué y Villa Alemana</span><span class="s">Hoy: Leones por el título, C-Funk en Concón, Ariel Núñez en Trotamundos y salsa en vivo en Cervezocracia · R&amp;B Nights el 16/1 · la Gran Rueda ya abrió</span></button>
-    <button class="card" data-go="casas" style="--c:var(--casas)"><span class="k">Casas</span><span class="t">Sin casas nuevas hoy: siguen 81 bajo el tope</span><span class="s">UF de hoy: $41.574 · la del Cerro Alegre a $560.000 sigue publicada · hoy tampoco cargaron las cuatro fuentes fijas</span></button>
-    <button class="card" data-go="region" style="--c:var(--region)"><span class="k">Región</span><span class="t">El aguinaldo de Navidad llega solo con la pensión de diciembre</span><span class="s">$805 millones para cámaras en Quilpué · roban cables en Quillota: 5.500 clientes afectados este año</span></button>
+    <button class="card" data-go="sonrisita" style="--c:var(--sonrisita)"><span class="k">La Sonrisita</span><span class="t">Dengue: Perú en emergencia y los signos de alarma que hay que conocer</span><span class="s">Antibióticos en la infancia y colon irritable · una IA que escucha señales de Alzheimer · ⏰ hoy cierra Parto Integral del Fricke y el martes, Urgencias de Limache</span></button>
+    <button class="card" data-go="fonseca" style="--c:var(--fonseca)"><span class="k">El Fonseca</span><span class="t">Cisco ASA y FTD: falla 10,0 en la VPN, explotada y sin workaround</span><span class="s">vCenter en la lista de CISA · Mistral libera modelos de un millón de tokens · el agente de código de Perplexity · dictado de Claude en cualquier app</span></button>
+    <button class="card" data-go="panoramas" style="--c:var(--panoramas)"><span class="k">Panoramas</span><span class="t">Hoy: Jonas Sanche en San Antonio y Festival de Cumbia en Trotamundos</span><span class="s">Leones por el título mañana y el lunes · Navidad gratis en Quilpué · vela infantil en Concón · cómo serán los fuegos de Año Nuevo</span></button>
+    <button class="card" data-go="casas" style="--c:var(--casas)"><span class="k">Casas</span><span class="t">Sin casas nuevas hoy: siguen 81 bajo el tope</span><span class="s">UF de hoy: $41.582 · lo nuevo en Trovit y Mitula era Curauma, departamentos o sobre el tope · las cuatro fuentes fijas no cargaron</span></button>
+    <button class="card" data-go="region" style="--c:var(--region)"><span class="k">Región</span><span class="t">Alerta roja por incendio forestal en La Cruz</span><span class="s">La región ya tiene más muertes que nacimientos · cancha sintética para Villa Alemana</span></button>
     <button class="card" data-go="muro" style="--c:#b8566e"><span class="k">💬 Muro</span><span class="t">Déjense un mensaje</span><span class="s">Escriban aquí mismo, eligiendo el tema</span></button>
   </div>
   <div class="sobremesa">
     <span class="eyebrow">Para la sobremesa</span>
-    Un estudio holandés con casi 8.000 reportes de dueños de perros y gatos encontró que jugar con la mascota sube el ánimo, pero <b>no amortigua el estrés</b> del momento. Pregunta para la mesa: si tuvieran que elegir una mascota para la familia de siete, ¿perro, gato o algo más raro? Y ¿quién la sacaría a pasear de verdad? <a href="https://www.sciencedaily.com/releases/2026/12/261215225742.htm">ScienceDaily →</a>
+    Según el CIPEM, en la Región de Valparaíso ya mueren más personas de las que nacen, y en 2050 más de un tercio tendrá 60 años o más. Pregunta para la mesa (con los siete): ¿cómo se imaginan a la familia en 2050? ¿Quién vivirá cerca del mar, quién estará cocinando para todos y quién seguirá jugando a la pelota? <a href="https://g5noticias.cl/2026/12/18/segun-estudio-de-cipem-valparaiso-ya-registra-mas-defunciones-que-nacimientos-desde-2024/">G5 Noticias →</a>
   </div>
 
 </section>
 
 <!-- SONRISITA -->
 <section id="sonrisita" role="tabpanel" aria-labelledby="t-sonrisita" style="--c:var(--sonrisita)" hidden>
-  <div class="sec-head"><h2>La Sonrisita</h2><p>Salud, enfermería y lo que se mueve en el mundo TENS · viernes con la presión que sube y baja, la vitamina B3 que ayudó a niños con una enfermedad genética rarísima, la plata del CORE para ambulancias y equipos del SSVSA y los concursos TENS (hoy cierra uno)</p></div>
+  <div class="sec-head"><h2>La Sonrisita</h2><p>Salud, enfermería y lo que se mueve en el mundo TENS · sábado con el dengue que avanza en Perú (y qué mirar en la consulta este verano), los antibióticos en la infancia y el colon irritable, una IA que busca señales de Alzheimer en la forma de hablar y los concursos TENS (hoy cierra uno)</p></div>
 <article class="item">
-    <h3>🩺 La presión que sube y baja: más riesgo de muerte aunque el promedio esté bien</h3>
-    <div class="meta">17/12/2026 · ScienceDaily / Amsterdam UMC (presentado en el congreso anual de la EASD, en Milán) · 🆕 nuevo</div>
-    <p>Con datos de <b>57.611 personas del UK Biobank</b> (edad media 55 años, seguimiento de unos 5 años), el equipo de Fariba Ahmadizar vio que la <b>variabilidad</b> de la presión entre una toma y otra se asoció con más muertes por cualquier causa, incluso descontando el promedio: por cada desviación estándar de variabilidad sistólica, el riesgo subió un <b>11%</b>. La variabilidad diastólica también se asoció con más ACV (12%). Lo más llamativo: las personas con <b>diabetes tipo 2 y presión muy variable</b> tuvieron <b>2,8 veces</b> el riesgo de muerte del grupo de referencia. Con la demencia no hubo asociación. Es un estudio observacional presentado en un congreso: muestra asociación, no causa, y todavía no se sabe si bajar la variabilidad reduce el riesgo.</p>
-    <div class="why"><b>Por qué importa:</b> en el control de signos vitales, una presión «que anda saltando» no es solo ruido. Registrar bien cada toma (misma posición, reposo, manguito adecuado) y avisar cuando un paciente diabético tiene cifras muy dispares entre controles ayuda a que el equipo lo mire con más atención.</div>
-    <div class="links"><a href="https://www.sciencedaily.com/releases/2026/12/261214215242.htm">Fuente →</a></div>
+    <h3>🦟 Dengue: Perú en emergencia sanitaria y lo que el equipo de salud en Chile tiene que mirar este verano</h3>
+    <div class="meta">18/12/2026 · G5 Noticias, con la Dra. María Paz Bertoglia (UNAB) y datos del Minsal de Perú y la OPS · 🆕 nuevo</div>
+    <p>Perú declaró <b>emergencia sanitaria por 90 días</b> en todo el país: lleva cerca de <b>160 mil casos y 252 muertes</b> en 2026 (casi cinco veces los casos de 2025), con UCI de adultos al 100% en Tacna, Callao e Ica. En Chile, hasta la semana 46 hubo <b>24 casos importados</b> (7 desde Perú), y el brote de Rapa Nui (27 casos locales) se cerró en junio. El Minsal dice que todo lo detectado en el continente ha sido importado; el riesgo es que un viajero infectado llegue a zonas donde ya vive el <i>Aedes aegypti</i>, sobre todo en el norte.</p>
+    <div class="why"><b>Por qué importa:</b> la mayoría del equipo nunca ha visto un caso. En triage, preguntar por viajes recientes ante fiebre es clave. Los signos de alarma aparecen cuando baja la fiebre (días 3 a 7): dolor abdominal intenso, vómitos persistentes, sangrado de encías o nariz y decaimiento marcado. Una segunda infección aumenta el riesgo de dengue grave.</div>
+    <div class="links"><a href="https://g5noticias.cl/2026/12/18/emergencia-por-dengue-en-peru-que-riesgo-corre-chile-este-verano/">G5 Noticias →</a></div>
   </article>
   <article class="item">
-    <h3>💊 Vitamina B3 en dosis altas ayudó a niños con una enfermedad genética rarísima</h3>
-    <div class="meta">17/12/2026 · ScienceDaily / Murdoch Children's Research Institute (Australia) y Universidad de Luxemburgo, en <i>Journal of Inherited Metabolic Disease</i> · 🆕 nuevo</div>
-    <p>La <b>deficiencia de NAXD</b>, descrita recién en 2019, afecta cómo las células producen energía. Los niños nacen aparentemente sanos, pero una infección común (una gripe o un COVID) puede gatillar un deterioro brusco del cerebro o del corazón. El estudio describe <b>9 niños</b>: cuatro con síntomas neurológicos, cuatro con problemas cardíacos y un mortinato. Los <b>cuatro que recibieron niacina (vitamina B3) en dosis altas sobrevivieron</b> a episodios de fiebre e infección que podían ser graves. La muestra es mínima y no hubo grupo de comparación: es una pista prometedora, no un tratamiento probado.</p>
-    <div class="why"><b>Por qué importa:</b> en enfermedades metabólicas raras, la fiebre y las infecciones «simples» pueden descompensar en horas. Es un buen recordatorio para pediatría: ante un niño con diagnóstico metabólico que llega con fiebre, se avisa altiro y se sigue su protocolo de emergencia. Y ojo: la niacina en dosis altas solo con indicación médica.</div>
-    <div class="links"><a href="https://www.sciencedaily.com/releases/2026/12/261215075914.htm">Fuente →</a></div>
+    <h3>💊 Más antibióticos desde la infancia, más colon irritable a los 24 años</h3>
+    <div class="meta">17/12/2026 · ScienceDaily, con base en un estudio presentado en la UEG Week 2026 (Barcelona) con la cohorte sueca BAMSE · 🆕 nuevo</div>
+    <p>Con <b>2.853 jóvenes</b> seguidos desde que nacieron, el equipo de Jessica Sjölund cruzó el registro de recetas desde los 9-11 años con el diagnóstico de <b>síndrome de intestino irritable</b> a los 24. Haber recibido antibióticos se asoció a un 50% más de probabilidad (OR 1,5), y el riesgo subió con la cantidad de cursos: 6 o más, OR 1,7. Con tres o más cursos de <b>cefalosporinas</b>, la asociación fue mucho mayor (OR 6,0), aunque con un intervalo muy amplio. Es observacional y presentado en un congreso: los autores aclaran que no prueba causa, y no midieron la microbiota.</p>
+    <div class="why"><b>Por qué importa:</b> suma evidencia para el uso prudente de antibióticos en niños y adolescentes. En educación a familias sirve recordar que no se usan para resfríos virales y que, cuando se indican, se completa el tratamiento tal como lo indicó el médico.</div>
+    <div class="links"><a href="https://www.sciencedaily.com/releases/2026/12/261213035423.htm">Fuente →</a></div>
   </article>
   <article class="item">
-    <h3>🚑 $609 millones para ambulancias y equipos del Servicio de Salud Valparaíso–San Antonio</h3>
-    <div class="meta">Jueves 17/12/2026 · G5 Noticias (Consejo Regional de Valparaíso y SSVSA) · 🆕 nuevo</div>
-    <p>El CORE aprobó tres proyectos del SSVSA por <b>$609.255.000</b>: <b>dos ambulancias nuevas</b> para el Hospital Claudio Vicuña de San Antonio ($317,9 millones), equipamiento odontológico ($227,4 millones: sillones dentales para los Cesfam Jean y Marie Thierry y Plaza Justicia y para el Centro de Especialidades Odontológicas, equipos para Juan Fernández y para la especialidad maxilofacial del <b>Van Buren</b>) y un <b>ecógrafo para el Hospital Eduardo Pereira</b> ($64 millones). La nota no da plazos de compra ni de entrega.</p>
-    <div class="why"><b>Por qué importa:</b> son los mismos establecimientos donde hay concursos TENS en la tabla (Claudio Vicuña y los pools del Eduardo Pereira). Equipos nuevos suelen traer capacitación: si postulan ahí, sirve preguntar por eso en la entrevista.</div>
-    <div class="links"><a href="https://g5noticias.cl/2026/12/17/ssvsa-obtiene-mas-de-609-millones-para-reposicion-de-ambulancias-y-adquisicion-de-equipamiento-clinico/">G5 Noticias →</a></div>
+    <h3>🧠 Una IA que busca señales tempranas de Alzheimer en la forma de hablar</h3>
+    <div class="meta">18/12/2026 · ScienceDaily / Penn State, con trabajos en <i>Journal of Alzheimer's Disease Reports</i> y <i>Frontiers in Aging Neuroscience</i> · 🆕 nuevo</div>
+    <p>Investigadores de Penn State desarrollan una herramienta que analiza transcripciones del habla (elección de palabras, repeticiones, fluidez y cómo se ordenan las ideas) para detectar signos de deterioro cognitivo en menos de un minuto. La versión más avanzada adaptaría sus preguntas a cada respuesta y sumaría otras señales, como el desempeño en tareas o el movimiento de los ojos. <b>Ojo:</b> la nota no entrega precisión ni tamaño de muestra; todavía la están probando en distintas poblaciones y la quieren validar en residencias de adultos mayores.</p>
+    <div class="why"><b>Por qué importa:</b> en ELEAM y atención domiciliaria, el TENS es quien más conversa con el paciente. Notar y registrar cambios en cómo habla (palabras que no encuentra, frases que repite) y avisar al equipo sigue siendo la mejor «herramienta» disponible hoy.</div>
+    <div class="links"><a href="https://www.sciencedaily.com/releases/2026/12/261215225746.htm">Fuente →</a></div>
   </article>
   <article class="item">
     <h3>📋 Concursos y ofertas TENS</h3>
-    <div class="meta">Revisado el viernes 18/12 · sin avisos nuevos confirmados · ⏰ <b>cierran en 3 días o menos:</b> la residencia de Cerro Alegre (<b>HOY viernes 18/12</b>) y Parto Integral del Fricke (<b>mañana sábado 19/12</b>)</div>
+    <div class="meta">Revisado el sábado 19/12 · sin avisos nuevos confirmados · ⏰ <b>cierran en 3 días o menos:</b> Parto Integral del Fricke (<b>HOY sábado 19/12</b>) y Urgencias del Hospital de Limache (<b>martes 22/12</b>)</div>
     <p><b>Públicos</b></p>
 <div class="tbl"><table>
 <thead><tr><th>Institución</th><th>Cargo / servicio</th><th>Comuna</th><th>Renta</th><th>Cierre</th><th>Enlace</th></tr></thead>
 <tbody>
-<tr><td><b>Hospital Santo Tomás de Limache</b> (SS Viña del Mar–Quillota–Petorca)</td><td>Técnico en Enfermería, Unidad de Urgencias; suplencia o reemplazo, 1 plaza · publicado ≈11/12 (jornada no confirmada)</td><td>Limache</td><td>$602.343 (referencial)</td><td class="num">22/12</td><td><a href="https://trabajopublico.cl/tecnico-en-enfermeria-unidad-de-urgencias-145551">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
-<tr><td><b>Hospital Dr. Gustavo Fricke</b> (SS Viña del Mar–Quillota–Petorca)</td><td>Técnico(a) en Enfermería, Unidad de Parto Integral; contrata, 1 plaza · publicado ≈10/12 (jornada no confirmada)</td><td>Viña del Mar</td><td>$730.333 (referencial)</td><td class="num">⏰ 19/12 (mañana sábado)</td><td><a href="https://trabajopublico.cl/tecnicoa-en-enfermeria-unidad-de-parto-integral-145516">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
-<tr><td><b>Servicio Nacional de Protección Especializada a la Niñez y Adolescencia</b> (Dirección Regional Valparaíso)</td><td>TENS para la Residencia Familiar Cerro Alegre; contrata, 1 plaza · publicado el 4/12 (no es un servicio de salud: es una residencia de niños, niñas y adolescentes)</td><td>Valparaíso</td><td>$779.154 brutos (referencial)</td><td class="num">⏰ 18/12 (HOY)</td><td><a href="https://trabajopublico.cl/tens-residencia-familiar-cerro-alegre-region-de-valparaiso-145426">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
+<tr><td><b>Hospital Santo Tomás de Limache</b> (SS Viña del Mar–Quillota–Petorca)</td><td>Técnico en Enfermería, Unidad de Urgencias; suplencia o reemplazo, 1 plaza · publicado ≈11/12 (jornada no confirmada)</td><td>Limache</td><td>$602.343 (referencial)</td><td class="num">⏰ 22/12 (martes)</td><td><a href="https://trabajopublico.cl/tecnico-en-enfermeria-unidad-de-urgencias-145551">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
+<tr><td><b>Hospital Dr. Gustavo Fricke</b> (SS Viña del Mar–Quillota–Petorca)</td><td>Técnico(a) en Enfermería, Unidad de Parto Integral; contrata, 1 plaza · publicado ≈10/12 (jornada no confirmada)</td><td>Viña del Mar</td><td>$730.333 (referencial)</td><td class="num">⏰ 19/12 (HOY sábado)</td><td><a href="https://trabajopublico.cl/tecnicoa-en-enfermeria-unidad-de-parto-integral-145516">Ver aviso</a> <span class="tag who">Sigue abierto</span></td></tr>
 <tr><td><b>Hospital Dr. Eduardo Pereira</b></td><td>Pool de reemplazos TENS Pabellón; jornada completa (piden registro en la Superintendencia y Hepatitis B)</td><td>Valparaíso</td><td>No informada</td><td class="num">6/02/2027</td><td><a href="https://www.chiletrabajos.cl/trabajo/pool-reemplazos-tens-pabellon-3387630">Postular</a> <span class="tag who">Sigue abierto</span></td></tr>
 <tr><td><b>Hospital Dr. Eduardo Pereira</b></td><td>Pool de reemplazos TENS Anestesia; jornada completa (deseable experiencia en pabellón e IAAS)</td><td>Valparaíso</td><td>No informada</td><td class="num">7/02/2027</td><td><a href="https://www.chiletrabajos.cl/trabajo/pool-reemplazos-tens-anestesia-3938092">Postular</a> <span class="tag who">Sigue abierto</span></td></tr>
 <tr><td><b>Hospital Dr. Eduardo Pereira</b></td><td>Pool de reemplazos TENS Arsenalera/o; jornada completa (exige experiencia comprobable en arsenalería)</td><td>Valparaíso</td><td>No informada</td><td class="num">7/02/2027</td><td><a href="https://www.chiletrabajos.cl/trabajo/pool-reemplazos-tens-arsenalera-o-3783693">Postular</a> <span class="tag who">Sigue abierto</span></td></tr>
@@ -326,126 +325,155 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
 <tr><td><b>ELEAM (empleador no nombrado)</b></td><td>TENS / cuidadora, turnos de 12 h</td><td>Viña del Mar (Chorrillos)</td><td>No informada</td><td class="num">30/01/2027</td><td><a href="https://www.chiletrabajos.cl/trabajo/tens-cuidadora-para-eleam-3738053">Postular</a> <span class="tag who">Sigue abierto</span></td></tr>
 </tbody>
 </table></div>
-    <p class="note">⏰ <b>Hoy viernes 18/12 cierra</b> la TENS de la Residencia Familiar Cerro Alegre (Mejor Niñez), y <b>mañana sábado 19/12</b>, la de Parto Integral del Fricke: si alguna les interesa, es ahora. Después vienen Urgencias de Limache (mar 22/12), los reemplazos de vacaciones del IST en Llay Llay (25/12), el ELEAM Nostri Nonni (26/12) y el IST de Viña y la toma de muestras de Quillota (28/12). El concurso de ingreso a la planta de técnicos del Servicio de Salud Valparaíso–San Antonio sigue hasta el 31/12 (<a href="https://www.empleospublicos.cl/pub/convocatorias/convpostularingplanta.aspx?i=3554&amp;c=4042&amp;j=0&amp;tipo=convpostularingplanta">revísenlo aquí</a>). <b>No agregué ni saqué avisos:</b> nada de la tabla cerraba antes de hoy, y no encontré avisos nuevos que pudiera confirmar. <b>Qué revisé hoy:</b> búsquedas web de avisos TENS en Valparaíso y Viña (chiletrabajos, Jooble, empleospublicos, Servicio de Salud Viña del Mar–Quillota). <b>No pude revisar:</b> los listados de Jooble y Computrabajo (solo mostraron copias antiguas o no respondieron), trabajopublico.cl, Laborum ni trabajando.com. Los avisos quedaron como ayer, sin volver a confirmarlos uno por uno: antes de postular, revisen que sigan abiertos.</p>
+    <p class="note">⏰ <b>Hoy sábado 19/12 cierra</b> la TENS de Parto Integral del Fricke, y el <b>martes 22/12</b>, la de Urgencias del Hospital Santo Tomás de Limache: si alguna les interesa, es ahora. Después vienen los reemplazos de vacaciones del IST en Llay Llay (25/12), el ELEAM Nostri Nonni (26/12) y el IST de Viña y la toma de muestras de Quillota (28/12). El concurso de ingreso a la planta de técnicos del Servicio de Salud Valparaíso–San Antonio sigue hasta el 31/12 (<a href="https://www.empleospublicos.cl/pub/convocatorias/convpostularingplanta.aspx?i=3554&amp;c=4042&amp;j=0&amp;tipo=convpostularingplanta">revísenlo aquí</a>). <b>Saqué</b> la TENS de la Residencia Familiar Cerro Alegre, que cerró ayer. <b>No agregué avisos:</b> las búsquedas de hoy (chiletrabajos, Jooble, trabajopublico, empleospublicos y el sitio del Servicio de Salud Viña del Mar–Quillota) solo devolvieron avisos que ya estaban o antiguos; uno del Biprovincial Quillota para la unidad psiquiátrica aparece en el sitio del servicio, pero es de 2023 y no tiene fecha de cierre, así que no lo incluí. <b>No pude revisar:</b> Computrabajo (no respondió), Laborum ni trabajando.com. Los avisos quedaron sin volver a confirmarlos uno por uno: antes de postular, revisen que sigan abiertos.</p>
   </article>
+
 
 </section>
 
 <!-- FONSECA -->
 <section id="fonseca" role="tabpanel" aria-labelledby="t-fonseca" style="--c:var(--fonseca)" hidden>
-  <div class="sec-head"><h2>El Fonseca</h2><p>Software, IA y seguridad · viernes con un parche urgente de Node.js 26, un Drupal que ya están explotando, la nueva regla de Google para los agentes que entran a Gmail y Drive, los números de Oracle y un SDK de Rust para Claude</p></div>
-<article class="item">
-    <h3>🟥 Node.js 26: falla crítica (9,8) en <code>JSON.parse</code>, con parche de emergencia</h3>
-    <div class="meta">Parche publicado el 17/12/2026 (UTC) · BigGo Finance, con base en el aviso de Node.js · 🆕 nuevo</div>
-    <p>La <b>CVE-2026-143945</b> es un use-after-free en <code>JSON.parse()</code> del motor V8 14.6 que trae Node.js 26. Afecta a <b>todas las 26.x anteriores a 26.15.1</b> y a la 27 alpha hasta la 0.3.0. <b>Node 22 y 24 no están afectados.</b> No hay explotación confirmada ni está en el catálogo de CISA, pero se reportó una prueba de concepto de ejecución remota de código en condiciones específicas (un endpoint que devuelve el JSON parseado y sin proxy inverso adelante). Botar el proceso es más fácil en otros escenarios.</p>
-    <div class="why"><b>Qué hacer:</b> corran <code>node --version</code> donde de verdad corre el servicio (contenedores, imágenes base, CI) y suban a <b>26.15.1</b> o a la 27.0.0-alpha.0.4.0. Reinicien todos los procesos de Node después de actualizar. No hay mitigación oficial, así que el parche es el camino.</div>
-    <div class="links"><a href="https://finance.biggo.com/news/16ac76be-1e2f-4a75-8182-a31e92ffcd64">Fuente →</a></div>
+  <div class="sec-head"><h2>El Fonseca</h2><p>Software, IA y seguridad · sábado con un firewall de Cisco con falla 10/10 que ya explotan, el vCenter de VMware en la lista de CISA, los modelos abiertos nuevos de Mistral, el agente de código de Perplexity y el dictado de Claude en cualquier app</p></div>
+<article class="item alert">
+    <h3>🟥 Cisco ASA y FTD: falla 10,0 en la VPN que ya están explotando, sin workaround</h3>
+    <div class="meta">Aviso de Cisco y alta en el catálogo KEV de CISA: 16/12/2026 · Help Net Security (17/12) · 🆕 nuevo</div>
+    <p>La <b>CVE-2026-131524</b> está en el servidor web de VPN de Cisco Secure Firewall <b>ASA y FTD</b>: sin autenticarse, un atacante puede botar el equipo o <b>ejecutar código como root</b>. Afecta solo a los que tienen habilitada la <b>VPN SSL (webvpn)</b> o <b>IKEv2 de acceso remoto con client services</b>. Cisco supo de ataques en noviembre, y el arreglo venía en versiones de septiembre. <b>No hay mitigación</b>: hay que actualizar (la versión exacta se busca con el Cisco Software Checker).</p>
+    <div class="why"><b>Qué hacer:</b> si en la pega hay ASA o FTD con VPN para teletrabajo, actualicen hoy. Censys recomienda tratar como <b>posiblemente comprometido</b> todo equipo que corrió una versión vulnerable con esas funciones activas, aunque ya esté parchado: revisen logs, cuentas y configuración. FMC no está afectado.</div>
+    <div class="links"><a href="https://helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos">Help Net Security →</a> <a href="https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks">BleepingComputer →</a></div>
   </article>
 
   <article class="item">
-    <h3>🕳️ Drupal: una falla en JSON:API ya se está explotando para leer datos restringidos</h3>
-    <div class="meta">Aviso SA-CORE-2026-020, publicado el 16/12/2026 · Rescana (17/12), con base en el aviso de Drupal · 🆕 nuevo</div>
-    <p>Drupal califica la falla como <b>crítica</b> y dice textual que «se está explotando». Permite exponer datos restringidos a través del módulo <b>JSON:API</b>. Afecta a versiones anteriores a <b>10.6.24</b>, a la 11 antes de <b>11.4.15</b> o <b>11.5.1</b>, y a la 12 antes de <b>12.0.1</b>. Drupal 11.3 y anteriores no tienen arreglo propio: hay que pasar a 11.4.15. Drupal 8 y 9 quedan expuestos sin parche.</p>
-    <div class="why"><b>Qué hacer:</b> actualicen al release corregido de su rama. Si no pueden hoy, desinstalen JSON:API (revisando antes qué apps lo usan) o bloqueen en el WAF o proxy las peticiones anónimas a esa ruta. Revisen que <code>jsonapi.debug</code> no esté activo en producción, actualicen también JSON:API Resources, Search API y GraphQL, y miren los logs buscando accesos anónimos a JSON:API. Si no pueden descartarlos, roten secretos.</div>
-    <div class="links"><a href="https://www.rescana.com/post/drupal-core-cve-2026-154269-json-api-flaw-exploited-to-expose-restricted-data-update-now">Rescana →</a></div>
+    <h3>🖥️ VMware vCenter: el bypass de autenticación (9,8) entró a la lista de CISA</h3>
+    <div class="meta">Boletín VMSA-2026-0011 (24/11, actualizado el 16/12) · alta en KEV el 15/12/2026 · SecurityOnline · 🆕 nuevo</div>
+    <p>Broadcom corrigió <b>23 fallas</b> en ESX, vCenter, Workstation, Fusion, Tools y Avi. La más urgente es la <b>CVE-2026-123903</b> de <b>vCenter</b> (9,8): un bypass de autenticación con prueba de concepto pública que CISA ya marcó como explotada. Se corrige en vCenter <b>9.1.2, 9.0.2.0300 u 8.0 U3m</b>. Para ESXi hay tres fallas críticas en el servicio de filtros de E/S y el controlador USB, corregidas en los builds ESXi 9.1.2, 9.0.2.0200 y 8.0 U3m. ESX 9.0 todavía no tiene parche.</p>
+    <div class="why"><b>Qué hacer:</b> si sus bases Oracle corren virtualizadas sobre VMware, prioricen vCenter (es la llave de toda la granja). Mientras tanto, dejen la administración de vCenter y ESXi solo en una red de gestión aislada.</div>
+    <div class="links"><a href="https://securityonline.info/vmware-update-vmsa-2026-0011/">SecurityOnline →</a></div>
   </article>
 
   <article class="item">
-    <h3>📬 Google: desde el 1 de febrero, los agentes de IA solo entran a Gmail y Drive por MCP</h3>
-    <div class="meta">17/12/2026 · Android Authority, vía AI Weekly · 🆕 nuevo</div>
-    <p>Desde el <b>1 de febrero de 2027</b>, las herramientas de IA de terceros que usen Gmail, Drive u otros datos de Workspace tendrán que pasar por los <b>servidores MCP de Google</b> o por la CLI de Workspace, en vez de llamar directo a las APIs de siempre. Un anexo nuevo limita a <b>30 días</b> lo que esas herramientas pueden guardar de lo que derivan de tus correos y archivos (embeddings, índices de memoria, perfiles) y prohíbe entrenar modelos con eso. Desde el <b>1 de abril</b> el uso de MCP se cobra por niveles: el gratuito llega a 5.000 solicitudes diarias por proyecto y producto.</p>
-    <div class="why"><b>Por qué importa:</b> MCP se está volviendo el «enchufe» estándar entre agentes y datos de empresa. Si en la pega tienen integraciones con Gmail o Drive hechas por terceros, conviene preguntar al proveedor si ya migró. La nota no explica cómo Google va a fiscalizar el límite de 30 días.</div>
-    <div class="links"><a href="https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/">Android Authority →</a> <a href="https://aiweekly.co/alerts/google-ai-agents-must-use-mcp-for-gmail-drive-from-feb-1">AI Weekly →</a></div>
+    <h3>🧩 Mistral libera los pesos de sus nuevos modelos «Nano» y «Flash», con contexto de un millón de tokens</h3>
+    <div class="meta">17-18/12/2026 · AI Weekly, con base en la colección «Mistral 5» de Hugging Face · 🆕 nuevo</div>
+    <p>Son modelos de mezcla de expertos: <b>Nano</b> tiene 95.000 millones de parámetros (7.000 millones activos) y corre en <b>una sola GPU</b>; <b>Flash</b>, 422.000 millones (24.000 millones activos). Ambos aceptan texto e imágenes y llegan a <b>1 millón de tokens</b> de contexto. En el índice de Artificial Analysis quedan entre los cinco mejores modelos abiertos (40,4 y 36 puntos). Ojo con la licencia: es gratis para empresas con menos de US$1.000 millones de ingresos, y están marcados como «Preview».</p>
+    <div class="why"><b>Por qué importa:</b> un modelo abierto que corre en una GPU permite probar agentes o consultas en lenguaje natural sobre datos internos sin mandar nada a la nube, algo útil cuando la información es sensible.</div>
+    <div class="links"><a href="https://aiweekly.co/alerts/mistral-ships-nemochonks-nano-and-flash-as-open-weights">AI Weekly →</a> <a href="https://huggingface.co/collections/mistralai/mistral-5">Hugging Face →</a></div>
   </article>
 
   <article class="item">
-    <h3>🗄️ Oracle crece 38% en el trimestre, empujado por la nube para IA</h3>
-    <div class="meta">14/12/2026 · CNBC, vía AI Weekly · 🆕 nuevo</div>
-    <p>Oracle reportó ingresos por <b>US$22.100 millones</b> en su segundo trimestre fiscal, un 38% más que hace un año y sobre lo esperado. La nube subió <b>80%</b> (US$14.300 millones) y la infraestructura cloud, <b>146%</b>. En el trimestre firmó <b>US$42.000 millones</b> en contratos nuevos de infraestructura con Google, Meta y otros, y proyecta crecer entre 36% y 40% el próximo trimestre. La nota no trae datos específicos de Oracle Database.</p>
-    <div class="why"><b>Por qué importa:</b> la empresa detrás de las bases que administras está apostando todo a ser proveedor de cómputo para IA. Para quien trabaja con Oracle, la señal es que OCI y sus servicios van a seguir empujándose fuerte, también en licenciamiento y migraciones.</div>
-    <div class="links"><a href="https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html">CNBC →</a> <a href="https://aiweekly.co/alerts/oracle-q2-revenue-jumps-38-to-221b-cloud-up-80-as-google-and-meta-sign-42b-in">AI Weekly →</a></div>
+    <h3>🛠️ Perplexity lanza su agente de código y queda primero en el índice de Artificial Analysis</h3>
+    <div class="meta">17/12/2026 · blog de Perplexity, vía AI Weekly · 🆕 nuevo</div>
+    <p><b>Perplexity for Engineering</b> corre agentes en el notebook, en servidores remotos o en la nube, y deja cambiar de modelo (Gemini, Claude o GPT) en medio de una tarea sin perder el contexto. Su CLI combina Gemini 4 Carbon con Claude Opus 5.5 como «revisor» y sacó <b>60,2</b> puntos en el Coding Agent Index, apenas sobre GitHub Copilot Fusion (60,1). Está para Mac y como CLI en macOS y Linux, en los planes Pro, Max y Enterprise.</p>
+    <div class="why"><b>Por qué importa:</b> la diferencia entre los mejores agentes de código ya es de décimas; lo que pesa es dónde corren (tu máquina o un servidor) y si te dejan elegir el modelo.</div>
+    <div class="links"><a href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering">Perplexity →</a> <a href="https://aiweekly.co/alerts/perplexity-launches-multi-model-coding-agent-tops-artificial-analysis-coding">AI Weekly →</a></div>
   </article>
 
   <article class="item">
-    <h3>🦀 Anthropic lanza un SDK oficial de Rust para la API de Claude</h3>
-    <div class="meta">16/12/2026 · Changelog de Claude, vía AI Weekly · 🆕 nuevo</div>
-    <p>Está en <b>beta pública</b> y se instala con <code>cargo add anthropic</code>. Trae tipos para solicitudes y respuestas, streaming, salidas estructuradas, reintentos, paginación y trazas con OpenTelemetry, y el mismo SDK sirve para Amazon Bedrock, Google Cloud y Microsoft Foundry. Advertencia del propio changelog: antes de la versión 1.0, las versiones menores pueden romper compatibilidad.</p>
-    <div class="why"><b>Por qué importa:</b> si tienen herramientas internas en Rust (agentes de línea de comandos, servicios livianos), ya no dependen de wrappers de la comunidad. Para producción, fijen la versión exacta en <code>Cargo.toml</code> mientras sea beta.</div>
-    <div class="links"><a href="https://claude.com/changelog/rust-sdk-for-claude-api">Changelog →</a></div>
+    <h3>🎙️ Claude: dictado en cualquier aplicación y traducción en vivo, en beta</h3>
+    <div class="meta">17/12/2026 · claude.com, vía AI Weekly · 🆕 nuevo</div>
+    <p><b>Quick Write</b> llega en beta a las apps de escritorio de Claude para Mac, Windows y Linux: mantienes un atajo de teclado y dictas en casi cualquier programa. Está en todos los planes, incluido el gratuito. El dictado pasó de 23 a <b>60 idiomas</b> y el modo de voz, de 15 a 50. Además, <b>Live Translation</b> (beta) se está activando en iPhone y Android para los planes Pro, Max y Ultra.</p>
+    <div class="why"><b>Por qué importa:</b> sirve para dictar un correo largo, un informe de incidente o la descripción de un ticket sin tipear. Si lo usan en la pega, revisen antes la política de datos de la empresa.</div>
+    <div class="links"><a href="https://claude.com/resources/articles/talk-instead-of-type">Claude →</a> <a href="https://aiweekly.co/alerts/anthropic-opens-claude-quick-write-and-live-translation-betas-expands-voice-to">AI Weekly →</a></div>
   </article>
 
   <article class="item">
     <h3>En corto</h3>
     <ul class="short">
-      <li><b>Replit compra Cline</b>, el agente de código open source para VS Code, en un trato pagado en acciones que lo valora en cerca de US$110 millones (16 dic). <a href="https://aiweekly.co/alerts/replit-buys-cline-in-all-stock-deal-near-110m-valuation">Fuente →</a></li>
-      <li><b>Google lanzó Gemini Live Duplex 1</b>, su primer modelo de voz «full duplex», que puede ver, escuchar y hablar al mismo tiempo; también está Gemini Live 1 para producción en la app y en AI Studio (17 dic). <a href="https://aiweekly.co/alerts/google-launches-gemini-live-duplex-1-first-full-duplex-model">Fuente →</a></li>
-      <li><b>OpenAI</b> lleva US$11.000 millones de una ronda de US$20.000 millones y bajó su meta de valoración a US$1,25 billones; según Fortune, los inversionistas citan ingresos débiles en el cuarto trimestre (16 dic). <a href="https://aiweekly.co/alerts/openai-20b-raise-stalls-at-125t-as-anthropic-stock-climbs">Fuente →</a></li>
+      <li><b>Meredith Whittaker (Signal)</b> advirtió que los agentes de IA que piden acceso a correos, calendarios y chats podrían dejar a Signal sin privacidad real en uno o dos años (podcast Decoder de The Verge, 17 dic; es su opinión). <a href="https://aiweekly.co/alerts/signals-meredith-whittaker-warns-ai-could-end-private-messaging-within-two-years">Fuente →</a></li>
+      <li><b>Fuga de cerebros:</b> el SF Standard contó al menos <b>211 académicos</b> top de IA que dejaron la universidad por laboratorios privados desde 2022 (17 dic). <a href="https://sfstandard.com/2026/12/17/ai-labs-poaching-university-professors/">Fuente →</a></li>
+      <li><b>¿Confiar en los benchmarks?</b> Hamel Husain revisó 20 benchmarks de IA muy citados y encontró tareas imposibles, errores de corrección y ponderaciones arbitrarias (18 dic). Útil antes de elegir modelo por un ranking. <a href="https://hamel.dev/blog/posts/benchmarks/">Fuente →</a></li>
     </ul>
   </article>
 </section>
 
 <!-- PANORAMAS -->
 <section id="panoramas" role="tabpanel" aria-labelledby="t-panoramas" style="--c:var(--panoramas)" hidden>
-  <div class="sec-head"><h2>Panoramas</h2><p>Región de Valparaíso · todo es a futuro · revisado el viernes 18/12. Primero 4 novedades (🆕): Navidad gratis en Villa Alemana (hoy) y Quilpué (sáb y dom), Everton contra el Santos de Neymar en febrero, «R&amp;B Nights» en enero y un tributo a los Beatles en Enjoy. Luego los cambios (la Gran Rueda ya abrió). Después lo de hoy viernes (marcado «ES HOY») y todo lo que sigue en pie. Confirmen precio y hora en la boletería.</p></div>
+  <div class="sec-head"><h2>Panoramas</h2><p>Región de Valparaíso · todo es a futuro · revisado el sábado 19/12. Primero 2 novedades (🆕): cómo serán los fuegos de Año Nuevo y el Panamericano de Vela Infantil en Concón. Luego los cambios (¡las Leonas campeonas!), y arriba de todo lo de hoy sábado: <b>Jonas Sanche en San Antonio</b> y el <b>Festival de Cumbia en Trotamundos</b>. Después, todo lo que sigue en pie (lo de hoy, marcado «ES HOY»). Confirmen precio y hora en la boletería.</p></div>
 <article class="item">
-  <div><span class="tag free">Gratis</span><span class="tag who">Familia (los 7) · Niños 7-13</span><span class="tag who">🎄 Navidad · 🎵 Música</span> <span class="tag who">🆕 Nuevo</span></div>
-  <h3>🎄 Navidad gratis en Villa Alemana y Quilpué: hoy, sábado y domingo · ES HOY</h3>
-  <div class="meta">Hoy vie 18 de diciembre: Expo Navidad, 11:00 a 20:00, Parque Cívico Belén (Villa Alemana), y concierto «Bienvenida Navidad», 19:00, Teatro Pompeya · sáb 19, 15:00 a 20:00: «Navidad en Villa Olímpica», Estadio Arturo Longton (Quilpué) · dom 20, 15:00 a 20:00: «Navidad en Parque Alberto Hurtado», Belloto Sur (Quilpué) · G5 Noticias</div>
-  <p>Tres panoramas gratis y cerca para ir con los chicos. Hoy en Villa Alemana hay emprendedores y food trucks todo el día, y a las 18:00 la obra musical «Santa está Perdido», con más de 50 niños y jóvenes de los talleres municipales; a las 19:00, la orquesta sinfónica infantil-juvenil y el coro dan el concierto «Bienvenida Navidad» en el Teatro Pompeya (entrada por orden de llegada). El sábado y el domingo, Quilpué arma ferias navideñas con patio de comidas, espectáculos en vivo y juegos familiares. Sirve para comprar regalos chicos y que los de 7, 10 y 13 se entretengan.</p>
-  <div class="links"><a href="https://g5noticias.cl/2026/12/16/musica-emprendimiento-y-espiritu-navideno-municipalidad-de-villa-alemana-prepara-dos-actividades-gratuitas-para-este-viernes/">Villa Alemana (G5) →</a> <a href="https://g5noticias.cl/2026/12/17/municipalidad-de-quilpue-prepara-tres-grandes-jornadas-para-celebrar-la-navidad-en-la-comuna/">Quilpué (G5) →</a></div>
+  <div><span class="tag free">Gratis (en la calle)</span><span class="tag who">Familia (los 7) · Pareja</span><span class="tag who">🎆 Año Nuevo · 🌊 Mar</span> <span class="tag who">🆕 Nuevo</span></div>
+  <h3>🎆 Año Nuevo 2027: un solo show de 18,5 minutos sobre la bahía (y no en Plaza Sotomayor)</h3>
+  <div class="meta">Jue 31 de diciembre, medianoche · bahía de Valparaíso y Viña del Mar · también hay fuegos en Algarrobo (≈15 min) y en Limache · 24 Horas (17/12) · aviso con 12 días de anticipación</div>
+  <p>Valparaíso y Viña coordinaron un show conjunto de <b>18,5 minutos</b> con pirotecnia de bajo ruido. Este año <b>no se lanzará en Plaza Sotomayor</b>, porque la están remodelando. La nota no detalla los puntos de lanzamiento. Algarrobo tiene su propio show de unos 15 minutos, y Limache tendrá fuegos porque así lo votaron sus vecinos (ganó a un show de drones).</p>
+  <div class="why"><b>Para quién:</b> los siete, mirando el mar. Si van con los chicos, elijan un mirador alejado de las aglomeraciones del plan y lleguen temprano. Se puede combinar con la música en la calle del 31 en Yungay (ya está en la lista).</div>
+  <div class="links"><a href="https://www.24horas.cl/tendencias/espectaculos/ano-nuevo-2027-estas-son-las-comunas-que-tendran-fuegos-artificiales">24 Horas →</a></div>
 </article>
 <article class="item">
-  <div><span class="tag paid">Pagado (venta aún no publicada)</span><span class="tag who">Familia (los 7) · Niños 7-13</span><span class="tag who">⚽ Fútbol</span> <span class="tag who">🆕 Nuevo</span></div>
+  <div><span class="tag free">Para mirar desde la orilla (gratis, por confirmar)</span><span class="tag who">Niños 7-13 · Familia</span><span class="tag who">⛵ Mar · Deporte</span> <span class="tag who">🆕 Nuevo</span></div>
+  <h3>⛵ Casi cien niños en el Panamericano de Vela Infantil de Concón · ES HOY</h3>
+  <div class="meta">Hasta el dom 20 de diciembre · regatas desde el mediodía; premiación el domingo a las 18:00 · Club de Yates Higuerillas, Concón · G5 Noticias (18/12)</div>
+  <p>Timoneles de hasta 15 años compiten en botes Optimist, de forma individual y por equipos. Para los de 7, 10 y 13 es ver a niños de su edad navegando solos en el mar, una buena excusa para una tarde en la costanera de Concón. La nota no dice si el público puede entrar al club: lo seguro es mirar desde la orilla.</p>
+  <div class="links"><a href="https://g5noticias.cl/2026/12/18/casi-un-centenar-de-timoneles-en-panamericano-de-vela-infantil-en-concon/">G5 Noticias →</a></div>
+</article>
+<article class="item">
+  <div><span class="tag who">🔄 Cambios</span></div>
+  <h3>🔄 Cambios en panoramas que ya teníamos</h3>
+  <div class="meta">Revisado el sábado 19/12 en Songkick, Fever, Puntoticket, Portaltickets, Salsavida, Visita Viña y G5 Noticias</div>
+  <ul class="short">
+    <li><b>🏆 Las Leonas son campeonas:</b> el viernes le ganaron 89-87 a Sportiva Italiana, en alargue (77-77 en el tiempo normal), y se quedaron con el Clausura de la Liga Femenina en Quilpué. Ahora la final masculina sigue 1-1 y los juegos 3 y 4 son en Quilpué, mañana domingo 20 y el lunes 21.</li>
+    <li><b>📍 Trotamundos:</b> hoy sábado es el <b>Festival de Cumbia</b> (20:00). Songkick no muestra fechas nuevas: siguen DJ Raff (7/1), Biohazard (12/2) y Overkill (11/3). La cartelera de Passline no abrió hoy, así que no pude confirmar fechas nuevas ahí.</li>
+    <li><b>🎤 Jonas Sanche es HOY</b> (19:00, Araukasa, San Antonio): lo subí arriba para que no se pase como la otra vez.</li>
+    <li><b>Ya pasaron</b> (y las saqué): lo de ayer viernes (C-Funk en Concón, la Feria de Reñaca, el concierto de la Armada, Ariel Núñez y Kuervos del Sur en Trotamundos, «All Night Long» en el Cassot, Eduardo Peralta, Demian Rodríguez, Bruno Borlone en el Mauri, Balmaceda Arte Joven y la Caravana Coca-Cola) y la Navidad de Villa Alemana. De Limache queda la Fiesta Aloha del lunes 21, y de Cervezocracia, el viernes 25.</li>
+    <li><b>Sin novedades de humor, hip hop ni freestyle:</b> busqué stand up, rap y batallas en la región y no apareció nada nuevo. Los de humor ya anotados siguen en pie (Lucho Miranda el 2/1, Mauricio González en Barbones el 7/1, Copano el 15/1 y Pelao Rodrigo el 23/1).</li>
+  </ul>
+  <div class="links"><a href="https://g5noticias.cl/2026/12/18/las-felinas-de-colegio-los-leones-de-quilpue-se-coronaron-campeonas-del-clausura-de-la-lnfb-tras-derrotar-a-sportiva-italiana/">Leonas campeonas (G5) →</a> <a href="https://g5noticias.cl/2026/12/17/colegio-los-leones-dejo-1-1-la-final-de-la-lnb-tras-derrotar-como-visitante-al-club-deportivo-valdivia-en-el-segundo-duelo-de-la-serie-los-proximos-dos-partidos-seran-en-quilpue/">Final masculina (G5) →</a></div>
+</article>
+<article class="item">
+    <div><span class="tag paid">Pagado (precio en Portaltickets)</span><span class="tag who">Adultos · Pareja · Jóvenes 19</span><span class="tag who">🎵 Música</span> <span class="tag who">Ya publicado</span></div>
+    <h3>🎤 Jonas Sanche HOY en San Antonio: «Ciclo del Trigo» · ES HOY</h3>
+    <div class="meta">Sáb 19 de diciembre, 19:00 · Araukasa, San Antonio · Portaltickets · aviso con más de dos semanas de anticipación</div>
+    <p>El rapero que El Fonseca se perdió en Trotamundos se presenta en San Antonio, a menos de una hora de Valparaíso. Es hoy a las 19:00: si quieren ir, compren ya en Portaltickets (no informan cuántas entradas quedan). Puede ser una salida de pareja con atardecer en el puerto de San Antonio antes del show.</p>
+    <div class="links"><a href="https://www.portaldisc.com/tickets/R05">Portaltickets (buscar «Ciclo del Trigo») →</a></div>
+  </article>
+<article class="item">
+    <div><span class="tag paid">Precio por confirmar</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Música</span> <span class="tag who">Ya publicado</span></div>
+    <h3>📍 Trotamundos · Festival de Cumbia · ES HOY</h3>
+    <div class="meta">Sáb 19 de diciembre, 20:00 · Trotamundos, Blanco 1253 (frente a Estación Bellavista) · Pindoor · aviso con un mes de anticipación</div>
+    <p>Para La Sonrisita: una noche entera de cumbia con El Biza, La Gran América Junior, La Sonora del VitoLko, La Quinta Kumbia y más. Estos festivales se llenan. Todavía no informan precio.</p>
+    <div class="links"><a href="https://pindoor.cl/panoramas/festival-de-cumbia-el-biza-la-gran-america-junior-la-sonora-del-vitolko-la-quinta-kumbia-889">Más info →</a></div>
+  </article>
+<article class="item">
+  <div><span class="tag free">Gratis</span><span class="tag who">Familia (los 7) · Niños 7-13</span><span class="tag who">🎄 Navidad</span> <span class="tag who">Ya publicado</span></div>
+  <h3>🎄 Navidad gratis en Quilpué: hoy sábado en Villa Olímpica y mañana en Belloto Sur · ES HOY</h3>
+  <div class="meta">Sáb 19 de diciembre, 15:00 a 20:00: «Navidad en Villa Olímpica», Estadio Arturo Longton (Quilpué) · dom 20 de diciembre, 15:00 a 20:00: «Navidad en Parque Alberto Hurtado», Belloto Sur (Quilpué) · G5 Noticias</div>
+  <p>Lo de Villa Alemana ya fue ayer; quedan las dos jornadas de Quilpué. Hay ferias navideñas con patio de comidas, espectáculos en vivo y juegos familiares, gratis y al aire libre. Sirve para comprar regalos chicos mientras los de 7, 10 y 13 se entretienen.</p>
+  <div class="links"><a href="https://g5noticias.cl/2026/12/17/municipalidad-de-quilpue-prepara-tres-grandes-jornadas-para-celebrar-la-navidad-en-la-comuna/">Quilpué (G5) →</a></div>
+</article>
+<article class="item">
+  <div><span class="tag paid">Pagado (venta aún no publicada)</span><span class="tag who">Familia (los 7) · Niños 7-13</span><span class="tag who">⚽ Fútbol</span> <span class="tag who">Ya publicado</span></div>
   <h3>⚽ Everton recibe al Santos de Neymar por la Copa Libertadores</h3>
   <div class="meta">Ida en Viña del Mar entre el mar 16 y el jue 18 de febrero de 2027 (día y estadio por confirmar) · vuelta en Brasil entre el 23 y el 25 de febrero · sorteo de la Conmebol del jue 17/12 · T13 · aviso con dos meses de anticipación · se puede agotar</div>
   <p>Everton salió sorteado contra el <b>Santos</b> en la Fase 2 de la Libertadores 2027, y la ida es en casa. Para el hijo de 7, ver a <b>Neymar</b> en vivo en Viña puede ser el partido de su vida. Si Everton pasa, juega la Fase 3 por un cupo en la fase de grupos; si pierde, sigue en la Sudamericana. Todavía no hay fecha exacta, estadio ni venta. Apenas salgan las entradas lo avisamos, porque con Neymar en la cancha se van a ir rápido.</p>
   <div class="links"><a href="https://www.t13.cl/noticia/deportes13/everton-neymar-copa-libertadores-cuando-como-llave-santos-fase-2-17-12-2026">T13 →</a> <a href="https://redgol.cl/copa-libertadores/coquimbo-unido-y-everton-rivales-fase-2-copa-libertadores-2027-america-de-cali-santos-neymar">Redgol →</a></div>
 </article>
 <article class="item">
-  <div><span class="tag paid">Pagado ($5.500 en Evently)</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Música · R&amp;B y DJ</span> <span class="tag who">🆕 Nuevo</span></div>
+  <div><span class="tag paid">Pagado ($5.500 en Evently)</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Música · R&amp;B y DJ</span> <span class="tag who">Ya publicado</span></div>
   <h3>🎤 «R&amp;B Nights Valparaíso»: dos shows en vivo y DJ, a pasos de Bellavista</h3>
   <div class="meta">Sáb 16 de enero de 2027, 23:00 a 4:30 · Bars Valparaíso, Salvador Donoso 1498 (a unos 300 m de la Estación Bellavista) · JaranaX / Evently · aviso con anticipación</div>
   <p>Una noche entera de <b>R&amp;B</b>, con dos shows en vivo de artistas nuevos del R&amp;B chileno y DJ. Es black music de la que le gusta a Luis, barata y cerca de Trotamundos, así que sirve como salida de pareja de enero. La ficha no dice los nombres de los artistas ni la edad mínima: revísenlo en Evently antes de comprar.</p>
   <div class="links"><a href="https://www.jaranax.com/evento/valparaiso/rb-nights-valparaiso-15637">JaranaX →</a></div>
 </article>
 <article class="item">
-  <div><span class="tag paid">Precio no informado</span><span class="tag who">Familia · Pareja</span><span class="tag who">🎵 Música · Tributo</span> <span class="tag who">🆕 Nuevo</span></div>
+  <div><span class="tag paid">Precio no informado</span><span class="tag who">Familia · Pareja</span><span class="tag who">🎵 Música · Tributo</span> <span class="tag who">Ya publicado</span></div>
   <h3>🎸 «Beatlemania» en Enjoy Viña</h3>
   <div class="meta">Dom 3 de enero de 2027, 18:30 a 20:30 · Enjoy Viña del Mar (Casino de Viña) · agenda municipal Visita Viña · aviso con anticipación</div>
   <p>Un show de tributo a los Beatles a hora de tarde, para partir el año con canciones que se saben los grandes y que los chicos han escuchado mil veces. La agenda municipal no informa precio ni si los niños pueden entrar: confírmenlo antes, porque es dentro del casino.</p>
   <div class="links"><a href="https://visitavina.munivina.cl/actividad/musica-beatlemania/?occurrence=2027-01-03">Visita Viña →</a></div>
 </article>
 <article class="item">
-  <div><span class="tag who">🔄 Cambios</span></div>
-  <h3>🔄 Cambios en panoramas que ya teníamos</h3>
-  <div class="meta">Revisado el viernes 18/12 en Songkick, Portaltickets, JaranaX, Salsavida, Fever, Visita Viña y G5 Noticias</div>
-  <ul class="short">
-    <li><b>🎡 Gran Rueda:</b> ya abrió (el jueves 17), frente al Enjoy. Entradas en Tur.com y en tótems, con 20% de descuento con Copec Pay o Entel. Los precios no están publicados en la nota.</li>
-    <li><b>🏀 Leones de Quilpué:</b> hoy viernes 18 a las 20:00 las Leonas pueden salir campeonas en casa (van 2-0). Los hombres juegan el dom 20 y el lun 21.</li>
-    <li><b>📍 Trotamundos:</b> Songkick no muestra fechas nuevas (DJ Raff el 7/1, Biohazard el 12/2 y Overkill el 11/3). Hoy toca Ariel Núñez, la voz original de La Nueva Sensación Tropikal (23:30), y Kuervos del Sur (21:00); mañana sábado, el Festival de Cumbia. No pude abrir la cartelera de Passline.</li>
-    <li><b>💃 Salsa:</b> hoy viernes hay salsa y bachata con <b>música en vivo</b> en Cervezocracia (desde las 18:00), y el sábado La Morada es gratis (22:00 a 4:00).</li>
-    <li><b>Ya pasaron</b> (y las saqué): la Orquesta Marga Marga, el concierto del Museo de Historia Natural, la Camerata UNAB en el Teatro de Viña, «El extraño mundo de Jack», el tributo a King Gizzard, Natalia Valdebenito y Patricia Maldonado. De la Muestra de Dramaturgia queda la función del sábado.</li>
-    <li><b>Sin novedades de humor ni de hip hop o freestyle:</b> busqué stand up, rap y batallas en la región y no apareció nada nuevo. Este finde está El Festín de la Risa (sáb 19), y en enero, Lucho Miranda, Copano, Barbones y Pelao Rodrigo. Los humoristas del Festival de Viña 2027 todavía no están confirmados (solo hay rumores).</li>
-  </ul>
-  <div class="links"><a href="https://g5noticias.cl/2026/12/18/panorama-en-las-alturas-la-gran-rueda-confirma-residencia-en-vina-del-mar/">G5 Noticias →</a> <a href="https://www.salsavida.com/es/guides/chile/valparaiso/">Salsavida →</a></div>
-</article>
-<article class="item">
   <div><span class="tag paid">Pagado (precio por confirmar)</span><span class="tag who">Familia (los 7)</span><span class="tag who">🏀 Deporte · básquetbol</span> <span class="tag who">Ya publicado</span></div>
-  <h3>🏀 Los Leones de Quilpué juegan dos finales en casa · ES HOY</h3>
-  <div class="meta">Vie 18 de diciembre, 20:00 (final femenina, juego 3; si hace falta, juego 4 el sáb 19, 20:00) · dom 20 y lun 21 de diciembre, 20:30 (final masculina de la LNB, juegos 3 y 4) · Gimnasio del Colegio Los Leones, Géminis 1918, Quilpué · G5 Noticias</div>
-  <p>Quilpué tiene las dos finales del básquetbol chileno en la misma semana. Las Leonas le ganan 2-0 a Sportiva Italiana en una serie al mejor de cinco, así que el viernes pueden salir campeonas en casa. Los hombres juegan contra CD Valdivia, al mejor de siete, con dos partidos de local el domingo 20 y el lunes 21. Si la serie se alarga, hay un juego 6 el dom 27. Es un plan deportivo para los siete, con un ambiente de cancha que a los niños les va a encantar, y a la estudiante de kinesiología le sirve para ver deporte de alto rendimiento de cerca. La nota no trae precio ni punto de venta. Revisen las redes del club y lleguen temprano, porque el gimnasio es chico y se llena en las finales. También lo transmiten TNT Sports y HBO Max.</p>
-  <div class="links"><a href="https://g5noticias.cl/2026/12/16/cd-valdivia-y-leones-de-quilpue-anticipan-una-final-caliente-en-la-lnb/">Final masculina en G5 Noticias →</a> <a href="https://g5noticias.cl/2026/12/11/los-leones-y-sportiva-italiana-protagonizaran-la-gran-final-de-la-liga-nacional-femenina/">Final femenina en G5 Noticias →</a></div>
+  <h3>🏀 Final de la Liga Nacional en Quilpué: Leones contra Valdivia, mañana y el lunes</h3>
+  <div class="meta">Dom 20 y lun 21 de diciembre, 20:30 (juegos 3 y 4 de la final de la LNB, serie al mejor de siete) · Gimnasio del Colegio Los Leones, Géminis 1918, Quilpué · G5 Noticias</div>
+  <p>Con las Leonas recién campeonas, ahora les toca a los hombres: la serie con CD Valdivia va 1-1 y los dos próximos partidos son de local. Es plan deportivo para los siete, y a la estudiante de kinesiología le sirve para ver deporte de alto rendimiento de cerca. No hay precio ni punto de venta publicados: revisen las redes del club y lleguen temprano, porque el gimnasio es chico. También lo transmiten TNT Sports y HBO Max.</p>
+  <div class="links"><a href="https://g5noticias.cl/2026/12/17/colegio-los-leones-dejo-1-1-la-final-de-la-lnb-tras-derrotar-como-visitante-al-club-deportivo-valdivia-en-el-segundo-duelo-de-la-serie-los-proximos-dos-partidos-seran-en-quilpue/">G5 Noticias →</a></div>
 </article>
 <article class="item">
   <div><span class="tag free">Gratis</span><span class="tag who">Jóvenes 19</span><span class="tag who">🏃 Deporte · triatlón</span> <span class="tag who">Ya publicado</span></div>
-  <h3>🏊 Triatlón de Zapallar: 800 deportistas por la costa</h3>
+  <h3>🏊 Triatlón de Zapallar: 800 deportistas por la costa · ES HOY</h3>
   <div class="meta">Sáb 19 de diciembre, partida a las 8:00 · Playa de Zapallar, con retorno en la Plaza de los Burros de Cachagua · G5 Noticias</div>
   <p>Es la novena edición del Scotiabank Triatlón de Zapallar, con más de 800 inscritos en un circuito exigente junto al mar. Mirar desde la orilla es gratis. Le sirve a la estudiante de kinesiología, que puede ver de cerca cómo se cuida y se recupera un deportista de resistencia, y para la familia es un buen pretexto para pasar una mañana de playa en Zapallar o Cachagua. Queda a una hora y algo de Viña, así que hay que salir temprano.</p>
   <div class="links"><a href="https://g5noticias.cl/2026/12/16/este-sabado-19-de-diciembre-mas-de-800-deportistas-participaran-en-la-novena-version-del-scotiabank-triatlon-de-zapallar-by-mitsubishi/">G5 Noticias →</a></div>
 </article>
 <article class="item">
   <div><span class="tag free">Gratis</span><span class="tag who">Jóvenes 19 / Pareja</span><span class="tag who">🍔 Gastronomía · 🎧 DJ</span> <span class="tag who">Ya publicado</span></div>
-  <h3>🛍️ «Hay Plan en el Plan»: ruta de más de 20 locales en el centro de Valparaíso</h3>
+  <h3>🛍️ «Hay Plan en el Plan»: ruta de más de 20 locales en el centro de Valparaíso · ES HOY</h3>
   <div class="meta">Sáb 19 y dom 20 de diciembre, 10:00 a 23:00 · Plan de Valparaíso, desde calle Serrano hasta Av. Brasil 1822, pasando por la Galería Condell · G5 Noticias</div>
   <p>Es una ruta a pie, gratis y sin inscripción, con más de 20 locales del Plan que ofrecen promociones esos dos días. Para comer están Cholos Criollo (pisco sour 2x1), Gran Sazón Nazca, Cocinería Nacional, La Pinto Burger Bar (papas ilimitadas), El Rincón de Martín y Terraza Capri, además de cafés como CasaPlan, 504 y CORR. Hay feria navideña en el bandejón de Av. Brasil, cine en Insomnia Teatro Condell, y cada día cierra con fiesta y DJ (Aguja Margarita) en Café CasaPlan. Le sirve a la estudiante de gastronomía para conocer cocinas nuevas del puerto, y a Jocelyn y Luis para una tarde-noche distinta, que cierra bailando.</p>
   <div class="links"><a href="https://g5noticias.cl/2026/12/14/hay-plan-en-el-plan-una-ruta-con-mas-de-20-locales-y-ofertas-especiales-recorre-el-plan-de-valparaiso-este-19-y-20-de-diciembre/">G5 Noticias →</a></div>
@@ -458,22 +486,15 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
   <div class="links"><a href="https://www.puntoticket.com/evento/vina-classic-amigo-de-artistas">Puntoticket →</a></div>
 </article>
 <article class="item">
-  <div><span class="tag paid">Pagado ($12.000 a $18.000 en preventa, en Evently)</span><span class="tag who">Pareja · Adultos (para mayores de 30)</span><span class="tag who">🎵 Música · Funk, old school y DJ</span></div>
-  <h3>🕺 «Sonidos del Mar»: C-Funk (Los Tetas) + DJ Strada y DJ Mooho en Concón · ES HOY</h3>
-  <div class="meta">Vie 18 de diciembre, 22:00 a 4:00 · Open Plaza, Barros 792, Concón · JaranaX</div>
-  <p>La fiesta con la que lanzan el verano en Concón: <b>C-Funk</b>, el de Los Tetas, más dos DJ, con tres ambientes de <b>funk, old school, pop, 80 y 90</b> y una terraza chill out. Es para mayores de 30, así que es la salida de pareja de esta semana: black music de la buena para El Fonseca y pista para bailar para La Sonrisita. Los cupos son limitados y el precio sube por tramos.</p>
-  <div class="links"><a href="https://www.jaranax.com/evento/valparaiso/sonidos-del-mar-lanzamiento-verano2027-14946">JaranaX →</a></div>
-</article>
-<article class="item">
   <div><span class="tag free">Gratis</span><span class="tag who">Familia (los 7)</span><span class="tag who">🎄 Navidad · Patrimonio</span></div>
-  <h3>🌟 Ruta de los Pesebres: tres iglesias porteñas en una mañana</h3>
+  <h3>🌟 Ruta de los Pesebres: tres iglesias porteñas en una mañana · ES HOY</h3>
   <div class="meta">Sáb 19 de diciembre · 10:00 Iglesia San Luis Gonzaga · 11:00 Iglesia Perpetuo Socorro · 12:00 a 13:30 Iglesia San Vicente de Paul · Valparaíso · El Mostrador (9/12)</div>
   <p>La tercera Ruta de los Pesebres de la Cámara de Comercio y el Decanato de Valparaíso, con apoyo de la PUCV y la municipalidad: pesebres, vitrales, órganos y esculturas en un recorrido guiado y gratis, pensado para familias. Es una mañana tranquila antes del Ñami Ñami en la Plaza de los Poetas (desde las 12:00). La nota no dice si hay que inscribirse ni cómo se mueven entre paradas.</p>
   <div class="links"><a href="https://www.elmostrador.cl/revista-jengibre/panoramas/2026/12/09/ruta-de-los-pesebres-el-panorama-navideno-que-invita-a-descubrir-el-patrimonio-de-valparaiso/">El Mostrador →</a></div>
 </article>
 <article class="item">
   <div><span class="tag free">Gratis (por orden de llegada)</span><span class="tag who">Pareja · Jóvenes 19</span><span class="tag who">🎭 Teatro</span></div>
-  <h3>🎭 Cierre de la Muestra Nacional de Dramaturgia en la Ex Cárcel: queda una obra gratis el sábado</h3>
+  <h3>🎭 Cierre de la Muestra Nacional de Dramaturgia en la Ex Cárcel: queda una obra gratis el sábado · ES HOY</h3>
   <div class="meta">Sáb 19 de diciembre, 19:00 («MaR» ya fue el jueves) («Cuerpos apilados en la oscuridad») · Teatro Principal, Parque Cultural de Valparaíso · G5 Noticias (15/12)</div>
   <p>Queda el último estreno de dramaturgia chilena nueva, sin inscripción ni entrada: se llena por orden de llegada, así que lleguen antes. Es teatro contemporáneo, más para la pareja o las de 19 que para los chicos. El sábado, de 17:00 a 19:00, también hay un taller de archivo comunitario abierto a todo público.</p>
   <div class="links"><a href="https://g5noticias.cl/2026/12/15/22a-muestra-nacional-de-dramaturgia-culmina-en-el-parque-cultural-de-valparaiso-con-funciones-y-actividades-gratuitas/">G5 Noticias →</a></div>
@@ -494,7 +515,7 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
 </article>
 <article class="item">
   <div><span class="tag paid">Pagado (precio en Portaltickets)</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Música · Cantautor chileno</span> <span class="tag who">Ya publicado</span></div>
-  <h3>🎸 Chinoy en vivo en Concón</h3>
+  <h3>🎸 Chinoy en vivo en Concón · ES HOY</h3>
   <div class="meta">Sáb 19 de diciembre, 18:00 · La Ladera, Concón · Portaltickets</div>
   <p>El cantautor porteño Chinoy toca a la hora del atardecer en Concón. Es una salida de pareja distinta, cerca del mar y sin trasnochar, que calza antes de cualquier fiesta del sábado. No pude abrir la ficha, así que revisen el precio y si hay restricción de edad en Portaltickets.</p>
   <div class="links"><a href="https://www.portaldisc.com/evento/chinoyenconcon">Portaltickets →</a></div>
@@ -529,14 +550,14 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
 </article>
 <article class="item">
   <div><span class="tag free">Gratis</span><span class="tag who">Jóvenes 19 · Familia · Pareja</span><span class="tag who">🍽️ Gastronomía</span> <span class="tag who">Ya publicado</span></div>
-  <h3>🥟 Feria Gastronómica «Ñami Ñami» en la Plaza de los Poetas</h3>
+  <h3>🥟 Feria Gastronómica «Ñami Ñami» en la Plaza de los Poetas · ES HOY</h3>
   <div class="meta">Sáb 19 de diciembre, desde las 12:00 · Plaza de los Poetas, Cerro Bellavista, Valparaíso · Pindoor</div>
   <p>Una feria de comida al aire libre y gratis en el Cerro Bellavista, el del Museo a Cielo Abierto. A la hija que estudia gastronomía le sirve para probar y conocer emprendedores. Los demás pueden almorzar picoteando entre murales, lo que también le gusta a Luis. Ese mismo sábado está «Puerto Vivo» en el Mercado Puerto, así que se puede armar un día de comida porteña.</p>
   <div class="links"><a href="https://pindoor.cl/panoramas/feria-gastronomica-nami-nami-1247">Pindoor →</a></div>
 </article>
 <article class="item">
   <div><span class="tag paid">Precio no informado</span><span class="tag who">Familia · Niños 7-13</span><span class="tag who">🎬 Cine</span> <span class="tag who">Ya publicado</span></div>
-  <h3>🎬 «Una Navidad de película» en el Parque Cultural</h3>
+  <h3>🎬 «Una Navidad de película» en el Parque Cultural · ES HOY</h3>
   <div class="meta">Sáb 19 de diciembre, 16:00 · Parque Cultural de Valparaíso (Ex Cárcel), Cárcel 471 · Pindoor</div>
   <p>Una función de cine navideño en la Ex Cárcel, a la hora de la once. Sirve para el de 7, el de 10 y la de 13, y después hay espacio para correr en el parque. Pindoor no dice qué película dan ni si se paga. Confirmen con el Parque Cultural.</p>
   <div class="links"><a href="https://pindoor.cl/panoramas/una-navidad-de-pelicula-1260">Pindoor →</a></div>
@@ -556,22 +577,15 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
   <div class="links"><a href="https://www.jaranax.com/evento/valparaiso/viejas-de-mierda-la-despedida-vina-del-mar-14569">JaranaX →</a></div>
 </article>
 <article class="item">
-  <div><span class="tag free">Gratis (feria abierta)</span><span class="tag who">Familia · Pareja</span> <span class="tag who">Ya publicado</span></div>
-  <h3>🎁 Feria Navideña de Reñaca · ES HOY</h3>
-  <div class="meta">Vie 18 de diciembre, desde las 10:00 · Sector 1 de Reñaca (Av. Ignacio Carrera Pinto 132), Viña del Mar · Vamos Eventos</div>
-  <p>Feria de regalos y comercio local frente a la playa de Reñaca. Sirve para hacer las compras de Navidad con calma, y después mate en la arena o un atardecer en el mar. El calendario solo da la fecha del viernes 18, sin hora de cierre.</p>
-  <div class="links"><a href="https://www.vamoseventos.com/event/feria-navidena-de-renaca-11306769-f9f5-4987-86a7-6c19c4ed4942">Fuente →</a></div>
-</article>
-<article class="item">
   <div><span class="tag paid">Pagado (precio no publicado)</span><span class="tag who">Pareja · Jóvenes 19</span><span class="tag who">🎵 Pop / indie chileno</span> <span class="tag who">Ya publicado</span></div>
-  <h3>🎶 Planeta No, Galean y Jota Ampuero en el Cassot</h3>
+  <h3>🎶 Planeta No, Galean y Jota Ampuero en el Cassot · ES HOY</h3>
   <div class="meta">Sáb 19 de diciembre (hora por confirmar) · Cassot Bar, Valparaíso · Songkick</div>
   <p>Noche de pop chileno con Planeta No como banda principal, más Galean y Jota Ampuero. Les puede gustar a las de 19, o como salida de pareja a un bar del plan. Es un bar, así que probablemente es para mayores de 18.</p>
   <div class="links"><a href="https://www.songkick.com/es/concerts/43539728-planeta-no-at-cassot">Fuente →</a></div>
 </article>
 <article class="item">
   <div><span class="tag free">Gratis</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Fiesta</span> <span class="tag who">Ya publicado</span></div>
-  <h3>🎂 «Robfest»: cumpleaños de Rob en Club Segundo Piso</h3>
+  <h3>🎂 «Robfest»: cumpleaños de Rob en Club Segundo Piso · ES HOY</h3>
   <div class="meta">Sáb 19 de diciembre, 20:00 · Club Segundo Piso, Valparaíso · Pindoor</div>
   <p>Fiesta de cumpleaños abierta y gratuita en Club Segundo Piso. Pindoor no publica el lineup ni el estilo. Puede servir de previa o de cierre si salen en pareja ese sábado. Es un club, así que es para mayores de 18.</p>
   <div class="links"><a href="https://pindoor.cl/panoramas">Fuente →</a></div>
@@ -626,22 +640,15 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
   <div class="links"><a href="https://www.salsavida.com/es/guides/chile/valparaiso/">Salsavida →</a></div>
 </article>
 <article class="item">
-  <div><span class="tag free">Gratis (con donación)</span><span class="tag who">Familia · Todas las edades</span><span class="tag who">🎵 Música navideña</span></div>
-  <h3>⚓ Concierto navideño solidario de la Banda de la Armada en el Museo Marítimo · ES HOY</h3>
-  <div class="meta">Vie 18 de diciembre, 19:00 · Museo Marítimo Nacional, Paseo 21 de Mayo 45, Cerro Artillería · G5 Noticias (11/12)</div>
-  <p>Villancicos con vista a la bahía. Piden llevar artículos de higiene personal para las personas que atiende la Iglesia La Matriz: una buena forma de mostrarles a los niños el lado solidario de la Navidad. Y a la salida, atardecer en el Paseo 21 de Mayo.</p>
-  <div class="links"><a href="https://g5noticias.cl/2026/12/11/museo-maritimo-nacional-invita-a-celebrar-la-navidad-con-un-concierto-solidario/">G5 Noticias →</a></div>
-</article>
-<article class="item">
   <div><span class="tag paid">Precio no informado</span><span class="tag who">Niños 10-13 · Jóvenes 19</span><span class="tag who">🎮 Cultura geek</span></div>
-  <h3>🎌 Feria «Japan Geeks, Navidad» en la Quinta Vergara</h3>
+  <h3>🎌 Feria «Japan Geeks, Navidad» en la Quinta Vergara · ES HOY</h3>
   <div class="meta">Sáb 19 de diciembre, 18:00 a 20:00 · Parque Quinta Vergara, Viña del Mar · agenda municipal Visita Viña</div>
   <p>Feria navideña de cultura japonesa y geek (anime, cómics, regalos) en el parque. Buena para el de 10, la de 13 y las de 19, y los grandes pueden llevar el mate. La agenda no dice si cobran: confirmen antes.</p>
   <div class="links"><a href="https://visitavina.munivina.cl/actividades/">Visita Viña →</a></div>
 </article>
 <article class="item">
   <div><span class="tag free">Gratis</span><span class="tag who">Familia · Jóvenes 19</span><span class="tag who">🍽️ Gastronomía · 🎵 Música</span></div>
-  <h3>🦐 «Puerto Vivo»: gastronomía, artesanía y música en vivo en el Mercado Puerto</h3>
+  <h3>🦐 «Puerto Vivo»: gastronomía, artesanía y música en vivo en el Mercado Puerto · ES HOY</h3>
   <div class="meta">Sáb 19 y dom 20 de diciembre, 11:00 a 19:00 · Mercado Puerto, Barrio Puerto, Valparaíso · Diario La Quinta (cartelera de verano municipal)</div>
   <p>Encuentro gratuito de cocina local, emprendimientos y artesanía con música en vivo. Para la de 19 que estudia gastronomía es una vitrina de productores; para el resto, paseo de día por el puerto. Se puede juntar con el taller navideño del Edificio Cousiño (sáb 19, 16:00).</p>
   <div class="links"><a href="https://diariolaquinta.cl/2026/12/07/valparaiso-recibe-el-verano-2026-2027-con-variada-cartelera-de-actividades/">Diario La Quinta →</a></div>
@@ -719,23 +726,23 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
 </article>
 <article class="item">
   <div><span class="tag paid">Precio no informado</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Salsa · Bachata</span> <span class="tag who">Ya publicado</span></div>
-  <h3>💃 Terrazalsa: social de salsa y bachata hasta el amanecer</h3>
+  <h3>💃 Terrazalsa: social de salsa y bachata hasta el amanecer · ES HOY</h3>
   <div class="meta">Sáb 19 y sáb 26 de diciembre, 20:00 a 5:00 · Terrazalsa, Valparaíso · Salsavida</div>
   <p>No es clase: es una noche para bailar libre. Para Jocelyn y Luis, sirve como alternativa a La Morada (gratis, desde las 22:00) los mismos sábados. Confirmen precio y dirección con el local antes de ir.</p>
   <div class="links"><a href="https://www.salsavida.com/es/guides/chile/valparaiso/">Salsavida →</a></div>
 </article>
 <article class="item">
   <div><span class="tag paid">Precio no informado</span><span class="tag who">Niños 7-13 · Familia</span><span class="tag who">🎁 Taller navideño</span> <span class="tag who">Ya publicado</span></div>
-  <h3>✂️ «Navidad hecha a mano»: taller navideño en el Edificio Cousiño</h3>
+  <h3>✂️ «Navidad hecha a mano»: taller navideño en el Edificio Cousiño · ES HOY</h3>
   <div class="meta">Sáb 19 de diciembre, 16:00 · Duoc UC, Edificio Cousiño, Valparaíso · Pindoor</div>
   <p>Una tarde de manualidades para que los niños hagan sus propios adornos o regalos. Esa misma noche, en el mismo edificio, está el especial navideño de El Festín de la Risa (19:00), así que se puede armar el sábado completo.</p>
   <div class="links"><a href="https://pindoor.cl/panoramas/especial-navideno-navidad-hecha-a-mano-1199">Pindoor →</a></div>
 </article>
 <article class="item">
   <div><span class="tag paid">Pagado (precio en la ficha)</span><span class="tag who">Jóvenes 19</span><span class="tag who">🎵 Reguetón · Fiesta</span> <span class="tag who">Ya publicado</span></div>
-  <h3>🌴 «Mi Primer Reggaeton» y la apertura del verano en Limache · ES HOY</h3>
-  <div class="meta">Vie 18 de diciembre, 21:00 («Mi Primer Reggaeton») y lun 21 de diciembre, 21:00 (Fiesta Aloha, apertura de la temporada de verano) · Eastman Beach Bar, Limache · JaranaX</div>
-  <p>Dos fiestas para las hijas grandes, ya de vacaciones. Limache queda a cerca de una hora en tren desde Bellavista; si van, que planifiquen la vuelta, porque terminan tarde.</p>
+  <h3>🌴 Fiesta Aloha: la apertura del verano en Limache</h3>
+  <div class="meta">Lun 21 de diciembre, 21:00 (Fiesta Aloha, apertura de la temporada de verano) · Eastman Beach Bar, Limache · JaranaX</div>
+  <p>Una fiesta para las hijas grandes, ya de vacaciones («Mi Primer Reggaeton» fue ayer). Limache queda a cerca de una hora en tren desde Bellavista; si van, que planifiquen la vuelta, porque terminan tarde.</p>
   <div class="links"><a href="https://www.jaranax.com/evento/valparaiso/fiesta-mi-primer-reggaeton-en-eastman-limache-12951">JaranaX (18/12) →</a> <a href="https://www.jaranax.com/evento/valparaiso/apertura-ruta-del-carrete-verano-20262027-fiesta-13011">JaranaX (21/12) →</a></div>
 </article>
 <article class="item">
@@ -761,7 +768,7 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
 </article>
 <article class="item">
   <div><span class="tag free">Por confirmar en la agenda</span><span class="tag who">Niños 7-10 · Familia</span><span class="tag who">🎨 Arte</span> <span class="tag who">Ya publicado</span></div>
-  <h3>🎨 Sábados y domingos en el Artequin: escuelitas de arte para niños</h3>
+  <h3>🎨 Sábados y domingos en el Artequin: escuelitas de arte para niños · ES HOY</h3>
   <div class="meta">Sáb 19 y 26 de diciembre («Escuelita aprendices») y dom 20 de diciembre («Escuelita exploradores»), 11:00 a 12:30 · Museo Artequin, Viña del Mar · agenda Visita Viña</div>
   <p>Una mañana de arte para el de 7 y el de 10 y después, mate y paseo por la Quinta Vergara. La agenda no informa precio ni cupos: confirmen antes de ir.</p>
   <div class="links"><a href="https://visitavina.munivina.cl/actividades/">Visita Viña →</a></div>
@@ -775,21 +782,21 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
 </article>
 <article class="item">
   <div><span class="tag free">Gratis</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Salsa</span> <span class="tag who">Ya publicado</span></div>
-  <h3>💃 Noche de salsa en La Morada</h3>
+  <h3>💃 Noche de salsa en La Morada · ES HOY</h3>
   <div class="meta">Sáb 19 y sáb 26 de diciembre, 22:00 a 4:00 · La Morada, Valparaíso · Salsavida</div>
   <p>Salsa gratis y tarde para Jocelyn y Luis. Sirve como segunda parada después de Terrazalsa, que es los mismos sábados. Confirmen con el local antes de ir.</p>
   <div class="links"><a href="https://www.salsavida.com/es/guides/chile/valparaiso/">Salsavida →</a></div>
 </article>
 <article class="item">
   <div><span class="tag paid">Precio no informado</span><span class="tag who">Familia · Niños 7-13</span><span class="tag who">😂 Humor</span> <span class="tag who">Ya publicado</span></div>
-  <h3>🤡 «Shhhh!!!», especial navideño de El Festín de la Risa</h3>
+  <h3>🤡 «Shhhh!!!», especial navideño de El Festín de la Risa · ES HOY</h3>
   <div class="meta">Sáb 19 de diciembre, 19:00 · Duoc UC, Edificio Cousiño, Valparaíso · Pindoor</div>
   <p>Humor navideño a buena hora para los niños y en pleno plan. Confirmen la edad sugerida y si hay que reservar.</p>
   <div class="links"><a href="https://pindoor.cl/panoramas/especial-navideno-shhhh-de-la-compania-el-festin-de-la-risa-1201">Pindoor →</a></div>
 </article>
 <article class="item">
   <div><span class="tag paid">Precio no informado</span><span class="tag who">Adultos · Jóvenes 19</span><span class="tag who">🎵 Música urbana</span> <span class="tag who">Ya publicado</span></div>
-  <h3>🎧 Tresktorce + Mélico &amp; Aen Ri + Nnvcho en Bar Lemutt</h3>
+  <h3>🎧 Tresktorce + Mélico &amp; Aen Ri + Nnvcho en Bar Lemutt · ES HOY</h3>
   <div class="meta">Sáb 19 de diciembre, 19:00 · Bar Lemutt, Valparaíso · Pindoor</div>
   <p>Fecha chica para Luis la misma noche del Festival de Cumbia de Trotamundos. La ficha no detalla el estilo: escúchenlos antes de ir.</p>
   <div class="links"><a href="https://pindoor.cl/panoramas/tresktorce-melico-aen-ri-nnvcho-en-bar-lemutt-valparaiso-1225">Pindoor →</a></div>
@@ -830,17 +837,10 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
   <div class="links"><a href="https://www.lanacion.cl/que-hacer-en-vina-del-mar-revisa-los-panoramas-culturales-familiares-y-recreativos-de-diciembre/">La Nación →</a></div>
 </article>
 <article class="item">
-    <div><span class="tag paid">Precio no informado</span><span class="tag who">Jóvenes 19 · Adultos</span><span class="tag who">🎵 Música · DJ</span> <span class="tag who">Ya publicado</span></div>
-    <h3>🎧 «All Night Long» en el Cassot Bar · ES HOY</h3>
-    <div class="meta">Vie 18 de diciembre, 21:00 · Cassot Bar, Cerro Panteón/Cárcel, Valparaíso · Portaltickets</div>
-    <p>Una noche larga antes de Navidad. No pude ver estilo ni precio: miren la ficha antes de comprar.</p>
-    <div class="links"><a href="https://www.portaldisc.com/evento/allnightlongdiciembre">All Night Long →</a></div>
-  </article>
-<article class="item">
   <div><span class="tag paid">Pagado (precio por confirmar)</span><span class="tag who">Pareja · +18</span><span class="tag who">🎵 Música · Salsa</span> <span class="tag who">Ya publicado</span></div>
-  <h3>💃 Noche de salsa y bachata en Cervezocracia, con música en vivo · ES HOY</h3>
-  <div class="meta">Vie 18 y vie 25 de diciembre, de 18:00 a 4:00 · Cervezocracia, Blanco 398, Valparaíso · Salsavida</div>
-  <p>Una fiesta salsera de viernes para Jocelyn y Luis, con música en vivo y sin clases. El 11 queda cerca de Trotamundos, donde esa misma noche toca Danay Suárez (19:30), así que se pueden juntar los dos planes.</p>
+  <h3>💃 Noche de salsa y bachata en Cervezocracia, con música en vivo</h3>
+  <div class="meta">Vie 25 de diciembre, de 18:00 a 4:00 (noche de Navidad: confirmen que se mantenga) · Cervezocracia, Blanco 398, Valparaíso · Salsavida</div>
+  <p>Una fiesta salsera de viernes para Jocelyn y Luis, con música en vivo y sin clases. La del 25 cae en Navidad: sirve para salir a bailar después del almuerzo familiar, pero confirmen con el local que se haga.</p>
   <div class="links"><a href="https://www.salsavida.com/es/event/chile/valparaiso/salsa-y-bachata-night-at-cervezocracia/">Salsavida →</a></div>
 </article>
 <article class="item">
@@ -880,7 +880,7 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
   </article>
 <article class="item">
     <div><span class="tag paid">Precio no informado</span><span class="tag who">Familia · Niños 7-13</span><span class="tag who">🎵 Música</span></div>
-    <h3>🎄 Navidad en el Teatro Municipal de Viña: «Navidad con swing» y «Navidad en el Teatro»</h3>
+    <h3>🎄 Navidad en el Teatro Municipal de Viña: «Navidad con swing» y «Navidad en el Teatro» · ES HOY</h3>
     <div class="meta">«Navidad con swing» ya fue (16/12) · queda el sáb 19 de diciembre, 20:30, al aire libre y gratis («Navidad en el Teatro») · Teatro Municipal de Viña del Mar · agenda Visita Viña</div>
     <p>Dos funciones navideñas en el teatro de Viña, en horario para ir con los de 7, 10 y 13. Las entradas de «Navidad con swing» se liberan el miércoles 9/12.</p>
     <div class="links"><a href="https://visitavina.munivina.cl/actividades/">Visita Viña →</a></div>
@@ -909,16 +909,9 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
 <article class="item">
     <div><span class="tag paid">Precio no informado</span><span class="tag who">Pareja · Familia</span> <span class="tag who">Ya publicado</span></div>
     <h3>🎄 Expo Parvati Navideña en Destino Valparaíso · ES HOY</h3>
-    <div class="meta">Vie 18 al dom 20 de diciembre (horario por confirmar) · Destino Valparaíso, Concepción 499 · G5 Noticias</div>
+    <div class="meta">Hoy sábado 19 y mañana domingo 20 de diciembre (horario por confirmar) · Destino Valparaíso, Concepción 499 · G5 Noticias</div>
     <p>Feria navideña en el edificio patrimonial del Barrio Puerto, a días de Navidad. Plan tranquilo para La Sonrisita con un mate, y de paso los niños pueden probar la realidad virtual navideña del mismo lugar.</p>
     <div class="links"><a href="https://g5noticias.cl/?p=944911">G5 Noticias →</a></div>
-  </article>
-<article class="item">
-    <div><span class="tag paid">Pagado (precio por confirmar)</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Música</span><span class="tag who">😂 Humor</span> <span class="tag who">Ya publicado</span></div>
-    <h3>🎂 Eduardo Peralta: «Feliz cumpleaños» en La Colombina · ES HOY</h3>
-    <div class="meta">Vie 18 de diciembre, 20:00 · La Colombina, Valparaíso · Portaltickets</div>
-    <p>El cantautor, conocido por sus canciones con humor y sus versiones de Brassens, celebra su cumpleaños con concierto. Salida de pareja con risas y guitarra, sin estridencias.</p>
-    <div class="links"><a href="https://www.portaldisc.com/evento/colombina18diciembre">Portaltickets →</a></div>
   </article>
 <article class="item">
     <div><span class="tag paid">Pagado (precio por confirmar)</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Música</span> <span class="tag who">Ya publicado</span></div>
@@ -950,7 +943,7 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
   </article>
 <article class="item">
     <div><span class="tag paid">Pagado (precio por confirmar)</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Música</span> <span class="tag who">Ya publicado</span></div>
-    <h3>📸 Tata Barahona &amp; LSD: «Fotografías», 15 años</h3>
+    <h3>📸 Tata Barahona &amp; LSD: «Fotografías», 15 años · ES HOY</h3>
     <div class="meta">Sáb 19 de diciembre, 20:00 · Teatro Mauri SCD, Valparaíso · Portaltickets y Pindoor</div>
     <p>Concierto de aniversario. Ojo: es la misma noche que Jonas Sanche en San Antonio y que el Festival de Cumbia en Trotamundos, así que hay que elegir.</p>
     <div class="links"><a href="https://pindoor.cl/panoramas/tata-barahona-lsd-fotografias-15-anos-en-teatro-mauri-scd-valparaiso-545">Pindoor →</a></div>
@@ -991,27 +984,6 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
     <div class="links"><a href="https://pindoor.cl/panoramas/pelao-rodrigo-vida-util-trotamundos-valparaiso-1169">Pelao Rodrigo →</a> <a href="https://pindoor.cl/panoramas/don-carter-sin-censura-trotamundos-valparaiso-1170">Don Carter →</a></div>
   </article>
 <article class="item">
-    <div><span class="tag paid">Pagado (precio en Portaltickets)</span><span class="tag who">Adultos · Pareja · Jóvenes 19</span><span class="tag who">🎵 Música</span> <span class="tag who">Ya publicado</span></div>
-    <h3>🎤 Jonas Sanche vuelve: «Ciclo del Trigo» en San Antonio</h3>
-    <div class="meta">Sáb 19 de diciembre, 19:00 · Araukasa, San Antonio · Portaltickets · aviso con más de dos semanas de anticipación</div>
-    <p>El rapero que El Fonseca se perdió en Trotamundos se presenta en San Antonio, a menos de una hora de Valparaíso. No dicen cuántas entradas quedan, así que si quieren ir, compren con tiempo para que no se agote. Puede ser una salida de pareja con atardecer en el puerto de San Antonio antes del show.</p>
-    <div class="links"><a href="https://www.portaldisc.com/tickets/R05">Portaltickets (buscar «Ciclo del Trigo») →</a></div>
-  </article>
-<article class="item">
-    <div><span class="tag paid">Pagado (precio por confirmar)</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Música</span> <span class="tag who">Ya publicado</span></div>
-    <h3>💃 📍 Trotamundos · Ariel Núñez, la voz original de La Nueva Sensación Tropikal, y fiesta · ES HOY</h3>
-    <div class="meta">Vie 18 de diciembre, 23:30 · Trotamundos, Blanco 1253 (frente a Estación Bellavista) · Pindoor</div>
-    <p>Cumbia tropical para La Sonrisita, con fiesta después del show y a pocas cuadras del Congreso. Empieza tarde: es para una noche sin niños. No informan precio.</p>
-    <div class="links"><a href="https://pindoor.cl/panoramas/ariel-nunez-la-voz-original-de-la-nueva-sensacion-tropikal-fiesta-en-trotamundos-valparaiso-1164">Pindoor →</a></div>
-  </article>
-<article class="item">
-    <div><span class="tag paid">Pagado (precio por confirmar)</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Música</span> <span class="tag who">Ya publicado</span></div>
-    <h3>Demian Rodríguez: noche de boleros · ES HOY</h3>
-    <div class="meta">Vie 18 de diciembre, 21:00 · DECK Curauma, Valparaíso · Portaltickets</div>
-    <p>Boleros para una cita de pareja. Es la misma noche que Ariel Núñez en Trotamundos: hay que elegir entre bolero y cumbia.</p>
-    <div class="links"><a href="https://pindoor.cl/panoramas/demian-rodriguez-noche-de-boleros-en-deck-curauma-1131">Pindoor →</a></div>
-  </article>
-<article class="item">
     <div><span class="tag paid">Desde $2.000 por foto (va al Sanatorio Marítimo)</span><span class="tag who">Familia · Niños 7-13</span> <span class="tag who">Ya publicado</span></div>
     <h3>🎅 Foto solidaria con el Viejito Pascuero en Mall Marina</h3>
     <div class="meta">Desde el 20 de noviembre hasta el 24 de diciembre, en horario del mall · Plaza Boulevard nivel 1, Mall Marina, Viña del Mar · G5 Noticias</div>
@@ -1033,50 +1005,15 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
     <div class="links"><a href="https://www.portaldisc.com/tickets/R05">Portaltickets →</a></div>
   </article>
 <article class="item">
-    <div><span class="tag paid">Pagado (precio por confirmar)</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Música</span> <span class="tag who">Ya publicado</span></div>
-    <h3>🎤 Bruno Borlone &amp; La Funky Fantástica Orquesta, con Juan Sativo y Solo di Medina · ES HOY</h3>
-    <div class="meta">Vie 18 de diciembre, 20:00 · Teatro Mauri SCD, Valparaíso · Portaltickets · aviso con anticipación</div>
-    <p>Funk y black music con orquesta en vivo: Bruno Borlone lleva sus remixes a formato banda. <b>🔄 Actualizado (14/12):</b> los invitados confirmados son <b>Juan Sativo (Tiro de Gracia)</b>, <b>Solo di Medina (La Pozze Latina)</b> y Lalo Ibeas (Chancho en Piedra), y anuncian más sorpresas. El plan hip hop del fin de semana para El Fonseca.</p>
-    <div class="links"><a href="https://www.portaldisc.com/evento/brunoborloneylafunkyfantasticaorquestaenvalpo">Portaltickets →</a> <a href="https://g5noticias.cl/2026/12/14/bruno-borlone-lleva-sus-remixes-a-formato-banda-en-vivo-en-teatro-mauri-scd-con-invitados-de-chancho-en-piedra-tiro-de-gracia-y-la-pozze-latina/">G5 Noticias →</a></div>
-  </article>
-<article class="item">
-    <div><span class="tag free">Gratis</span><span class="tag who">Familia · Jóvenes 19</span><span class="tag who">🎵 Música</span> <span class="tag who">Ya publicado</span></div>
-    <h3>25 años de Balmaceda Arte Joven Valparaíso: «Canciones del Fin del Mundo» · ES HOY</h3>
-    <div class="meta">Vie 18 de diciembre, 18:30 · Parque Cultural de Valparaíso · Pindoor y Portaltickets · aviso con anticipación</div>
-    <p>Concierto gratis por el aniversario de Balmaceda Arte Joven, la escuela de artes para jóvenes. Esa misma noche toca Bruno Borlone en el Mauri (20:00), a pocas cuadras: se puede hacer doblete. Revisen en Portaltickets si piden retirar entrada.</p>
-    <div class="links"><a href="https://www.portaldisc.com/tickets/R05">Portaltickets →</a></div>
-  </article>
-<article class="item">
-    <div><span class="tag paid">Precio no informado</span><span class="tag who">Adultos</span><span class="tag who">🎵 Música</span> <span class="tag who">Ya publicado</span></div>
-    <h3>📍 Trotamundos · Kuervos del Sur · ES HOY</h3>
-    <div class="meta">Vie 18 de diciembre, 21:00 · Trotamundos, Valparaíso · listado de Pindoor</div>
-    <p>Rock-folk chileno. Lo dejo anotado para que no se les pase.</p>
-    <div class="links"><a href="https://pindoor.cl/panoramas">Pindoor →</a></div>
-  </article>
-<article class="item">
-    <div><span class="tag free">Gratis</span><span class="tag who">Familia · Niños 7-13</span> <span class="tag who">Ya publicado</span></div>
-    <h3>🎄 Caravana Navideña Coca-Cola en Viña · ES HOY</h3>
-    <div class="meta">Vie 18 de diciembre, alrededor de las 20:30 · borde costero de Viña del Mar (el recorrido aún no se publica) · Portal Antofagasta</div>
-    <p>Los camiones iluminados recorren 17 comunas y Viña es una de las paradas. La hora es referencial: confirmen el recorrido cuando lo publiquen.</p>
-    <div class="links"><a href="https://www.portalantofagasta.cl/caravana-navidena-coca-cola-2026-recorrera-17-comunas-de-chile-revisa-las-fechas/">Fechas →</a></div>
-  </article>
-<article class="item">
-    <div><span class="tag paid">Precio por confirmar</span><span class="tag who">Pareja · Adultos</span><span class="tag who">🎵 Música</span> <span class="tag who">Ya publicado</span></div>
-    <h3>📍 Trotamundos · Festival de Cumbia</h3>
-    <div class="meta">Sáb 19 de diciembre, 20:00 · Trotamundos, Blanco 1253 (frente a Estación Bellavista) · Pindoor · aviso con un mes de anticipación</div>
-    <p>Para La Sonrisita: una noche entera de cumbia con El Biza, La Gran América Junior, La Sonora del VitoLko, La Quinta Kumbia y más. Estos festivales se llenan. Todavía no informan precio.</p>
-    <div class="links"><a href="https://pindoor.cl/panoramas/festival-de-cumbia-el-biza-la-gran-america-junior-la-sonora-del-vitolko-la-quinta-kumbia-889">Más info →</a></div>
-  </article>
-<article class="item">
     <div><span class="tag free">Gratis (aporte voluntario), con inscripción</span><span class="tag who">Familia · Niños 7-13</span><span class="tag who">🎵 Música</span> <span class="tag who">Ya publicado</span></div>
-    <h3>Festival Semillero del Rock en el Artequin · fecha corregida</h3>
+    <h3>Festival Semillero del Rock en el Artequin · fecha corregida · ES HOY</h3>
     <div class="meta">Sáb 19 y dom 20 de diciembre, 11:00 a 19:00 · Museo Artequin, Viña del Mar · Futuro e iRock (16 de noviembre)</div>
     <p>Corrección: antes lo publicamos para el 19 y 20 de noviembre, siguiendo la agenda municipal, pero la prensa confirma que es el 19 y 20 de diciembre. Son 24 bandas emergentes de la región (rock, punk, indie), con emprendimientos y actividades familiares. La entrada es gratis con aporte voluntario y hay que inscribirse en Passline.</p>
     <div class="links"><a href="https://www.futuro.cl/2026/11/vina-del-mar-tendra-un-festival-gratuito-con-24-bandas-emergentes-el-rock-regional-busca-conquistar-un-nuevo-escenario">Futuro →</a></div>
   </article>
 <article class="item">
     <div><span class="tag paid">Pagado (precio por confirmar)</span><span class="tag who">Pareja · Familia</span><span class="tag who">🎵 Música</span> <span class="tag who">Ya publicado</span></div>
-    <h3>Fernando Ubiergo: «50 años no es nada»</h3>
+    <h3>Fernando Ubiergo: «50 años no es nada» · ES HOY</h3>
     <div class="meta">Sáb 19 de diciembre, 19:00 · Teatro Aula Magna USM, Valparaíso · Portaltickets · aviso con anticipación</div>
     <p>«Un café para Platón», «Cuando agosto era 21»: un clásico chileno para una salida tranquila los dos. Ese mismo día es el Festival de Cumbia en Trotamundos (20:00), así que hay que elegir.</p>
     <div class="links"><a href="https://www.portaldisc.com/evento/fernandoubiergoenvalparaiso">Entradas →</a></div>
@@ -1235,11 +1172,12 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
     <p>Concierto sinfónico con la música de la saga (según el enlace de Puntoticket), para los de 10 y 13. Queda lejos, pero estos conciertos temáticos se agotan. Confirmen hora y precio en Puntoticket.</p>
     <div class="links"><a href="https://www.puntoticket.com/evento/harry-potter-magic-concert">Entradas →</a></div>
   </article>
+
 </section>
 
 <!-- CASAS -->
 <section id="casas" role="tabpanel" aria-labelledby="t-casas" style="--c:var(--casas);max-width:none" hidden>
-  <div class="sec-head"><h2>Casas en arriendo</h2><p>Casas para arrendar en Valparaíso, ordenadas de la más cercana a la más lejana del Congreso · tope $700.000 al mes · distancias estimadas · revisado el viernes 18/12 · sin casas nuevas · 81 siguen · sin cambios de precio confirmados</p></div>
+  <div class="sec-head"><h2>Casas en arriendo</h2><p>Casas para arrendar en Valparaíso, ordenadas de la más cercana a la más lejana del Congreso · tope $700.000 al mes · distancias estimadas · revisado el sábado 19/12 · sin casas nuevas · 81 siguen · sin cambios de precio confirmados</p></div>
   <div class="tbl"><table>
     <thead><tr><th>Foto</th><th>Ubicación</th><th>Distancia al Congreso</th><th>Arriendo mensual</th><th>Gastos comunes / garantía</th><th>Dorm · Baños</th><th>m²</th><th>Extras</th><th>Aviso</th></tr></thead>
     <tbody>
@@ -1326,12 +1264,12 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
       <tr><td class="foto"><img src="https://img2.rentola.com/zVFdPF9QeC-iTdsa61JLp3zJXQE=/filters:format(webp)/http%3A%2F%2Fimgcf.ecn.cl%2F600%2Fec%2Fec193499edd32c59c35bd18ba19beeaf4decc215.bin.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></td><td><b>Av. Rodelillo, paradero 20</b><br>Casa</td><td>≈4,5 km estimado · en micro por Av. Argentina</td><td class="num">$300.000</td><td>No informado</td><td>2 · No informado</td><td>68</td><td>No informado</td><td><a href="https://casasparati.cl/listings/arriendo-casa-en-av-rodelillo-paradero-20-pd4747d">casasparati · hace 17 días</a> <span class="tag who">ya vista (sigue vigente)</span></td></tr>
     </tbody>
   </table></div>
-  <p class="note"><b>Fuentes fijas hoy:</b> otra vez no se pudo abrir directamente ninguna de las cuatro. <b>Portal Inmobiliario</b> rechazó la conexión, y <b>Mercado Libre</b>, <b>casasparati</b> y <b>micasaPo</b> no aparecieron en las búsquedas web con avisos nuevos (solo salieron listados de Yapo, Trovit y Mitula). Yapo tampoco abrió hoy. Revisé <b>Trovit</b> (casas en arriendo en Valparaíso y en los cerros): lo que está dentro del tope y de la zona ya estaba en la tabla (Cerro Mariposa, Cerro Bellavista, Placeres amoblada, la de Av. Rodelillo / La Planchada); lo demás era un segundo piso en Cerro Alegre a $950.000 (sobre el tope) y un local comercial en Cerro Concepción. <b>No saqué ninguna fila</b>, pero varias llevan semanas publicadas: antes de visitar, confirmen que sigan disponibles. <b>Hoy no pude revisar:</b> Portal Inmobiliario, Mercado Libre, casasparati ni micasaPo, ni TocToc, Chilepropiedades o HousePricing.</p>
+  <p class="note"><b>Fuentes fijas hoy:</b> otra vez no se pudo abrir directamente ninguna de las cuatro: <b>Portal Inmobiliario</b> devolvió error, y <b>Mercado Libre</b>, <b>casasparati</b> y <b>micasaPo</b> no respondieron a tiempo; en las búsquedas web tampoco aparecieron avisos nuevos de ellas (solo salieron listados de Trovit, Mitula y Yapo). Revisé <b>Trovit</b> (casas en los cerros y en el sector Valparaíso) y <b>Mitula</b>: lo que está dentro del tope y de la zona ya estaba en la tabla (Placeres amoblada en Cincel, Cerro Mariposa, La Planchada, la casa esquina de Cerro Florida). Lo demás eran departamentos, una «suite para estudiantes» en Placeres (es una pieza), casas en Curauma, una en Santa Elena/Las Cañas a $800.000 y el segundo piso de Cerro Alegre (o Cerro Cárcel, según el portal) a $950.000: ambos sobre el tope. <b>No saqué ninguna fila</b>, pero varias llevan semanas publicadas: antes de visitar, confirmen que sigan disponibles. <b>Hoy no pude revisar:</b> Portal Inmobiliario, Mercado Libre, casasparati ni micasaPo, ni Yapo, TocToc, Chilepropiedades o HousePricing.</p>
   <article class="item" style="margin-top:18px;background:var(--tint);border-radius:8px;padding:14px 16px;border-top:none">
     <h3>💡 Datos para arrendar</h3>
     <ul class="short">
-      <li><b>UF de hoy (18/12): $41.574,08.</b> Con este valor, el tope de arriendo del DS52 (11 UF) equivale a ≈$457.315 y el aporte máximo (4,2 UF), a ≈$174.611 al mes. De las casas de la tabla, las que piden hasta ≈$457.000 caben en el tope del subsidio. <a href="https://calculadora-uf.cl/?fecha=2026-12-18">Calculadora UF →</a></li>
-      <li><b>Subsidio de arriendo DS52 (sigue vigente, sin llamado abierto):</b> no hay noticias nuevas del Minvu. El último llamado especial, para personas mayores y personas con discapacidad, cerró el 8/10: aportaba hasta 213 UF, cubría hasta el 90% del arriendo con el mismo tope de 11 UF y no exigía ahorro. Los próximos llamados se anuncian en minvu.gob.cl. <a href="https://www.minvu.gob.cl/noticia/minvu-anuncia-la-apertura-del-llamado-de-2026-al-subsidio-de-arriendo-para-personas-mayores-y-personas-con-discapacidad/">Minvu →</a></li>
+      <li><b>UF de hoy (19/12): $41.582,10.</b> Con este valor, el tope de arriendo del DS52 (11 UF) equivale a ≈$457.403 y el aporte máximo (4,2 UF), a ≈$174.645 al mes. De las casas de la tabla, las que piden hasta ≈$457.000 caben en el tope del subsidio. <a href="https://calculadora-uf.cl/?fecha=2026-12-19">Calculadora UF →</a></li>
+      <li><b>Subsidio de arriendo DS52 (sigue vigente, sin llamado abierto):</b> no hay noticias nuevas del Minvu (el anuncio del plan «Chile Despega» del 18/12 habla de compra de vivienda, no de arriendo). El último llamado especial, para personas mayores y personas con discapacidad, cerró el 8/10: aportaba hasta 213 UF, cubría hasta el 90% del arriendo con el mismo tope de 11 UF y no exigía ahorro. Los próximos llamados se anuncian en minvu.gob.cl. <a href="https://www.minvu.gob.cl/noticia/minvu-anuncia-la-apertura-del-llamado-de-2026-al-subsidio-de-arriendo-para-personas-mayores-y-personas-con-discapacidad/">Minvu →</a></li>
       <li><b>Antes de pagar, revisen los requisitos:</b> los avisos de hoy en Yapo piden entre 3 y 6 liquidaciones, 12 meses de AFP, Dicom y certificado de antecedentes, además de 1 mes de garantía, 1 de arriendo y medio de comisión. Para una casa de $450.000, eso suma ≈$1.125.000 de entrada. Con la Ley 21.719 vigente, pueden pedir que les reciban el informe REDEC de la CMF en vez de Dicom (sigue vigente, sin cambios).</li>
     </ul>
   </article>
@@ -1341,29 +1279,29 @@ footer{color:var(--muted);font-size:12.5px;text-align:center;padding-block:10px 
 
 <!-- REGION -->
 <section id="region" role="tabpanel" aria-labelledby="t-region" style="--c:var(--region)" hidden>
-<div class="sec-head"><h2>Región</h2><p>Lo que cambia en el día a día · el aguinaldo de Navidad para pensionados, más cámaras para Quilpué y el robo de cables que deja sin luz a Quillota</p></div>
-  <article class="item">
-    <h3>🎁 Aguinaldo de Navidad: llega solo, con la pensión de diciembre</h3>
-    <div class="meta">Jueves 17/12/2026 · G5 Noticias (Delegación Marga Marga) · 🆕 nuevo</div>
-    <p>El aguinaldo es de <b>$29.055 por pensionado</b>, más <b>$16.415 por cada carga familiar</b> acreditada al 30 de noviembre. Lo reciben pensionados del IPS, la PGU, la PBSI, Dipreca, Capredena, el ISL y las mutualidades, y también los de AFP que al 30 de noviembre tenían PGU, Aporte Previsional Solidario o pensión mínima con garantía estatal. <b>No hay que postular</b>: se paga junto con la pensión de diciembre, por la vía habitual. Si alguien tiene dos pensiones, recibe un solo aguinaldo. Solo en Marga Marga son más de 54 mil personas.</p>
-    <div class="why"><b>Por qué importa:</b> si a algún abuelo o abuela le ofrecen «tramitarle» el aguinaldo o le piden datos bancarios por teléfono, es estafa: el pago es automático.</div>
-    <div class="links"><a href="https://g5noticias.cl/2026/12/17/mas-de-54-mil-pensionados-de-marga-marga-recibiran-el-aguinaldo-de-navidad-2026/">G5 Noticias →</a></div>
+<div class="sec-head"><h2>Región</h2><p>Lo que cambia en el día a día · alerta roja por incendio en La Cruz, una región donde ya mueren más personas de las que nacen y una cancha nueva para Villa Alemana</p></div>
+  <article class="item alert">
+    <h3>🔥 Alerta roja en La Cruz por un incendio forestal junto a casas</h3>
+    <div class="meta">Noche del viernes 18/12/2026 · G5 Noticias (Senapred y CONAF) · 🆕 nuevo</div>
+    <p>Senapred declaró <b>alerta roja</b> en La Cruz por un incendio en la <b>Población 28 de Marzo</b>, junto a la Ruta 60 CH, y mandó mensajes SAE para evacuar el sector. CONAF estimaba unas <b>5 hectáreas</b> y al menos una casa alcanzada por el fuego. Trabajaban bomberos de La Cruz, Quillota y La Calera, con brigadas nocturnas de CONAF. La nota es de anoche: no sé cómo amaneció la situación.</p>
+    <div class="why"><b>Por qué importa:</b> partió la temporada de incendios cerca de casas. Si reciben un mensaje SAE, se evacúa sin esperar. Y en los cerros de Valparaíso, ojo con la basura y el pasto seco cerca de las viviendas.</div>
+    <div class="links"><a href="https://g5noticias.cl/2026/12/18/alerta-roja-en-la-cruz-por-incendio-forestal-que-amenaza-la-poblacion-28-de-marzo/">G5 Noticias →</a></div>
   </article>
 
   <article class="item">
-    <h3>📹 El CORE aprueba más de $805 millones para cámaras de seguridad en Quilpué</h3>
-    <div class="meta">Jueves 17/12/2026 · G5 Noticias · 🆕 nuevo</div>
-    <p>En la misma sesión extraordinaria del Consejo Regional en que se aprobaron 47 proyectos por más de $18 mil millones (incluidas las ambulancias del SSVSA que están en La Sonrisita), salieron <b>más de $805 millones para instalar cámaras de seguridad en Quilpué</b>. La Cruz también anunció que amplía su red de cámaras con dispositivos de vigilancia y de emergencia. Las notas no dicen en qué sectores ni cuándo se instalan.</p>
-    <div class="why"><b>Por qué importa:</b> Quilpué está en el radar de panoramas (Leones, Navidad en Villa Olímpica y Belloto Sur). Cuando se sepa dónde van las cámaras, lo contamos.</div>
-    <div class="links"><a href="https://g5noticias.cl/2026/12/17/core-rubilar-anuncia-aprobacion-de-mas-de-805-millones-para-instalar-camaras-de-seguridad-en-quilpue/">Quilpué (G5) →</a> <a href="https://g5noticias.cl/2026/12/17/la-cruz-ampliara-su-sistema-de-camaras-de-seguridad-con-incorporacion-de-nuevos-dispositivos-de-vigilancia-y-emergencia/">La Cruz (G5) →</a></div>
+    <h3>👵 La Región de Valparaíso ya registra más muertes que nacimientos</h3>
+    <div class="meta">18/12/2026 · G5 Noticias, con un estudio del CIPEM (Caja Los Héroes y U. del Desarrollo) sobre proyecciones del INE · 🆕 nuevo</div>
+    <p>Desde <b>2024</b> la región tiene más defunciones que nacimientos: <b>96 nacimientos por cada 100 muertes</b>, y en 2035 serían 60. Llegó a ese punto cuatro años antes que el país (Chile cruzaría en 2028). Los mayores de 60 pasarían de 466.697 personas (22,6%) a <b>809.304 en 2050 (37,5%)</b>. El estudio lo explica por una población más envejecida y menos inmigración que el promedio. Las cifras desde 2025 son proyecciones y pueden cambiar.</p>
+    <div class="why"><b>Por qué importa:</b> más demanda de cuidados geriátricos, ELEAM y atención domiciliaria en la región, justo donde hoy hay más ofertas para TENS.</div>
+    <div class="links"><a href="https://g5noticias.cl/2026/12/18/segun-estudio-de-cipem-valparaiso-ya-registra-mas-defunciones-que-nacimientos-desde-2024/">G5 Noticias →</a></div>
   </article>
 
   <article class="item">
-    <h3>⚡ Robo de cables en Quillota: 35 robos y más de 5.500 clientes sin luz este año</h3>
-    <div class="meta">Jueves 17/12/2026 · G5 Noticias (Chilquinta) · 🆕 nuevo</div>
-    <p>Una cámara grabó a dos personas manipulando el tendido en la calle Agustín Avezón (sector El Bajío) justo cuando se cortó la luz. Chilquinta cuenta <b>35 robos de cable en Quillota en 2026</b>, casi 2 km de red y una tonelada de cobre, con más de <b>5.500 clientes</b> afectados; un corte obligó a suspender clases en dos colegios. Hubo robos parecidos en Quintero, y la empresa presentará una nueva querella.</p>
-    <div class="why"><b>Por qué importa:</b> si ven gente trabajando en postes de madrugada sin vehículo identificado de la empresa, avisen. La municipalidad de Quillota pide llamar al <b>1528</b>.</div>
-    <div class="links"><a href="https://g5noticias.cl/2026/12/17/video-registra-a-sujetos-robando-cables-electricos-en-quillota-mas-de-5-500-clientes-han-sido-afectados-durante-este-ano/">G5 Noticias →</a></div>
+    <h3>⚽ Villa Alemana tendrá cancha de pasto sintético e iluminación LED en Vicente Martínez</h3>
+    <div class="meta">18/12/2026 · G5 Noticias · 🆕 nuevo</div>
+    <p>Partieron las obras de la cancha de Vicente Martínez, que hoy es de tierra: tendrá <b>pasto sintético</b>, arcos, cierre perimetral, <b>torres de iluminación LED</b>, mallas atrapabalones y una rampa de acceso universal. Cuesta <b>$229,5 millones</b>, del Fondo Regional de Iniciativa Local (FRIL), y el plazo de obra es de <b>90 días</b>.</p>
+    <div class="why"><b>Por qué importa:</b> más canchas de calidad en Marga Marga significan más escuelitas y torneos de barrio, algo para tener en el radar para el de 7 cuando esté lista (debería ser hacia marzo).</div>
+    <div class="links"><a href="https://g5noticias.cl/2026/12/18/villa-alemana-inicia-construccion-de-nueva-area-recreativa-deportiva-en-el-sector-vicente-martinez-con-inversion-de-229-millones/">G5 Noticias →</a></div>
   </article>
 
 </section>
